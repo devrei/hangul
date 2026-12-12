@@ -492,6 +492,8 @@ export function getLessons(locale: Locale): Lesson[] {
   const copy = dictionaries[locale].lessons;
   if (!copy) return lessons;
 
+  // Translated arrays mirror the canonical lesson data by position so structural
+  // fields (characters, audio text, and source URLs) remain language-independent.
   return lessons.map((lesson) => {
     const translated = copy[lesson.slug];
     return {

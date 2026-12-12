@@ -43,6 +43,8 @@ const FINALS: Jamo[] = [
 ];
 
 function composeSyllable(initial: Jamo, vowel: Jamo, final: Jamo) {
+  // Unicode orders modern Hangul as 19 initials × 21 vowels × 28 finals.
+  // Each jamo's index is its position in that complete table, not in the curated arrays above.
   const codePoint = 0xac00 + (initial.index * 21 + vowel.index) * 28 + final.index;
   return String.fromCodePoint(codePoint);
 }
