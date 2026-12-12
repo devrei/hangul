@@ -111,6 +111,43 @@ export const lessons: Lesson[] = [
       { symbol: "ㅜ", label: "u", detail: "The short stroke points down, mirroring ㅗ." },
     ],
     takeaway: "First notice the vowel's direction; the syllable layout follows automatically.",
+    reference: {
+      title: "Ten basics make the larger set.",
+      introduction:
+        "Modern Hangul has ten basic vowel letters. Eleven additional vowels are written by adding a stroke or combining basic forms, giving Standard Korean 21 vowel letters in all.",
+      groups: [
+        { label: "Basic vertical", letters: "ㅏ ㅑ ㅓ ㅕ ㅣ", note: "the consonant sits to the left" },
+        { label: "Basic horizontal", letters: "ㅗ ㅛ ㅜ ㅠ ㅡ", note: "the consonant sits above" },
+        { label: "Added vertical forms", letters: "ㅐ ㅒ ㅔ ㅖ", note: "a second long stroke distinguishes the letter" },
+        { label: "Combined forms", letters: "ㅘ ㅙ ㅚ ㅝ ㅞ ㅟ ㅢ", note: "two or three basic shapes share one vowel slot" },
+      ],
+    },
+    patterns: [
+      {
+        label: "Add the y glide",
+        title: "A second short stroke changes the onset.",
+        explanation:
+          "The visual relationship is systematic: double the short stroke on a simple vowel and its sound begins with a y glide.",
+        forms: ["ㅏ → ㅑ · a → ya", "ㅓ → ㅕ · eo → yeo", "ㅗ → ㅛ · o → yo", "ㅜ → ㅠ · u → yu"],
+      },
+      {
+        label: "Combine the pieces",
+        title: "Compound vowels still occupy one slot.",
+        explanation:
+          "Joined shapes such as ㅘ and ㅝ are read as one vowel unit. Their strokes preserve the simpler vowels that formed them.",
+        forms: ["ㅗ + ㅏ = ㅘ · wa", "ㅜ + ㅓ = ㅝ · wo", "ㅡ + ㅣ = ㅢ · ui"],
+      },
+    ],
+    practice: {
+      prompt: "Which vowel makes its consonant sit above it?",
+      hint: "Choose the vowel whose main stroke lies horizontally.",
+      answer: "ㅗ · o",
+      explanation: "Horizontal vowels build downward, so ㄱ and ㅗ combine as 고 rather than side by side.",
+    },
+    source: {
+      label: "Vowel-forming principles · National Institute of Korean Language",
+      href: "https://www.korean.go.kr/eng_hangeul/principle/003.html",
+    },
   },
   {
     slug: "syllables",
