@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PronounceButton } from "@/components/pronounce-button";
+import { ShareButton } from "@/components/share-button";
 import { findLesson, lessons } from "@/lib/lessons";
+import { lessonUrl, SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
 import styles from "./lesson.module.css";
 
 export const dynamicParams = false;
@@ -19,9 +21,32 @@ export async function generateMetadata(
 
   if (!lesson) return {};
 
+  const title = `${lesson.korean}: ${lesson.title}`;
+
   return {
-    title: `${lesson.korean}: ${lesson.title} — Hangul`,
+    title,
     description: lesson.summary,
+    alternates: { canonical: lessonUrl(lesson.slug) },
+    openGraph: {
+      type: "article",
+      locale: "en_US",
+      url: lessonUrl(lesson.slug),
+      siteName: SITE_NAME,
+      title: `${title} — Hangul`,
+      description: lesson.summary,
+      images: [{
+        url: SOCIAL_IMAGE_URL,
+        width: 1200,
+        height: 630,
+        alt: "Hangul — See how Korean fits together",
+      }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} — Hangul`,
+      description: lesson.summary,
+      images: [SOCIAL_IMAGE_URL],
+    },
   };
 }
 
@@ -34,14 +59,34 @@ export default async function LessonPage(props: PageProps<"/learn/[lesson]">) {
   const index = lessons.findIndex((item) => item.slug === lesson.slug);
   const previous = lessons[index - 1];
   const next = lessons[index + 1];
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    name: lesson.title,
+    description: lesson.summary,
+    url: lessonUrl(lesson.slug),
+    inLanguage: ["en", "ko"],
+    educationalLevel: "Beginner",
+    learningResourceType: "Lesson",
+    isPartOf: {
+      "@type": "Course",
+      name: "A visual introduction to Hangul",
+      url: `${SITE_URL}/`,
+    },
+  };
 
   return (
     <article className={styles.lesson} data-color={lesson.color}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }}
+      />
       <header className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>{lesson.number} · {lesson.eyebrow}</p>
           <h1>{lesson.title}</h1>
           <p className={styles.summary}>{lesson.summary}</p>
+          <ShareButton title={`${lesson.korean}: ${lesson.title}`} text={lesson.summary} />
         </div>
         <div className={styles.korean} lang="ko" aria-hidden="true">{lesson.korean}</div>
       </header>

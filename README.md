@@ -15,6 +15,7 @@ Router.
 - Read initial, medial, and optional final letters in sound order
 - Compose valid Hangul syllables with an interactive builder
 - Hear letter names, examples, and composed syllables
+- Share lessons with rich social previews and canonical URLs
 
 ## Audio
 
@@ -39,6 +40,10 @@ their speaker consent, accuracy, and license are documented.
 
 The app has no server-side runtime requirement. `next build` exports the site
 as HTML, CSS, and JavaScript in `out/`.
+
+Search and sharing metadata—including canonical links, Open Graph and Twitter
+cards, structured data, a sitemap, a web manifest, and branded app icons—is
+generated with the static site.
 
 ## Local development
 
