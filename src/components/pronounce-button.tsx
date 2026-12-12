@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import styles from "./pronounce-button.module.css";
 
 type PronounceButtonProps = {
   text: string;
@@ -56,7 +55,7 @@ export function PronounceButton({
 
   return (
     <button
-      className={styles.button}
+      className="pronounce-button"
       data-compact={compact}
       data-speaking={isSpeaking}
       type="button"

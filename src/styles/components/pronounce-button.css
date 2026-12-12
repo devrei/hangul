@@ -1,0 +1,38 @@
+/* "▶ Hear it": speaks Korean with the device's voice. Disabled where speech is missing. */
+
+@layer components {
+  .pronounce-button {
+    width: fit-content;
+    padding: 10px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    color: var(--ink);
+    background: var(--surface);
+    cursor: pointer;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 780;
+    transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+
+    &:hover:not(:disabled) {
+      transform: translateY(-1px);
+      border-color: currentColor;
+      background: var(--surface-solid);
+    }
+
+    &:focus-visible {
+      outline: 3px solid color-mix(in srgb, var(--gold) 55%, transparent);
+      outline-offset: 3px;
+    }
+
+    &:disabled { cursor: not-allowed; opacity: .42; }
+
+    &[data-speaking="true"] span { color: var(--coral); }
+
+    /* The smaller one under each lesson example. */
+    &[data-compact="true"] { margin-top: 16px; padding: 7px 10px; font-size: 10px; }
+  }
+}
