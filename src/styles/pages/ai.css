@@ -70,7 +70,8 @@
     }
     .round-who { color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     .round-go { margin-top: 14px; font-size: 14px; font-weight: 750; }
-    .quiz-card { max-width: 760px; padding: 30px 34px 32px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-solid); box-shadow: 0 14px 34px var(--shadow); outline: none; }
+    /* A container: the options and scores inside follow the card's width. */
+    .quiz-card { container: quiz / inline-size; max-width: 760px; padding: 30px 34px 32px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-solid); box-shadow: 0 14px 34px var(--shadow); outline: none; }
     .quiz-top { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
     .quiz-progress {
       height: 4px; margin-top: 12px; border-radius: 999px; background: var(--surface-hover); overflow: hidden;
@@ -117,6 +118,12 @@
     }
     .quiz-review-subject { font-size: 17px; font-weight: 650; }
     .quiz-actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* A narrow card: one option a row, smaller scores. */
+    @container quiz (width < 460px) {
+      .quiz-options { grid-template-columns: 1fr; }
+      .quiz-scores strong { font-size: 40px; }
+    }
 
     /* Sections: plain, and a darker band for the two parts. */
     .section, .band { padding: 96px max(24px, calc((100vw - 1180px) / 2)); }
@@ -255,8 +262,6 @@
       .chart { padding: 20px 18px 16px; }
       .how { grid-template-columns: 1fr; }
       .quiz-card { padding: 22px 18px 24px; }
-      .quiz-options { grid-template-columns: 1fr; }
-      .quiz-scores strong { font-size: 40px; }
     }
   }
 }
