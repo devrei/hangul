@@ -89,6 +89,7 @@ type HomeCopy = {
 };
 
 type LessonCopy = {
+  name: string;
   eyebrow: string;
   title: string;
   summary: string;
@@ -197,7 +198,7 @@ const korean: Dictionary = {
   disclaimer: "한국어, 타갈로그어, 멕시코 스페인어, 세부아노어 번역은 편의를 위해 AI로 생성되었습니다.",
   lessons: {
     consonants: {
-      eyebrow: "모양부터 시작하기", title: "자음은 입안에서 시작됩니다.",
+      name: "자음", eyebrow: "모양부터 시작하기", title: "자음은 입안에서 시작됩니다.",
       summary: "한글의 기본 자음은 발음 기관을 본뜬 그림입니다. 선의 모양은 소리를 낼 때 혀, 이, 목이 어떻게 움직이는지 보여 줍니다.",
       exampleDetails: ["혀뿌리가 연구개 쪽으로 올라갑니다.", "혀끝이 윗니 뒤쪽의 잇몸에 닿습니다.", "단순한 네모는 다문 입술의 모양을 나타냅니다.", "뾰족한 모양은 서로 맞닿는 이의 가장자리를 떠올리게 합니다."],
       takeaway: "한글 자음은 임의의 기호가 아니라 눈으로 보고 몸으로 느낄 수 있는 소리입니다.",
@@ -214,7 +215,7 @@ const korean: Dictionary = {
       sourceLabel: "제자 원리 · 국립국어원",
     },
     vowels: {
-      eyebrow: "방향 찾기", title: "모음이 블록의 방향을 정합니다.",
+      name: "모음", eyebrow: "방향 찾기", title: "모음이 블록의 방향을 정합니다.",
       summary: "현대 모음은 모두 세로획과 가로획에서 자랍니다. 모음의 방향에 따라 자음이 옆에 놓일지 위에 놓일지가 정해집니다.",
       exampleDetails: ["세로 모음: 자음이 왼쪽에 놓입니다.", "짧은 획의 방향이 바뀌면서 소리도 달라집니다.", "가로 모음: 자음이 위에 놓입니다.", "짧은 획이 아래를 향해 ㅗ와 짝을 이룹니다."],
       takeaway: "먼저 모음의 방향을 살피면 음절의 배치는 자연스럽게 따라옵니다.",
@@ -230,7 +231,7 @@ const korean: Dictionary = {
       sourceLabel: "모음 제자 원리 · 국립국어원",
     },
     syllables: {
-      eyebrow: "블록 전체 읽기", title: "글자가 하나의 시각적 리듬이 됩니다.",
+      name: "한글", eyebrow: "블록 전체 읽기", title: "글자가 하나의 시각적 리듬이 됩니다.",
       summary: "한국어는 네모난 음절 블록으로 적습니다. 초성, 중성, 선택적인 종성 순서로 각 블록의 소리를 읽으세요.",
       exampleDetails: ["세로 모음에서는 ㄱ이 왼쪽, ㅏ가 오른쪽에 놓입니다.", "가로 모음에서는 ㄱ이 위, ㅗ가 아래에 놓입니다.", "받침이라 부르는 마지막 ㄴ이 블록의 바닥을 이룹니다.", "배치가 달라도 세 단계의 읽기 순서는 같습니다."],
       takeaway: "블록은 네모나지만 소리는 언제나 단순한 순서로 흐릅니다.",
@@ -284,7 +285,7 @@ const tagalog: Dictionary = {
   disclaimer: "Ang mga salin sa Korean, Tagalog, Mexican Spanish, at Cebuano ay ginawa ng AI para sa kaginhawaan.",
   lessons: {
     consonants: {
-      eyebrow: "Magsimula sa hugis", title: "Nagsisimula sa bibig ang mga katinig.",
+      name: "Katinig", eyebrow: "Magsimula sa hugis", title: "Nagsisimula sa bibig ang mga katinig.",
       summary: "Ang mga batayang katinig ng Hangul ay parang mga diagram. Ipinahihiwatig ng mga guhit kung ano ang ginagawa ng dila, ngipin, at lalamunan kapag binibigkas ang tunog.",
       exampleDetails: ["Umaangat ang likod ng dila patungo sa malambot na ngalangala.", "Umaabot ang dulo ng dila sa bahaging nasa likod ng mga ngipin sa itaas.", "Ipinapakita ng payak na parisukat ang hugis ng nakasarang mga labi.", "Ipinapaalala ng matulis na hugis ang nagtatagpong gilid ng mga ngipin."],
       takeaway: "Ang katinig sa Hangul ay tunog na nakikita at nararamdaman, hindi basta markang walang dahilan.",
@@ -300,7 +301,7 @@ const tagalog: Dictionary = {
       sourceLabel: "Mga prinsipyo sa pagbuo ng titik · National Institute of Korean Language",
     },
     vowels: {
-      eyebrow: "Hanapin ang direksiyon", title: "Ang mga patinig ang nagbibigay ng direksiyon sa bloke.",
+      name: "Patinig", eyebrow: "Hanapin ang direksiyon", title: "Ang mga patinig ang nagbibigay ng direksiyon sa bloke.",
       summary: "Nagmula ang bawat makabagong patinig sa patayo at pahigang guhit. Ang oryentasyon nito ang nagtatakda kung katabi o nasa ibabaw ang katinig.",
       exampleDetails: ["Patayong patinig: napupunta sa kaliwa nito ang katinig.", "Lumalipat ng panig ang maikling guhit at nagbabago ang tunog.", "Pahigang patinig: napupunta sa ibabaw nito ang katinig.", "Nakaturo pababa ang maikling guhit, kabaligtaran ng ㅗ."],
       takeaway: "Pansinin muna ang direksiyon ng patinig; kusang susunod ang ayos ng pantig.",
@@ -315,7 +316,7 @@ const tagalog: Dictionary = {
       sourceLabel: "Mga prinsipyo sa pagbuo ng patinig · National Institute of Korean Language",
     },
     syllables: {
-      eyebrow: "Basahin ang buong bloke", title: "Nagiging isang biswal na ritmo ang mga titik.",
+      name: "Pantig", eyebrow: "Basahin ang buong bloke", title: "Nagiging isang biswal na ritmo ang mga titik.",
       summary: "Isinusulat ang Koreano sa parisukat na mga bloke ng pantig. Basahin ayon sa tunog: panimulang katinig, patinig, at opsyonal na pangwakas na katinig.",
       exampleDetails: ["Inilalagay ng patayong patinig ang ㄱ sa kaliwa at ㅏ sa kanan.", "Inilalagay ng pahigang patinig ang ㄱ sa itaas at ㅗ sa ibaba.", "Ang pangwakas na ㄴ, na tinatawag na 받침, ang bumubuo sa sahig ng bloke.", "Gumagana ang parehong tatlong hakbang kahit iba ang ayos."],
       takeaway: "Parisukat ang bloke, ngunit dumadaloy pa rin ang mga tunog sa payak na pagkakasunod-sunod.",
@@ -368,7 +369,7 @@ const spanish: Dictionary = {
   disclaimer: "Las traducciones al coreano, tagalo, español de México y cebuano fueron generadas por IA para facilitar el acceso.",
   lessons: {
     consonants: {
-      eyebrow: "Empieza por la forma", title: "Las consonantes comienzan en la boca.",
+      name: "Consonantes", eyebrow: "Empieza por la forma", title: "Las consonantes comienzan en la boca.",
       summary: "Las consonantes básicas del hangul son diagramas. Sus líneas sugieren lo que hacen la lengua, los dientes y la garganta al producir el sonido.",
       exampleDetails: ["La parte posterior de la lengua se eleva hacia el paladar blando.", "La punta de la lengua llega al borde detrás de los dientes superiores.", "Un cuadrado sencillo representa la forma de los labios cerrados.", "La forma puntiaguda recuerda el borde donde se encuentran los dientes."],
       takeaway: "Una consonante del hangul es un sonido que puedes ver y sentir, no una marca arbitraria.",
@@ -384,7 +385,7 @@ const spanish: Dictionary = {
       sourceLabel: "Principios de formación de letras · Instituto Nacional de la Lengua Coreana",
     },
     vowels: {
-      eyebrow: "Encuentra la orientación", title: "Las vocales dan dirección al bloque.",
+      name: "Vocales", eyebrow: "Encuentra la orientación", title: "Las vocales dan dirección al bloque.",
       summary: "Todas las vocales modernas surgen de trazos verticales y horizontales. Su orientación decide si la consonante queda a un lado o arriba.",
       exampleDetails: ["Vocal vertical: la consonante se coloca a su izquierda.", "El trazo corto cambia de lado y modifica el sonido.", "Vocal horizontal: la consonante se coloca encima.", "El trazo corto apunta hacia abajo y refleja a ㅗ."],
       takeaway: "Primero observa la dirección de la vocal; la distribución de la sílaba vendrá sola.",
@@ -399,7 +400,7 @@ const spanish: Dictionary = {
       sourceLabel: "Principios de formación de vocales · Instituto Nacional de la Lengua Coreana",
     },
     syllables: {
-      eyebrow: "Lee el bloque completo", title: "Las letras se convierten en un solo ritmo visual.",
+      name: "Sílabas", eyebrow: "Lee el bloque completo", title: "Las letras se convierten en un solo ritmo visual.",
       summary: "El coreano se escribe en bloques silábicos cuadrados. Lee cada bloque en orden sonoro: consonante inicial, vocal y una consonante final opcional.",
       exampleDetails: ["Una vocal vertical coloca ㄱ a la izquierda y ㅏ a la derecha.", "Una vocal horizontal coloca ㄱ arriba y ㅗ abajo.", "La ㄴ final, llamada 받침, forma el piso del bloque.", "El mismo orden de tres pasos funciona con otra distribución."],
       takeaway: "El bloque es cuadrado, pero los sonidos siguen una secuencia sencilla.",
@@ -452,7 +453,7 @@ const cebuano: Dictionary = {
   disclaimer: "Ang mga hubad sa Korean, Tagalog, Mexican Spanish, ug Cebuano gihimo sa AI alang sa kasayon.",
   lessons: {
     consonants: {
-      eyebrow: "Sugdi sa porma", title: "Ang mga katingog nagsugod sa baba.",
+      name: "Katingog", eyebrow: "Sugdi sa porma", title: "Ang mga katingog nagsugod sa baba.",
       summary: "Ang batakang mga katingog sa Hangul sama sa mga diagram. Ang ilang mga linya nagpakita kon unsay buhaton sa dila, ngipon, ug tutunlan sa paghimo sa tingog.",
       exampleDetails: ["Ang likod sa dila mosaka padulong sa humok nga alingagngag.", "Ang tumoy sa dila modapat sa bahin luyo sa ibabaw nga mga ngipon.", "Ang yano nga kwadrado naghulagway sa siradong mga ngabil.", "Ang talinis nga porma nagpahinumdom sa nagtagbo nga daplin sa mga ngipon."],
       takeaway: "Ang katingog sa Hangul usa ka tingog nga makita ug mabati, dili kay marka lamang nga walay hinungdan.",
@@ -468,7 +469,7 @@ const cebuano: Dictionary = {
       sourceLabel: "Mga prinsipyo sa pagporma sa letra · National Institute of Korean Language",
     },
     vowels: {
-      eyebrow: "Pangitaa ang direksiyon", title: "Ang mga bokales maoy naghatag og direksiyon sa bloke.",
+      name: "Bokales", eyebrow: "Pangitaa ang direksiyon", title: "Ang mga bokales maoy naghatag og direksiyon sa bloke.",
       summary: "Ang matag modernong bokales naggikan sa bertikal ug pinahigang mga linya. Ang oryentasyon niini maoy magbuot kon ang katingog ibutang sa kilid o sa ibabaw.",
       exampleDetails: ["Bertikal nga bokales: ang katingog ibutang sa wala niini.", "Mobalhin sa pikas kilid ang mubo nga linya ug mausab ang tingog.", "Pinahigang bokales: ang katingog ibutang sa ibabaw niini.", "Ang mubo nga linya nagtudlo paubos, kabaliktaran sa ㅗ."],
       takeaway: "Tan-awa una ang direksiyon sa bokales; natural nga mosunod ang han-ay sa silaba.",
@@ -483,7 +484,7 @@ const cebuano: Dictionary = {
       sourceLabel: "Mga prinsipyo sa pagporma sa bokales · National Institute of Korean Language",
     },
     syllables: {
-      eyebrow: "Basaha ang tibuok bloke", title: "Ang mga letra mahimong usa ka biswal nga ritmo.",
+      name: "Silaba", eyebrow: "Basaha ang tibuok bloke", title: "Ang mga letra mahimong usa ka biswal nga ritmo.",
       summary: "Ang Koreano gisulat sa kwadradong mga bloke sa silaba. Basaha ang matag bloke sumala sa tingog: unang katingog, bokales, ug opsyonal nga kataposang katingog.",
       exampleDetails: ["Ang bertikal nga bokales magbutang sa ㄱ sa wala ug ㅏ sa tuo.", "Ang pinahigang bokales magbutang sa ㄱ sa ibabaw ug ㅗ sa ubos.", "Ang kataposang ㄴ, nga gitawag og 받침, maoy salog sa bloke.", "Ang mao gihapong tulo ka lakang magamit bisan lahi ang han-ay."],
       takeaway: "Kwadrado ang bloke, apan ang mga tingog mosunod gihapon sa yano nga han-ay.",
@@ -518,6 +519,7 @@ export function getLessons(locale: Locale): Lesson[] {
     const translated = copy[lesson.slug];
     return {
       ...lesson,
+      name: translated.name,
       eyebrow: translated.eyebrow,
       title: translated.title,
       summary: translated.summary,

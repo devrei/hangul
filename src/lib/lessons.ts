@@ -2,6 +2,8 @@ export type Lesson = {
   slug: "consonants" | "vowels" | "syllables";
   number: string;
   korean: string;
+  /** The lesson's name in the page's language, for navigation. */
+  name: string;
   eyebrow: string;
   title: string;
   summary: string;
@@ -45,6 +47,7 @@ export const lessons: Lesson[] = [
     slug: "consonants",
     number: "01",
     korean: "자음",
+    name: "Consonants",
     eyebrow: "Begin with shape",
     title: "The consonants start in the mouth.",
     summary:
@@ -100,6 +103,7 @@ export const lessons: Lesson[] = [
     slug: "vowels",
     number: "02",
     korean: "모음",
+    name: "Vowels",
     eyebrow: "Find the orientation",
     title: "Vowels give the block its direction.",
     summary:
@@ -154,6 +158,7 @@ export const lessons: Lesson[] = [
     slug: "syllables",
     number: "03",
     korean: "한글",
+    name: "Syllables",
     eyebrow: "Read the whole block",
     title: "Letters become one visual rhythm.",
     summary:

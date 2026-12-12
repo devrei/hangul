@@ -79,8 +79,8 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
       {lesson.source && <p className={styles.source}>{ui.source}: <a href={lesson.source.href} rel="noreferrer" target="_blank">{lesson.source.label} ↗</a></p>}
 
       <nav className={styles.pagination} aria-label={ui.lessonNavigation}>
-        {previous ? <Link href={localePath(locale, `/learn/${previous.slug}`)}><small>← {ui.previous}</small><span>{previous.korean}</span></Link> : <span />}
-        {next ? <Link href={localePath(locale, `/learn/${next.slug}`)}><small>{ui.next} →</small><span>{next.korean}</span></Link> : (
+        {previous ? <Link href={localePath(locale, `/learn/${previous.slug}`)}><small>← {ui.previous}</small><span>{previous.name}</span></Link> : <span />}
+        {next ? <Link href={localePath(locale, `/learn/${next.slug}`)}><small>{ui.next} →</small><span>{next.name}</span></Link> : (
           <Link href={`${localePath(locale)}#builder`}><small>{ui.practice} →</small><span>{ui.buildBlock}</span></Link>
         )}
       </nav>
