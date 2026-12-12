@@ -62,7 +62,7 @@ export function PronounceButton({
       type="button"
       disabled={!isAvailable}
       onClick={pronounce}
-      aria-label={`${label}: ${text}, using your device voice`}
+      aria-label={`${label}: ${text}`}
       title={isAvailable ? deviceVoiceTitle : unavailableTitle}
     >
       <span aria-hidden="true">{isSpeaking ? "◼" : "▶"}</span>

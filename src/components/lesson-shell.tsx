@@ -12,6 +12,7 @@ export function LessonShell({ children, dictionary, lessons, locale }: {
 }) {
   return (
     <main className={styles.shell} lang={locale === "es-mx" ? "es-MX" : locale}>
+      <a className="skip-link" href="#main-content">{dictionary.ui.skipToContent}</a>
       <header className={styles.header}>
         <Link className={styles.brand} href={localePath(locale)} aria-label={dictionary.ui.homeAria}>
           <span aria-hidden="true">한</span><strong>Hangul</strong>

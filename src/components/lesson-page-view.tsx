@@ -17,7 +17,7 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
   const next = lessons[index + 1];
 
   return (
-    <article className={styles.lesson} data-color={lesson.color}>
+    <article className={styles.lesson} data-color={lesson.color} id="main-content" tabIndex={-1}>
       <header className={styles.hero}>
         <div>
           <p className={styles.eyebrow}>{lesson.number} · {lesson.eyebrow}</p>

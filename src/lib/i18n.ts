@@ -39,6 +39,8 @@ export type BuilderCopy = {
 };
 
 export type UiCopy = {
+  skipToContent: string;
+  composedSyllable: string;
   homeAria: string;
   mainNavigation: string;
   lessonNavigation: string;
@@ -141,6 +143,7 @@ const english: Dictionary = {
     reset: "Reset to 가", hear: "Hear {syllable}",
   },
   ui: {
+    skipToContent: "Skip to content", composedSyllable: "Composed syllable: {syllable}",
     homeAria: "Hangul home", mainNavigation: "Main navigation", lessonNavigation: "Hangul lessons", language: "Language",
     hearExample: "Hear example", playing: "Playing", deviceVoice: "Play with your device's Korean voice",
     audioUnavailable: "Speech is unavailable in this browser",
@@ -175,6 +178,7 @@ const korean: Dictionary = {
     explanationFinal: "첫소리는 {initial}, 모음은 {vowel}, 받침은 {final}입니다.", reset: "가로 초기화", hear: "{syllable} 듣기",
   },
   ui: {
+    skipToContent: "본문으로 건너뛰기", composedSyllable: "만든 음절: {syllable}",
     homeAria: "한글 홈", mainNavigation: "주요 메뉴", lessonNavigation: "한글 수업", language: "언어",
     hearExample: "예시 듣기", playing: "재생 중", deviceVoice: "기기의 한국어 음성으로 듣기",
     audioUnavailable: "이 브라우저에서는 음성을 사용할 수 없습니다",
@@ -260,6 +264,7 @@ const tagalog: Dictionary = {
     explanationFinal: "Nagsisimula ang bloke sa {initial}, binibigyan ito ng patinig na {vowel}, at isinasara ng {final}.", reset: "Ibalik sa 가", hear: "Pakinggan ang {syllable}",
   },
   ui: {
+    skipToContent: "Lumaktaw sa nilalaman", composedSyllable: "Nabuong pantig: {syllable}",
     homeAria: "Pangunahing pahina ng Hangul", mainNavigation: "Pangunahing nabigasyon", lessonNavigation: "Mga aralin sa Hangul", language: "Wika",
     hearExample: "Pakinggan", playing: "Tumutugtog", deviceVoice: "Pakinggan gamit ang Korean voice ng device",
     audioUnavailable: "Walang speech synthesis sa browser na ito", audioNote: "Ginagamit ng mga audio preview ang Korean voice ng iyong device, kaya nag-iiba ang kalidad ayon sa browser at operating system.",
@@ -341,6 +346,7 @@ const spanish: Dictionary = {
     explanationFinal: "{initial} inicia el bloque, {vowel} le da la vocal y {final} lo cierra.", reset: "Restablecer a 가", hear: "Escuchar {syllable}",
   },
   ui: {
+    skipToContent: "Saltar al contenido", composedSyllable: "Sílaba formada: {syllable}",
     homeAria: "Inicio de Hangul", mainNavigation: "Navegación principal", lessonNavigation: "Lecciones de Hangul", language: "Idioma",
     hearExample: "Escuchar ejemplo", playing: "Reproduciendo", deviceVoice: "Reproducir con la voz coreana del dispositivo",
     audioUnavailable: "La síntesis de voz no está disponible en este navegador", audioNote: "Los ejemplos de audio usan la voz coreana de tu dispositivo; la calidad puede variar según el navegador y el sistema operativo.",
@@ -422,6 +428,7 @@ const cebuano: Dictionary = {
     explanationFinal: "Ang {initial} maoy sinugdanan, ang {vowel} maoy bokales, ug ang {final} maoy mosira sa bloke.", reset: "Ibalik sa 가", hear: "Paminawa ang {syllable}",
   },
   ui: {
+    skipToContent: "Laktawi ngadto sa sulod", composedSyllable: "Napormang silaba: {syllable}",
     homeAria: "Panid sa Hangul", mainNavigation: "Pangunang nabigasyon", lessonNavigation: "Mga leksiyon sa Hangul", language: "Pinulongan",
     hearExample: "Paminawa ang pananglitan", playing: "Nagpatugtog", deviceVoice: "Paminawa gamit ang Koreanong tingog sa device",
     audioUnavailable: "Dili magamit ang speech synthesis niini nga browser", audioNote: "Ang mga audio preview naggamit sa Koreanong tingog sa imong device, busa magkalahi ang kalidad depende sa browser ug operating system.",

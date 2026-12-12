@@ -52,9 +52,11 @@ function composeSyllable(initial: Jamo, vowel: Jamo, final: Jamo) {
 export function SyllableBuilder({
   copy,
   audioCopy,
+  composedSyllableLabel,
 }: {
   copy: BuilderCopy;
   audioCopy: { playing: string; deviceVoice: string; unavailable: string };
+  composedSyllableLabel: string;
 }) {
   const [initial, setInitial] = useState(INITIALS[0]);
   const [vowel, setVowel] = useState(VOWELS[0]);
@@ -75,7 +77,12 @@ export function SyllableBuilder({
 
       <div className={styles.resultPanel}>
         <p className={styles.resultLabel}>{copy.yourSyllable}</p>
-        <div className={styles.result} aria-live="polite" aria-label={`Composed syllable ${syllable}`}>
+        <div
+          className={styles.result}
+          lang="ko"
+          aria-live="polite"
+          aria-label={composedSyllableLabel.replace("{syllable}", syllable)}
+        >
           {syllable}
         </div>
         <div className={styles.equation} aria-hidden="true">
@@ -157,7 +164,7 @@ function JamoGroup({
             aria-label={`${item.name}, sound ${item.sound}`}
             onClick={() => onSelect(item)}
           >
-            <span>{item.character}</span>
+            <span lang="ko">{item.character}</span>
             <small>{item.sound}</small>
           </button>
         ))}

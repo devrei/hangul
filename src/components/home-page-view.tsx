@@ -14,7 +14,8 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
   const { home, builder, ui } = dictionary;
 
   return (
-    <main lang={localeInfo[locale].htmlLang}>
+    <main id="top" lang={localeInfo[locale].htmlLang}>
+      <a className="skip-link" href="#main-content">{ui.skipToContent}</a>
       <header className={styles.header}>
         <a className={styles.brand} href="#top" aria-label={ui.homeAria}>
           <span className={styles.brandMark} aria-hidden="true">한</span>
@@ -28,7 +29,7 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
         <LanguageSwitcher locale={locale} path="/" label={ui.language} />
       </header>
 
-      <section className={styles.hero} id="top">
+      <section className={styles.hero} id="main-content" tabIndex={-1}>
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>{home.eyebrow}</p>
           <h1>{home.heroLead}<span>{home.heroAccent}</span></h1>
@@ -37,7 +38,7 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
             {home.primaryAction}<span aria-hidden="true">↓</span>
           </a>
         </div>
-        <div className={styles.heroGlyph} aria-label="한">
+        <div className={styles.heroGlyph} aria-hidden="true">
           {home.orbit.map((label) => <span className={styles.orbitLabel} key={label}>{label}</span>)}
           <strong>한</strong>
           <p>{home.orbitCaption[0]}<br />{home.orbitCaption[1]}</p>
@@ -50,7 +51,11 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
           <h2>{home.builderTitle}</h2>
           <p>{home.builderIntro}</p>
         </div>
-        <SyllableBuilder copy={builder} audioCopy={{ playing: ui.playing, deviceVoice: ui.deviceVoice, unavailable: ui.audioUnavailable }} />
+        <SyllableBuilder
+          copy={builder}
+          audioCopy={{ playing: ui.playing, deviceVoice: ui.deviceVoice, unavailable: ui.audioUnavailable }}
+          composedSyllableLabel={ui.composedSyllable}
+        />
       </section>
 
       <section className={styles.principles} aria-label={home.learningPath}>
