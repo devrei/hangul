@@ -91,8 +91,25 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
     setSet(pick(questions, r));
     setAnswers([]);
     setStep(0);
+    // The address now opens this round directly, so it can be copied and shared.
+    history.replaceState(null, "", `#${r}-round`);
     requestAnimationFrame(() => top.current?.scrollIntoView({ block: "nearest" }));
   }
+
+  // A link to #letters-round or #spelling-round opens that round straight away.
+  useEffect(() => {
+    const open = () => {
+      const m = /^#(letters|spelling)-round$/.exec(location.hash);
+      if (!m) return;
+      start(m[1] as Round);
+      document.getElementById("play")?.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+    open();
+    window.addEventListener("hashchange", open);
+    return () => window.removeEventListener("hashchange", open);
+    // start only reads `questions`, which never changes on this page.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   function next() {
     setStep((s) => s + 1);
