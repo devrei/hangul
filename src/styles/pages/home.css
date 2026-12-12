@@ -7,7 +7,9 @@
 
 @layer pages {
   @scope (.home-page) to (.theme-toggle, .language-switcher, .syllable-builder) {
-    .header { width: min(1180px, calc(100% - 48px)); height: 88px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    /* Shares the site header's transition name: moving between home and a lesson swaps the two
+       headers in place instead of fading one over the other. */
+    .header { view-transition-name: site-header; width: min(1180px, calc(100% - 48px)); height: 88px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
     .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 16px; font-weight: 760; letter-spacing: -0.02em; }
     .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--on-deep); background: var(--deep); font-size: 18px; }
     .nav {

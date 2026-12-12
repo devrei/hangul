@@ -14,6 +14,8 @@
       justify-content: space-between;
       gap: 32px;
       border-bottom: 1px solid var(--line);
+      /* Held still while the page around it changes (motion.css). */
+      view-transition-name: site-header;
     }
 
     .brand {

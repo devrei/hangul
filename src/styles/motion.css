@@ -31,6 +31,16 @@
   ::view-transition-old(.forward), ::view-transition-new(.back) { --slide: -40px; }
   ::view-transition-new(.forward), ::view-transition-old(.back) { --slide: 40px; }
 
+  /* Page to page: a quick crossfade. The old page goes first, the new one follows. */
+  ::view-transition-old(.page) { animation: 120ms ease-in both fade-out; }
+  ::view-transition-new(.page) { animation: 200ms ease-out 60ms both fade-in; }
+
+  /* The header stays put while the page changes under it: no animation, and the old snapshot
+     is hidden so two headers never show at once. Above the page snapshots. */
+  ::view-transition-group(site-header) { animation: none; z-index: 1; }
+  ::view-transition-old(site-header) { display: none; }
+  ::view-transition-new(site-header) { animation: none; }
+
   /* Reduce motion: every change shows at once. */
   @media (prefers-reduced-motion: reduce) {
     ::view-transition-group(*),
