@@ -17,6 +17,29 @@ Router.
 - Hear letter names, examples, and composed syllables
 - Share lessons with rich social previews and canonical URLs
 - Switch among English, Korean, Tagalog, Mexican Spanish, and Cebuano
+- See how a language model does at Korean letters and spelling ([below](#can-ai-spell-korean))
+
+## Can AI spell Korean?
+
+An experiment on the site, at [/ai](https://devrei.github.io/hangul/ai/): a language
+model answers two kinds of question, and code checks every answer against a fixed key.
+
+- **Letters inside blocks:** split 닭 into ㄷ ㅏ ㄺ, build 했 from ㅎ ㅐ ㅆ, and so on.
+  Answers are computed from Unicode syllable arithmetic, for blocks from everyday words
+  and for blocks picked at random from all 11,172.
+- **Everyday spelling:** 22 well-known confusions (봬요 or 뵈요?), each with a link to the
+  National Institute of Korean Language page that answers it.
+
+First result, gpt-oss:20b on 12 December 2026: 77% on spelling, 39% on letters, and 6% on
+the letters of rare blocks.
+
+| What | Where |
+|---|---|
+| Questions | [`bench/questions/`](bench/questions), made by `npm run bench:questions` |
+| Spelling items and their sources | [`bench/spelling-items.json`](bench/spelling-items.json) |
+| Recorded runs, every reply in full | [`bench/runs/`](bench/runs) |
+| Run a model (Ollama) | `node bench/run.ts <model> [--track spelling]` |
+| Summarise a run | `node bench/report.ts bench/runs/<file>.jsonl` |
 
 ## Audio
 
