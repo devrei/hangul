@@ -85,6 +85,7 @@ type HomeCopy = {
   pathIntro: string;
   cards: Array<{ title: string; description: string }>;
   footer: string;
+  ai: { link: string; kicker: string; title: string; text: string; action: string };
 };
 
 type LessonCopy = {
@@ -136,6 +137,7 @@ const english: Dictionary = {
       { title: "Build real syllables", description: "Combine letters into blocks, then read your first Korean words." },
     ],
     footer: "Slowly, clearly—one block at a time.",
+    ai: { link: "AI test", kicker: "An experiment", title: "Can AI spell Korean?", text: "We asked a language model about the letters inside syllable blocks and about everyday spelling. Code checked every answer; see each one it got wrong.", action: "See the results" },
   },
   builder: {
     startingSound: "Starting sound", vowel: "Vowel", finalSound: "Final sound", optional: "optional",
@@ -174,6 +176,7 @@ const korean: Dictionary = {
       { title: "모음 놓기", description: "하늘, 땅, 사람이 어떻게 작은 시각 체계가 되었는지 살펴봅니다." },
       { title: "진짜 음절 만들기", description: "글자를 블록으로 합치고 첫 한국어 단어를 읽어 봅니다." },
     ], footer: "천천히, 또렷하게—한 음절씩.",
+    ai: { link: "AI 실험", kicker: "실험", title: "AI는 한글을 바르게 쓸까?", text: "언어 모델에게 음절 블록 속 글자와 자주 틀리는 맞춤법을 물었습니다. 모든 답은 코드로 채점했고, 틀린 답도 모두 보여 줍니다. (영어 페이지)", action: "결과 보기" },
   },
   builder: {
     startingSound: "첫소리", vowel: "모음", finalSound: "받침", optional: "선택", yourSyllable: "만든 음절",
@@ -261,6 +264,7 @@ const tagalog: Dictionary = {
       { title: "Ilagay ang mga patinig", description: "Tingnan kung paano naging maliit na biswal na sistema ang langit, lupa, at tao." },
       { title: "Bumuo ng tunay na mga pantig", description: "Pagsamahin ang mga titik sa mga bloke at basahin ang una mong salitang Koreano." },
     ], footer: "Dahan-dahan at malinaw—isang bloke bawat hakbang.",
+    ai: { link: "Pagsubok sa AI", kicker: "Isang eksperimento", title: "Marunong bang magbaybay ng Korean ang AI?", text: "Tinanong namin ang isang language model tungkol sa mga titik sa loob ng mga bloke ng pantig at sa karaniwang baybay. Code ang nagsuri sa bawat sagot; tingnan ang bawat mali nito. (Nasa Ingles ang pahina.)", action: "Tingnan ang resulta" },
   },
   builder: {
     startingSound: "Panimulang tunog", vowel: "Patinig", finalSound: "Pangwakas na tunog", optional: "opsyonal",
@@ -344,6 +348,7 @@ const spanish: Dictionary = {
       { title: "Coloca las vocales", description: "Observa cómo cielo, tierra y persona se convirtieron en un pequeño sistema visual." },
       { title: "Arma sílabas reales", description: "Combina letras en bloques y lee tus primeras palabras en coreano." },
     ], footer: "Despacio y con claridad, un bloque a la vez.",
+    ai: { link: "Prueba de IA", kicker: "Un experimento", title: "¿Sabe la IA escribir coreano?", text: "Le preguntamos a un modelo de lenguaje por las letras dentro de los bloques silábicos y por la ortografía de todos los días. Un programa revisó cada respuesta; mira cada una que falló. (Página en inglés.)", action: "Ver los resultados" },
   },
   builder: {
     startingSound: "Sonido inicial", vowel: "Vocal", finalSound: "Sonido final", optional: "opcional", yourSyllable: "Tu sílaba",
@@ -427,6 +432,7 @@ const cebuano: Dictionary = {
       { title: "Ibutang ang mga bokales", description: "Tan-awa kon giunsa sa langit, yuta, ug tawo pagkahimong gamay nga biswal nga sistema." },
       { title: "Paghimo og tinuod nga mga silaba", description: "Tigoma ang mga letra ngadto sa bloke ug basaha ang imong unang Koreanong mga pulong." },
     ], footer: "Hinay-hinay ug klaro—usa ka bloke matag higayon.",
+    ai: { link: "Pagsulay sa AI", kicker: "Usa ka eksperimento", title: "Kahibalo ba ang AI mosulat og Korean?", text: "Gipangutana namo ang usa ka language model bahin sa mga letra sulod sa mga bloke sa silaba ug sa adlaw-adlaw nga espeling. Code ang misusi sa matag tubag; tan-awa ang matag sayop niini. (Iningles ang panid.)", action: "Tan-awa ang resulta" },
   },
   builder: {
     startingSound: "Unang tingog", vowel: "Bokales", finalSound: "Kataposang tingog", optional: "opsyonal", yourSyllable: "Imong silaba",

@@ -25,6 +25,7 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
         <nav className={styles.nav} aria-label={ui.mainNavigation}>
           <a href="#builder">{home.tryIt}</a>
           <a href="#path">{home.learningPath}</a>
+          <Link href="/ai">{home.ai.link}</Link>
           <span className={styles.progressPill}>{home.progress}</span>
         </nav>
         <div className={styles.headerActions}>
@@ -86,6 +87,18 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className={styles.aiSection} aria-labelledby="ai-title">
+        <Link className={styles.aiCard} href="/ai">
+          <span className={styles.aiGlyph} aria-hidden="true" lang="ko">닭<small>ㄷ ㅏ ㄺ ?</small></span>
+          <span className={styles.aiCopy}>
+            <span className={styles.kicker}>{home.ai.kicker}</span>
+            <strong id="ai-title">{home.ai.title}</strong>
+            <span>{home.ai.text}</span>
+          </span>
+          <span className={styles.aiAction}>{home.ai.action}<span aria-hidden="true">→</span></span>
+        </Link>
       </section>
 
       <footer className={styles.footer}>
