@@ -1,0 +1,36 @@
+.builder { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(310px, .75fr); overflow: hidden; border: 1px solid rgba(255,255,255,.13); border-radius: 22px; background: rgba(255,255,255,.035); box-shadow: 0 30px 80px rgba(0,0,0,.24); }
+.controls { padding: 38px; display: grid; gap: 38px; }
+.group { min-width: 0; border: 0; }
+.group legend { margin-bottom: 13px; color: rgba(255,255,255,.55); font-size: 11px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.options { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+
+.jamoButton { min-width: 0; height: 70px; display: grid; place-items: center; align-content: center; gap: 2px; border: 1px solid rgba(255,255,255,.1); border-radius: 10px; color: rgba(255,255,255,.78); background: rgba(255,255,255,.045); cursor: pointer; transition: border-color 150ms ease, background 150ms ease, transform 150ms ease; }
+.jamoButton:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.32); }
+.jamoButton[data-selected="true"] { border-color: var(--gold); color: var(--ink); background: var(--gold); box-shadow: 0 8px 20px rgba(237,198,90,.14); }
+.jamoButton span { font-size: 24px; font-weight: 730; line-height: 1; }
+.jamoButton small { opacity: .62; font-size: 9px; font-weight: 750; }
+
+.resultPanel { padding: 38px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--ink); background: var(--cream); }
+.resultLabel { color: var(--muted); font-size: 10px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+.result { margin: 14px 0 20px; font-size: clamp(120px, 14vw, 180px); font-weight: 760; line-height: 1; letter-spacing: -.08em; }
+.equation { display: flex; align-items: center; gap: 8px; font-size: 18px; }
+.equation span, .equation strong { min-width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; background: white; }
+.equation strong { color: white; background: var(--coral); }
+.equation b { color: var(--muted); font-size: 12px; }
+.explanation { max-width: 310px; margin-top: 24px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.explanation strong { color: var(--ink); }
+.reset { margin-top: 20px; padding: 9px 12px; border: 0; border-bottom: 1px solid var(--line-strong); color: var(--muted); background: transparent; cursor: pointer; font: inherit; font-size: 11px; font-weight: 750; }
+.reset:hover { color: var(--ink); }
+
+@media (max-width: 900px) {
+  .builder { grid-template-columns: 1fr; }
+  .resultPanel { min-height: 430px; }
+}
+
+@media (max-width: 620px) {
+  .controls, .resultPanel { padding: 26px 20px; }
+  .controls { gap: 30px; }
+  .options { grid-template-columns: repeat(4, 1fr); }
+  .jamoButton { height: 64px; }
+  .resultPanel { min-height: 390px; }
+}
