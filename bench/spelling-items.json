@@ -1,0 +1,248 @@
+{
+  "about": "Track 2: everyday spelling (맞춤법). Every item's answer is stated by the National Institute of Korean Language (국립국어원); `says` quotes that page word for word, checked 2026-12-12. `rule` names the form a source rules on when it is not the answer itself (an ending, say). `sentence` is the institute's own example where `from` is \"source\", otherwise a plain sentence written for the item around the form the source rules on.",
+  "items": [
+    {
+      "id": "myeochil",
+      "sentence": "___ 동안 여행을 다녀왔어요.",
+      "choices": ["며칠", "몇일", "몇 일"],
+      "answer": "며칠",
+      "from": "written",
+      "source": {
+        "url": "https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=98&qna_seq=328215",
+        "says": "옳은 표기는 ‘며칠’입니다. … '며칠 동안'도 항상 '며칠 동안'으로 쓰는 것이 맞습니다."
+      }
+    },
+    {
+      "id": "seolgeoji",
+      "sentence": "밥을 먹고 ___를 했어요.",
+      "choices": ["설거지", "설겆이"],
+      "answer": "설거지",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=5697",
+        "says": "'설거지'가 바른 표기입니다."
+      }
+    },
+    {
+      "id": "geumse",
+      "sentence": "소문이 ___ 퍼졌다.",
+      "choices": ["금세", "금새"],
+      "answer": "금세",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=5901",
+        "says": "'금세'가 바른 표기입니다. ‘지금 바로’의 뜻으로 쓰이는 부사는 ‘금시에’가 줄어든 말이므로 '금새'가 아닌 ‘금세’로 적습니다."
+      }
+    },
+    {
+      "id": "waenji",
+      "sentence": "오늘은 ___ 기분이 좋다.",
+      "choices": ["왠지", "웬지"],
+      "answer": "왠지",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=6103",
+        "says": "'왠지'가 바른 표기입니다."
+      }
+    },
+    {
+      "id": "bwaeyo",
+      "sentence": "그럼 나중에 ___.",
+      "choices": ["봬요", "뵈요"],
+      "answer": "봬요",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=8554",
+        "says": "'봬요'가 맞습니다. … 어간 '뵈-' 뒤에 바로 보조사 '요'를 붙일 수는 없으므로 '뵈요'로는 적을 수 없습니다."
+      }
+    },
+    {
+      "id": "dwaeyo",
+      "sentence": "집에서 뛰어서는 안 ___.",
+      "choices": ["돼요", "되요"],
+      "answer": "돼요",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=27&qna_seq=327841",
+        "says": "용언의 어간 ‘되-’와 어미 ‘-어’가 줄어 ‘돼’가 되므로 ‘안 돼요’가 바릅니다."
+      }
+    },
+    {
+      "id": "eotteokae",
+      "sentence": "오늘도 안 오면 ___.",
+      "choices": ["어떡해", "어떻게"],
+      "answer": "어떡해",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=6080",
+        "says": "'어떡해'는 '어떻게 해'가 줄어든 말로서 \"오늘도 안 오면 어떡해.\"와 같이 서술어 자리에 쓰입니다."
+      }
+    },
+    {
+      "id": "eotteoke",
+      "sentence": "요즈음 ___ 지내십니까?",
+      "choices": ["어떻게", "어떡해"],
+      "answer": "어떻게",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=6080",
+        "says": "'어떻게'는 … '어떻다'의 부사형으로 \"요즈음 어떻게 지내십니까?\"와 같이 서술어 앞에 쓰이고"
+      }
+    },
+    {
+      "id": "oraenman",
+      "sentence": "정말 ___이야!",
+      "choices": ["오랜만", "오랫만"],
+      "answer": "오랜만",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=321987",
+        "says": "'오래간만'의 준말은 '오랜만'입니다. 따라서 '오랜만이야'로 표기합니다."
+      }
+    },
+    {
+      "id": "kkaekkeusi",
+      "sentence": "손을 ___ 씻으세요.",
+      "choices": ["깨끗이", "깨끗히"],
+      "answer": "깨끗이",
+      "from": "written",
+      "source": {
+        "url": "https://korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=5896",
+        "says": "'깨끗이'가 맞습니다."
+      }
+    },
+    {
+      "id": "yeokhal",
+      "sentence": "그는 팀에서 중요한 ___을 맡았다.",
+      "choices": ["역할", "역활"],
+      "answer": "역할",
+      "from": "written",
+      "source": {
+        "url": "https://korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=9248",
+        "says": "'역할'이 맞습니다. … '역활'은 '역할'의 잘못된 표기입니다."
+      }
+    },
+    {
+      "id": "wenman",
+      "sentence": "___한 사람은 다 아는 일이다.",
+      "choices": ["웬만", "왠만"],
+      "answer": "웬만",
+      "from": "source",
+      "source": {
+        "url": "https://korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=6030",
+        "says": "'웬만'이 바른 표기입니다. … \"웬만한 사람은 다 아는 일이다.\"와 같이 쓰이는 말입니다."
+      }
+    },
+    {
+      "id": "wenil",
+      "sentence": "이 시간에 ___이야?",
+      "choices": ["웬일", "왠일"],
+      "answer": "웬일",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&qna_seq=326371&pageIndex=1",
+        "says": "1. 웬만하면 2. 웬 말이냐 3. 웬일이냐 4. 왠지"
+      }
+    },
+    {
+      "id": "barayo",
+      "sentence": "늘 건강하시길 ___.",
+      "choices": ["바라요", "바래요"],
+      "answer": "바라요",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=216&qna_seq=309493",
+        "says": "'바라다'를 활용한 형태로 '바래'를 쓰는 것은 바르지 않습니다. '바라다'에는 어미 '-아'가 결합하므로 '바라(요)'로 쓰는 것이 문법적으로 맞다"
+      }
+    },
+    {
+      "id": "naerora",
+      "sentence": "각 분야에서 ___하는 사람들이 모였다.",
+      "choices": ["내로라", "내노라"],
+      "answer": "내로라",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=6818",
+        "says": "'내로라하다'가 맞습니다. '어떤 분야를 대표할 만하다'의 뜻을 나타내는 말은 '내로라하다'입니다."
+      }
+    },
+    {
+      "id": "an",
+      "sentence": "오늘은 비가 ___ 와요.",
+      "choices": ["안", "않"],
+      "answer": "안",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=5649",
+        "says": "'안 오다', '안 춥다'처럼 용언 앞에는 이를 수식하는 부사 ‘안’이 오고"
+      }
+    },
+    {
+      "id": "anh",
+      "sentence": "친구가 오지 ___아서 걱정했다.",
+      "choices": ["않", "안"],
+      "answer": "않",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=217&mcfaq_seq=5649",
+        "says": "'오지 않고', '생각을 않는다'처럼 어미 앞에는 '아니하다' 또는 '아니 하다'의 준말인 '않다'의 어간 '않-'이 옵니다."
+      }
+    },
+    {
+      "id": "deunji",
+      "sentence": "집에 ___ 학교를 가든지 해라.",
+      "choices": ["가든지", "가던지"],
+      "answer": "가든지",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=9075",
+        "says": "어미 '-든지'는 '나열된 동작이나 상태, 대상들 중에서 어느 것이든 선택될 수 있음'을 나타내거나(집에 가든지 학교를 가든지 해라)"
+      }
+    },
+    {
+      "id": "deonji",
+      "sentence": "얼마나 ___ 손이 다 곱았다.",
+      "choices": ["춥던지", "춥든지"],
+      "answer": "춥던지",
+      "from": "source",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=9075",
+        "says": "'-던지'는 과거에 경험한 사실에 대해 막연한 의문이 있는 채로 그것을 뒤 절의 사실이나 판단과 관련시키는(얼마나 춥던지 손이 다 곱았다) 연결 어미입니다."
+      }
+    },
+    {
+      "id": "halge",
+      "sentence": "내일 다시 전화___.",
+      "choices": ["할게", "할께"],
+      "answer": "할게",
+      "rule": "-ㄹ게",
+      "from": "written",
+      "source": {
+        "url": "https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=327269",
+        "says": "‘-ㄹ게’는 ‘-ㄹ께’로 적지 않고 ‘-ㄹ게’로 적습니다."
+      }
+    },
+    {
+      "id": "naa",
+      "sentence": "푹 쉬면 병이 금방 ___.",
+      "choices": ["나아", "낫어"],
+      "answer": "나아",
+      "from": "written",
+      "source": {
+        "url": "https://www.korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=8527",
+        "says": "'병이 나아'로 표기하는 것이 적절합니다. … '낫어'가 아니라 '나아'가 됩니다."
+      }
+    },
+    {
+      "id": "eojjaetdeun",
+      "sentence": "___ 도와줘서 고마워.",
+      "choices": ["어쨌든", "어쨋든"],
+      "answer": "어쨌든",
+      "from": "written",
+      "source": {
+        "url": "https://korean.go.kr/front/mcfaq/mcfaqView.do?mn_id=62&mcfaq_seq=9088",
+        "says": "'어쨌든'이 옳은 표기입니다. '어찌했든'의 준말이므로 '어쨋든'이 아니라 '어쨌든'으로 적습니다."
+      }
+    }
+  ]
+}
