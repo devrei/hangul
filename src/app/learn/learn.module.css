@@ -22,6 +22,14 @@
 .header nav small { color: var(--coral); font-size: 9px; }
 .headerActions { display: flex; align-items: center; gap: 8px; }
 
+@media (max-width: 900px) {
+  .header { gap: 12px; }
+  .header nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .headerActions { flex-shrink: 0; }
+  /* The links scroll sideways here: keep the page you are on in view by putting it first. */
+  .header nav a[aria-current="page"] { order: -1; }
+}
+
 @media (max-width: 620px) {
   .header { width: calc(100% - 32px); min-height: 72px; }
   .brand strong, .header nav small { display: none; }
