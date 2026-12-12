@@ -18,14 +18,21 @@
 
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Header, as on the lesson pages. */
-.header { width: var(--wide); min-height: 88px; margin: 0 auto; display: flex; align-items: center; gap: 32px; border-bottom: 1px solid var(--line); }
-.brand { display: flex; align-items: center; gap: 11px; }
-.brand > span { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--on-deep); background: var(--deep); font-size: 18px; }
-.brand strong { font-size: 16px; letter-spacing: -.02em; }
-.header nav { margin-left: auto; display: flex; gap: 6px; }
-.header nav a { padding: 9px 13px; border-radius: 9px; color: var(--muted); font-size: 13px; font-weight: 700; }
-.header nav a:hover { color: var(--ink); background: var(--surface); }
+/* Sections of this page, under the site header; sticks while reading. */
+.subnav {
+  position: sticky; top: 0; z-index: 20;
+  padding: 10px max(24px, calc((100vw - 1180px) / 2));
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+}
+.subnavTitle { font-size: 13px; font-weight: 800; letter-spacing: -.01em; }
+.subnav div { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.subnav a { padding: 7px 12px; border-radius: 999px; color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.subnav a:hover { color: var(--ink); background: var(--surface); }
+.subnav a[aria-current] { color: var(--on-deep); background: var(--deep); }
+:global(html):has(.subnav) { scroll-padding-top: 64px; }
 
 /* Hero. */
 .hero { width: var(--wide); margin: 0 auto; padding: 88px 0 72px; }
@@ -155,9 +162,8 @@
 
 @media (max-width: 620px) {
   .page { --wide: calc(100% - 32px); }
-  .header { min-height: 72px; gap: 12px; }
-  .brand strong { display: none; }
-  .header nav a { padding: 8px; }
+  .subnavTitle { display: none; }
+  .subnav { padding-inline: 16px; }
   .hero { padding: 60px 0 56px; }
   .intro { font-size: 16px; }
   .section, .band { padding-block: 72px; }

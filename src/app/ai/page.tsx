@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LetterChart } from "@/components/ai-letter-chart";
 import { AiMistakes, type Mistake } from "@/components/ai-mistakes";
-import { ThemeToggle } from "@/components/theme-toggle";
-import { dictionaries } from "@/lib/i18n";
+import { AiSubnav } from "@/components/ai-subnav";
+import { SiteHeader } from "@/components/site-header";
+import { dictionaries, getLessons } from "@/lib/i18n";
 import { letterAsks, runs, score, spellingItems, tally, type RunRecord } from "@/lib/bench/results.ts";
 import { SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
 import styles from "./ai.module.css";
@@ -86,17 +87,8 @@ export default function AiPage() {
   return (
     <main className={styles.page} lang="en">
       <a className="skip-link" href="#main-content">{ui.skipToContent}</a>
-      <header className={styles.header}>
-        <Link className={styles.brand} href="/" aria-label={ui.homeAria}>
-          <span aria-hidden="true">한</span><strong>Hangul</strong>
-        </Link>
-        <nav aria-label="Page sections">
-          <a href="#letters">Letters</a>
-          <a href="#spelling">Spelling</a>
-          <a href="#how">How it works</a>
-        </nav>
-        <ThemeToggle lightLabel={ui.switchToLightTheme} darkLabel={ui.switchToDarkTheme} />
-      </header>
+      <SiteHeader dictionary={dictionaries.en} lessons={getLessons("en")} locale="en" current="ai" languagePath="/" />
+      <AiSubnav />
 
       <section className={styles.hero} id="main-content" tabIndex={-1}>
         <p className={styles.eyebrow}>An experiment · recorded {longDate(letters.day)}</p>
