@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { PronounceButton } from "./pronounce-button";
 import styles from "./syllable-builder.module.css";
 
 type Jamo = {
@@ -76,13 +77,16 @@ export function SyllableBuilder() {
           <strong>{initial.name}</strong> begins the block, <strong>{vowel.name}</strong> gives it a voice
           {final.index > 0 ? <>, and <strong>{final.name}</strong> closes it.</> : "."}
         </p>
-        <button
-          className={styles.reset}
-          type="button"
-          onClick={() => { setInitial(INITIALS[0]); setVowel(VOWELS[0]); setFinal(FINALS[0]); }}
-        >
-          Reset to 가
-        </button>
+        <div className={styles.actions}>
+          <PronounceButton label={`Hear ${syllable}`} text={syllable} />
+          <button
+            className={styles.reset}
+            type="button"
+            onClick={() => { setInitial(INITIALS[0]); setVowel(VOWELS[0]); setFinal(FINALS[0]); }}
+          >
+            Reset to 가
+          </button>
+        </div>
       </div>
     </div>
   );

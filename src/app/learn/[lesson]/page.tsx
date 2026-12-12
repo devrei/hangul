@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PronounceButton } from "@/components/pronounce-button";
 import { findLesson, lessons } from "@/lib/lessons";
 import styles from "./lesson.module.css";
 
@@ -52,10 +53,13 @@ export default async function LessonPage(props: PageProps<"/learn/[lesson]">) {
             <div>
               <h2>{example.label}</h2>
               <p>{example.detail}</p>
+              <PronounceButton compact label="Hear example" text={example.audioText} />
             </div>
           </div>
         ))}
       </section>
+
+      <p className={styles.audioNote}>Audio previews use your device&apos;s Korean voice, so voice quality varies by browser and operating system.</p>
 
       {lesson.reference && (
         <section className={styles.reference}>

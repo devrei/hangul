@@ -14,6 +14,7 @@
 .example > strong { color: var(--lesson-color); font-size: 72px; text-align: center; }
 .example h2 { font-size: 18px; letter-spacing: -.02em; }
 .example p { margin-top: 9px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.audioNote { margin-top: 14px; color: var(--muted); font-size: 10px; text-align: right; }
 
 .reference { margin-top: 100px; display: grid; grid-template-columns: .72fr 1.28fr; gap: 80px; }
 .sectionIntroduction > p, .patterns article > p { color: var(--lesson-color); font-size: 11px; font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
@@ -68,6 +69,7 @@
   .hero { min-height: auto; }
   .summary { font-size: 16px; }
   .examples { margin-top: 52px; }
+  .audioNote { text-align: left; }
   .example { min-height: 210px; padding: 24px 20px; grid-template-columns: 76px 1fr; gap: 20px; }
   .example > strong { font-size: 54px; }
   .reference { margin-top: 72px; }
