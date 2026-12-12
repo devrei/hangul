@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { localeInfo, localePath, locales, type Locale } from "@/lib/i18n";
-import styles from "./language-switcher.module.css";
 
 export function LanguageSwitcher({
   locale,
@@ -18,12 +17,12 @@ export function LanguageSwitcher({
   const path = providedPath ?? stripLocale(pathname, locale);
 
   return (
-    <details className={styles.switcher}>
+    <details className="language-switcher">
       <summary aria-label={label} title={label}>
         <span aria-hidden="true">文</span>
-        <span>{localeInfo[locale].label}</span>
+        <span className="label">{localeInfo[locale].label}</span>
       </summary>
-      <div>
+      <div className="menu">
         {locales.map((option) => (
           <Link
             aria-current={option === locale ? "page" : undefined}
