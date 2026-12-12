@@ -12,6 +12,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    {
+      url: `${SITE_URL}/ai/`,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
     ...locales.flatMap((locale) => [
       ...(locale === "en" ? [] : [{
         url: `${SITE_URL}${localePath(locale)}/`,
