@@ -1,0 +1,27 @@
+/* The ◐ / ☀ theme button. One element, so a class with nesting is enough: @scope earns its
+   place where a component has parts inside it. */
+
+@layer components {
+  .theme-toggle {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    color: var(--muted);
+    background: var(--surface);
+    cursor: pointer;
+    font: inherit;
+    font-size: 16px;
+    transition: color 150ms ease, border-color 150ms ease, background 150ms ease, transform 150ms ease;
+
+    &:hover {
+      color: var(--ink);
+      border-color: var(--line-strong);
+      background: var(--surface-solid);
+      transform: rotate(8deg);
+    }
+  }
+}

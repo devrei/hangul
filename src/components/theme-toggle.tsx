@@ -1,7 +1,6 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import styles from "./theme-toggle.module.css";
 
 type Theme = "light" | "dark";
 const themeChangeEvent = "hangul-theme-change";
@@ -38,7 +37,7 @@ export function ThemeToggle({
 
   return (
     <button
-      className={styles.toggle}
+      className="theme-toggle"
       type="button"
       onClick={toggleTheme}
       aria-label={nextThemeLabel}
