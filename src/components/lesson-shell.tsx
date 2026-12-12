@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Lesson } from "@/lib/lessons";
 import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
 import { LanguageSwitcher } from "./language-switcher";
+import { ThemeToggle } from "./theme-toggle";
 import styles from "@/app/learn/learn.module.css";
 
 export function LessonShell({ children, dictionary, lessons, locale }: {
@@ -24,7 +25,10 @@ export function LessonShell({ children, dictionary, lessons, locale }: {
             </Link>
           ))}
         </nav>
-        <LanguageSwitcher locale={locale} label={dictionary.ui.language} />
+        <div className={styles.headerActions}>
+          <ThemeToggle lightLabel={dictionary.ui.switchToLightTheme} darkLabel={dictionary.ui.switchToDarkTheme} />
+          <LanguageSwitcher locale={locale} label={dictionary.ui.language} />
+        </div>
       </header>
       {children}
     </main>

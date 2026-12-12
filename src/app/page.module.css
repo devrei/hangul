@@ -9,10 +9,11 @@
 }
 
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 16px; font-weight: 760; letter-spacing: -0.02em; }
-.brandMark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--paper); background: var(--ink); font-size: 18px; }
+.brandMark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--on-deep); background: var(--deep); font-size: 18px; }
 .nav { display: flex; align-items: center; gap: 28px; color: var(--muted); font-size: 13px; font-weight: 650; }
 .nav a:hover { color: var(--ink); }
-.progressPill { padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); background: rgba(255, 255, 255, 0.35); }
+.progressPill { padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); background: var(--surface); }
+.headerActions { display: flex; align-items: center; gap: 8px; }
 
 .hero {
   width: min(1180px, calc(100% - 48px));
@@ -38,15 +39,15 @@
   align-items: center;
   gap: 28px;
   border-radius: 12px;
-  color: white;
-  background: var(--ink);
+  color: var(--on-deep);
+  background: var(--deep);
   font-size: 14px;
   font-weight: 750;
-  box-shadow: 0 12px 30px rgba(24, 35, 31, 0.16);
+  box-shadow: 0 12px 30px var(--shadow);
   transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
-.primaryAction:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(24, 35, 31, 0.22); }
+.primaryAction:hover { transform: translateY(-2px); box-shadow: 0 16px 34px var(--shadow); }
 .primaryAction span { font-size: 20px; line-height: 1; }
 
 .heroGlyph {
@@ -56,10 +57,10 @@
   place-items: center;
   border-radius: 50%;
   border: 1px solid var(--line-strong);
-  background: radial-gradient(circle at center, rgba(255,255,255,.7) 0 33%, transparent 34%), conic-gradient(from 15deg, rgba(232,92,65,.13), rgba(237,198,90,.18), rgba(15,107,97,.12), rgba(232,92,65,.13));
+  background: radial-gradient(circle at center, var(--hero-center) 0 33%, transparent 34%), conic-gradient(from 15deg, rgba(232,92,65,.13), rgba(237,198,90,.18), rgba(15,107,97,.12), rgba(232,92,65,.13));
 }
 
-.heroGlyph::before, .heroGlyph::after { content: ""; position: absolute; border-radius: 50%; border: 1px dashed rgba(24, 35, 31, 0.18); }
+.heroGlyph::before, .heroGlyph::after { content: ""; position: absolute; border-radius: 50%; border: 1px dashed var(--orbit-line); }
 .heroGlyph::before { inset: 12%; }
 .heroGlyph::after { inset: 29%; }
 .heroGlyph strong { position: relative; z-index: 1; font-size: clamp(112px, 14vw, 180px); line-height: 1; letter-spacing: -0.08em; }
@@ -70,7 +71,7 @@
 .orbitLabel:nth-of-type(2) { top: 22%; right: 2%; }
 .orbitLabel:nth-of-type(3) { bottom: 18%; left: 5%; }
 
-.builderSection { padding: 104px max(24px, calc((100vw - 1180px) / 2)); background: var(--ink); color: white; }
+.builderSection { padding: 104px max(24px, calc((100vw - 1180px) / 2)); background: var(--deep); color: var(--on-deep); }
 .sectionHeading { max-width: 600px; margin-bottom: 48px; }
 .sectionHeading h2, .pathIntro h2 { margin-top: 12px; font-family: var(--font-display); font-size: clamp(38px, 4.6vw, 62px); line-height: 1.02; letter-spacing: -0.045em; }
 .sectionHeading > p:last-child, .pathIntro > p:last-child { max-width: 520px; margin-top: 18px; color: rgba(255,255,255,.62); font-size: 16px; line-height: 1.6; }
@@ -85,7 +86,7 @@
 .pathIntro { position: sticky; top: 40px; align-self: start; }
 .pathIntro > p:last-child { color: var(--muted); }
 .pathList { display: grid; gap: 18px; list-style: none; }
-.pathCard { position: relative; min-height: 210px; padding: 28px 32px; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.45); transition: transform 180ms ease, border-color 180ms ease; }
+.pathCard { position: relative; min-height: 210px; padding: 28px 32px; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); transition: transform 180ms ease, border-color 180ms ease; }
 .pathCard:hover { transform: translateY(-3px); border-color: var(--card-color); }
 .pathCard::after { content: ""; position: absolute; right: -45px; bottom: -80px; width: 190px; height: 190px; border-radius: 50%; opacity: .16; background: var(--card-color); }
 .pathCard[data-color="coral"] { --card-color: var(--coral); }
@@ -97,7 +98,7 @@
 .pathCard > p { max-width: 420px; margin-top: 9px; color: var(--muted); font-size: 14px; line-height: 1.55; }
 .cardArrow { position: absolute; right: 28px; bottom: 24px; z-index: 1; font-size: 22px; }
 
-.footer { padding: 70px 24px; text-align: center; color: white; background: var(--green); }
+.footer { padding: 70px 24px; text-align: center; color: var(--on-footer); background: var(--footer); }
 .footer span { font-size: clamp(34px, 5vw, 64px); font-weight: 750; letter-spacing: -.04em; }
 .footer p { margin-top: 9px; color: rgba(255,255,255,.65); font-size: 13px; }
 .disclaimer { max-width: 620px; margin-top: 28px; color: rgba(255,255,255,.78); font-size: 12px; line-height: 1.55; }

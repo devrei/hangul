@@ -2,6 +2,7 @@ import Link from "next/link";
 import { localeInfo, localePath, type Dictionary, type Locale } from "@/lib/i18n";
 import { LanguageSwitcher } from "./language-switcher";
 import { SyllableBuilder } from "./syllable-builder";
+import { ThemeToggle } from "./theme-toggle";
 import styles from "@/app/page.module.css";
 
 const lessonCards = [
@@ -26,7 +27,10 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
           <a href="#path">{home.learningPath}</a>
           <span className={styles.progressPill}>{home.progress}</span>
         </nav>
-        <LanguageSwitcher locale={locale} path="/" label={ui.language} />
+        <div className={styles.headerActions}>
+          <ThemeToggle lightLabel={ui.switchToLightTheme} darkLabel={ui.switchToDarkTheme} />
+          <LanguageSwitcher locale={locale} path="/" label={ui.language} />
+        </div>
       </header>
 
       <section className={styles.hero} id="main-content" tabIndex={-1}>

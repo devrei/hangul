@@ -12,13 +12,14 @@
 }
 
 .brand { display: flex; align-items: center; gap: 11px; }
-.brand > span { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--paper); background: var(--ink); font-size: 18px; }
+.brand > span { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--on-deep); background: var(--deep); font-size: 18px; }
 .brand strong { font-size: 16px; letter-spacing: -.02em; }
 
 .header nav { margin-left: auto; display: flex; align-items: stretch; gap: 8px; }
 .header nav a { min-width: 74px; padding: 9px 13px; display: flex; align-items: center; gap: 8px; border-radius: 9px; color: var(--muted); font-weight: 720; }
-.header nav a:hover { color: var(--ink); background: rgba(255,255,255,.45); }
+.header nav a:hover { color: var(--ink); background: var(--surface); }
 .header nav small { color: var(--coral); font-size: 9px; }
+.headerActions { display: flex; align-items: center; gap: 8px; }
 
 @media (max-width: 620px) {
   .header { width: calc(100% - 32px); min-height: 72px; }

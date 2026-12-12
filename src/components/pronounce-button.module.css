@@ -7,7 +7,7 @@
   border: 1px solid var(--line-strong);
   border-radius: 999px;
   color: var(--ink);
-  background: rgba(255, 255, 255, .62);
+  background: var(--surface);
   cursor: pointer;
   font: inherit;
   font-size: 11px;
@@ -18,7 +18,7 @@
 .button:hover:not(:disabled) {
   transform: translateY(-1px);
   border-color: currentColor;
-  background: white;
+  background: var(--surface-solid);
 }
 
 .button:focus-visible {

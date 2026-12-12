@@ -6,7 +6,7 @@
 
 .jamoButton { min-width: 0; height: 70px; display: grid; place-items: center; align-content: center; gap: 2px; border: 1px solid rgba(255,255,255,.1); border-radius: 10px; color: rgba(255,255,255,.78); background: rgba(255,255,255,.045); cursor: pointer; transition: border-color 150ms ease, background 150ms ease, transform 150ms ease; }
 .jamoButton:hover { transform: translateY(-2px); border-color: rgba(255,255,255,.32); }
-.jamoButton[data-selected="true"] { border-color: var(--gold); color: var(--ink); background: var(--gold); box-shadow: 0 8px 20px rgba(237,198,90,.14); }
+.jamoButton[data-selected="true"] { border-color: var(--gold); color: var(--deep); background: var(--gold); box-shadow: 0 8px 20px rgba(237,198,90,.14); }
 .jamoButton span { font-size: 24px; font-weight: 730; line-height: 1; }
 .jamoButton small { opacity: .62; font-size: 9px; font-weight: 750; }
 
@@ -14,8 +14,8 @@
 .resultLabel { color: var(--muted); font-size: 10px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
 .result { margin: 14px 0 20px; font-size: clamp(120px, 14vw, 180px); font-weight: 760; line-height: 1; letter-spacing: -.08em; }
 .equation { display: flex; align-items: center; gap: 8px; font-size: 18px; }
-.equation span, .equation strong { min-width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; background: white; }
-.equation strong { color: white; background: var(--coral); }
+.equation span, .equation strong { min-width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; background: var(--surface-solid); }
+.equation strong { color: var(--deep); background: var(--coral); }
 .equation b { color: var(--muted); font-size: 12px; }
 .explanation { max-width: 310px; margin-top: 24px; color: var(--muted); font-size: 13px; line-height: 1.55; }
 .explanation strong { color: var(--ink); }
