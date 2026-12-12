@@ -5,12 +5,17 @@
 //                           Two-part letters may be written either way: ㄺ or ㄹ ㄱ.
 //   block (build, swap)     the first syllable block in the line must be the answer.
 //   final                   as letters; for "none", a line with no letter that says none/없음.
+//   choose (spelling)       the line must be one of the choices; failing that, exactly one
+//                           choice must appear in it (a reply that copies the whole sentence).
 // A reply with no answer to read is "unparsed", kept apart from "wrong".
 
 import type { Difference } from "../hangul/compare.ts"
 import { compareBlocks } from "../hangul/compare.ts"
 import { flatten, isBlock, lettersIn } from "../hangul/jamo.ts"
 import type { LetterQuestion } from "./letters.ts"
+import type { SpellingQuestion } from "./spelling.ts"
+
+export type Question = LetterQuestion | SpellingQuestion
 
 export type Verdict = "correct" | "wrong" | "unparsed"
 
@@ -33,9 +38,10 @@ export function answerLine(reply: string): string | null {
   return whole.length > 0 && whole.length <= 40 && !whole.includes("\n") ? whole : null
 }
 
-export function grade(q: LetterQuestion, reply: string): Grade {
+export function grade(q: Question, reply: string): Grade {
   const line = answerLine(reply)
   if (line === null || line === "") return { verdict: "unparsed", got: "" }
+  if (q.track === "spelling") return gradeChoice(q, line)
   switch (q.task) {
     case "split":
     case "spell":
@@ -67,4 +73,18 @@ function gradeBlock(answer: string, line: string): Grade {
   if (!got) return { verdict: "unparsed", got: "" }
   if (got === answer) return { verdict: "correct", got }
   return { verdict: "wrong", got, differences: compareBlocks(answer, got) ?? undefined }
+}
+
+/** Quotes, brackets and end punctuation a model may put round its choice. */
+const WRAPPING = /^[\s"'“”‘’「」『』()[\]<>]+|[\s"'“”‘’「」『』()[\]<>.,!?。]+$/g
+
+function gradeChoice(q: SpellingQuestion, line: string): Grade {
+  const bare = line.replace(WRAPPING, "").replace(/\s+/g, " ")
+  let got = q.choices.find((c) => c === bare)
+  if (!got) {
+    const inLine = q.choices.filter((c) => bare.includes(c))
+    if (inLine.length === 1) got = inLine[0]
+  }
+  if (!got) return { verdict: "unparsed", got: "" }
+  return { verdict: got === q.answer ? "correct" : "wrong", got }
 }

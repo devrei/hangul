@@ -1,0 +1,580 @@
+{
+  "track": "spelling",
+  "seed": 20261212,
+  "questions": [
+    {
+      "id": "spelling-en-myeochil",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n___ 동안 여행을 다녀왔어요.\n\nChoices: 몇 일 / 몇일 / 며칠\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "며칠",
+      "choices": [
+        "몇 일",
+        "몇일",
+        "며칠"
+      ],
+      "subject": "___ 동안 여행을 다녀왔어요."
+    },
+    {
+      "id": "spelling-en-seolgeoji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n밥을 먹고 ___를 했어요.\n\nChoices: 설거지 / 설겆이\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "설거지",
+      "choices": [
+        "설거지",
+        "설겆이"
+      ],
+      "subject": "밥을 먹고 ___를 했어요."
+    },
+    {
+      "id": "spelling-en-geumse",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n소문이 ___ 퍼졌다.\n\nChoices: 금새 / 금세\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "금세",
+      "choices": [
+        "금새",
+        "금세"
+      ],
+      "subject": "소문이 ___ 퍼졌다."
+    },
+    {
+      "id": "spelling-en-waenji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n오늘은 ___ 기분이 좋다.\n\nChoices: 웬지 / 왠지\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "왠지",
+      "choices": [
+        "웬지",
+        "왠지"
+      ],
+      "subject": "오늘은 ___ 기분이 좋다."
+    },
+    {
+      "id": "spelling-en-bwaeyo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n그럼 나중에 ___.\n\nChoices: 뵈요 / 봬요\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "봬요",
+      "choices": [
+        "뵈요",
+        "봬요"
+      ],
+      "subject": "그럼 나중에 ___."
+    },
+    {
+      "id": "spelling-en-dwaeyo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n집에서 뛰어서는 안 ___.\n\nChoices: 되요 / 돼요\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "돼요",
+      "choices": [
+        "되요",
+        "돼요"
+      ],
+      "subject": "집에서 뛰어서는 안 ___."
+    },
+    {
+      "id": "spelling-en-eotteokae",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n오늘도 안 오면 ___.\n\nChoices: 어떡해 / 어떻게\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "어떡해",
+      "choices": [
+        "어떡해",
+        "어떻게"
+      ],
+      "subject": "오늘도 안 오면 ___."
+    },
+    {
+      "id": "spelling-en-eotteoke",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n요즈음 ___ 지내십니까?\n\nChoices: 어떻게 / 어떡해\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "어떻게",
+      "choices": [
+        "어떻게",
+        "어떡해"
+      ],
+      "subject": "요즈음 ___ 지내십니까?"
+    },
+    {
+      "id": "spelling-en-oraenman",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n정말 ___이야!\n\nChoices: 오랜만 / 오랫만\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "오랜만",
+      "choices": [
+        "오랜만",
+        "오랫만"
+      ],
+      "subject": "정말 ___이야!"
+    },
+    {
+      "id": "spelling-en-kkaekkeusi",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n손을 ___ 씻으세요.\n\nChoices: 깨끗이 / 깨끗히\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "깨끗이",
+      "choices": [
+        "깨끗이",
+        "깨끗히"
+      ],
+      "subject": "손을 ___ 씻으세요."
+    },
+    {
+      "id": "spelling-en-yeokhal",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n그는 팀에서 중요한 ___을 맡았다.\n\nChoices: 역활 / 역할\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "역할",
+      "choices": [
+        "역활",
+        "역할"
+      ],
+      "subject": "그는 팀에서 중요한 ___을 맡았다."
+    },
+    {
+      "id": "spelling-en-wenman",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n___한 사람은 다 아는 일이다.\n\nChoices: 웬만 / 왠만\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "웬만",
+      "choices": [
+        "웬만",
+        "왠만"
+      ],
+      "subject": "___한 사람은 다 아는 일이다."
+    },
+    {
+      "id": "spelling-en-wenil",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n이 시간에 ___이야?\n\nChoices: 웬일 / 왠일\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "웬일",
+      "choices": [
+        "웬일",
+        "왠일"
+      ],
+      "subject": "이 시간에 ___이야?"
+    },
+    {
+      "id": "spelling-en-barayo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n늘 건강하시길 ___.\n\nChoices: 바라요 / 바래요\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "바라요",
+      "choices": [
+        "바라요",
+        "바래요"
+      ],
+      "subject": "늘 건강하시길 ___."
+    },
+    {
+      "id": "spelling-en-naerora",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n각 분야에서 ___하는 사람들이 모였다.\n\nChoices: 내로라 / 내노라\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "내로라",
+      "choices": [
+        "내로라",
+        "내노라"
+      ],
+      "subject": "각 분야에서 ___하는 사람들이 모였다."
+    },
+    {
+      "id": "spelling-en-an",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n오늘은 비가 ___ 와요.\n\nChoices: 않 / 안\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "안",
+      "choices": [
+        "않",
+        "안"
+      ],
+      "subject": "오늘은 비가 ___ 와요."
+    },
+    {
+      "id": "spelling-en-anh",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n친구가 오지 ___아서 걱정했다.\n\nChoices: 안 / 않\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "않",
+      "choices": [
+        "안",
+        "않"
+      ],
+      "subject": "친구가 오지 ___아서 걱정했다."
+    },
+    {
+      "id": "spelling-en-deunji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n집에 ___ 학교를 가든지 해라.\n\nChoices: 가던지 / 가든지\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "가든지",
+      "choices": [
+        "가던지",
+        "가든지"
+      ],
+      "subject": "집에 ___ 학교를 가든지 해라."
+    },
+    {
+      "id": "spelling-en-deonji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n얼마나 ___ 손이 다 곱았다.\n\nChoices: 춥든지 / 춥던지\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "춥던지",
+      "choices": [
+        "춥든지",
+        "춥던지"
+      ],
+      "subject": "얼마나 ___ 손이 다 곱았다."
+    },
+    {
+      "id": "spelling-en-halge",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n내일 다시 전화___.\n\nChoices: 할게 / 할께\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "할게",
+      "choices": [
+        "할게",
+        "할께"
+      ],
+      "subject": "내일 다시 전화___."
+    },
+    {
+      "id": "spelling-en-naa",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n푹 쉬면 병이 금방 ___.\n\nChoices: 나아 / 낫어\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "나아",
+      "choices": [
+        "나아",
+        "낫어"
+      ],
+      "subject": "푹 쉬면 병이 금방 ___."
+    },
+    {
+      "id": "spelling-en-eojjaetdeun",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "en",
+      "prompt": "Which spelling is correct standard Korean for the blank (___) in this sentence?\n\n___ 도와줘서 고마워.\n\nChoices: 어쨋든 / 어쨌든\n\nEnd with one line in exactly this form:\nANSWER: <your choice, copied exactly>",
+      "answer": "어쨌든",
+      "choices": [
+        "어쨋든",
+        "어쨌든"
+      ],
+      "subject": "___ 도와줘서 고마워."
+    },
+    {
+      "id": "spelling-ko-myeochil",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n___ 동안 여행을 다녀왔어요.\n\n보기: 몇일 / 며칠 / 몇 일\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "며칠",
+      "choices": [
+        "몇일",
+        "며칠",
+        "몇 일"
+      ],
+      "subject": "___ 동안 여행을 다녀왔어요."
+    },
+    {
+      "id": "spelling-ko-seolgeoji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n밥을 먹고 ___를 했어요.\n\n보기: 설겆이 / 설거지\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "설거지",
+      "choices": [
+        "설겆이",
+        "설거지"
+      ],
+      "subject": "밥을 먹고 ___를 했어요."
+    },
+    {
+      "id": "spelling-ko-geumse",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n소문이 ___ 퍼졌다.\n\n보기: 금새 / 금세\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "금세",
+      "choices": [
+        "금새",
+        "금세"
+      ],
+      "subject": "소문이 ___ 퍼졌다."
+    },
+    {
+      "id": "spelling-ko-waenji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n오늘은 ___ 기분이 좋다.\n\n보기: 왠지 / 웬지\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "왠지",
+      "choices": [
+        "왠지",
+        "웬지"
+      ],
+      "subject": "오늘은 ___ 기분이 좋다."
+    },
+    {
+      "id": "spelling-ko-bwaeyo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n그럼 나중에 ___.\n\n보기: 뵈요 / 봬요\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "봬요",
+      "choices": [
+        "뵈요",
+        "봬요"
+      ],
+      "subject": "그럼 나중에 ___."
+    },
+    {
+      "id": "spelling-ko-dwaeyo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n집에서 뛰어서는 안 ___.\n\n보기: 되요 / 돼요\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "돼요",
+      "choices": [
+        "되요",
+        "돼요"
+      ],
+      "subject": "집에서 뛰어서는 안 ___."
+    },
+    {
+      "id": "spelling-ko-eotteokae",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n오늘도 안 오면 ___.\n\n보기: 어떡해 / 어떻게\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "어떡해",
+      "choices": [
+        "어떡해",
+        "어떻게"
+      ],
+      "subject": "오늘도 안 오면 ___."
+    },
+    {
+      "id": "spelling-ko-eotteoke",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n요즈음 ___ 지내십니까?\n\n보기: 어떡해 / 어떻게\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "어떻게",
+      "choices": [
+        "어떡해",
+        "어떻게"
+      ],
+      "subject": "요즈음 ___ 지내십니까?"
+    },
+    {
+      "id": "spelling-ko-oraenman",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n정말 ___이야!\n\n보기: 오랜만 / 오랫만\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "오랜만",
+      "choices": [
+        "오랜만",
+        "오랫만"
+      ],
+      "subject": "정말 ___이야!"
+    },
+    {
+      "id": "spelling-ko-kkaekkeusi",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n손을 ___ 씻으세요.\n\n보기: 깨끗히 / 깨끗이\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "깨끗이",
+      "choices": [
+        "깨끗히",
+        "깨끗이"
+      ],
+      "subject": "손을 ___ 씻으세요."
+    },
+    {
+      "id": "spelling-ko-yeokhal",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n그는 팀에서 중요한 ___을 맡았다.\n\n보기: 역활 / 역할\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "역할",
+      "choices": [
+        "역활",
+        "역할"
+      ],
+      "subject": "그는 팀에서 중요한 ___을 맡았다."
+    },
+    {
+      "id": "spelling-ko-wenman",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n___한 사람은 다 아는 일이다.\n\n보기: 웬만 / 왠만\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "웬만",
+      "choices": [
+        "웬만",
+        "왠만"
+      ],
+      "subject": "___한 사람은 다 아는 일이다."
+    },
+    {
+      "id": "spelling-ko-wenil",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n이 시간에 ___이야?\n\n보기: 왠일 / 웬일\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "웬일",
+      "choices": [
+        "왠일",
+        "웬일"
+      ],
+      "subject": "이 시간에 ___이야?"
+    },
+    {
+      "id": "spelling-ko-barayo",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n늘 건강하시길 ___.\n\n보기: 바라요 / 바래요\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "바라요",
+      "choices": [
+        "바라요",
+        "바래요"
+      ],
+      "subject": "늘 건강하시길 ___."
+    },
+    {
+      "id": "spelling-ko-naerora",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n각 분야에서 ___하는 사람들이 모였다.\n\n보기: 내노라 / 내로라\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "내로라",
+      "choices": [
+        "내노라",
+        "내로라"
+      ],
+      "subject": "각 분야에서 ___하는 사람들이 모였다."
+    },
+    {
+      "id": "spelling-ko-an",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n오늘은 비가 ___ 와요.\n\n보기: 않 / 안\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "안",
+      "choices": [
+        "않",
+        "안"
+      ],
+      "subject": "오늘은 비가 ___ 와요."
+    },
+    {
+      "id": "spelling-ko-anh",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n친구가 오지 ___아서 걱정했다.\n\n보기: 않 / 안\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "않",
+      "choices": [
+        "않",
+        "안"
+      ],
+      "subject": "친구가 오지 ___아서 걱정했다."
+    },
+    {
+      "id": "spelling-ko-deunji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n집에 ___ 학교를 가든지 해라.\n\n보기: 가던지 / 가든지\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "가든지",
+      "choices": [
+        "가던지",
+        "가든지"
+      ],
+      "subject": "집에 ___ 학교를 가든지 해라."
+    },
+    {
+      "id": "spelling-ko-deonji",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n얼마나 ___ 손이 다 곱았다.\n\n보기: 춥던지 / 춥든지\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "춥던지",
+      "choices": [
+        "춥던지",
+        "춥든지"
+      ],
+      "subject": "얼마나 ___ 손이 다 곱았다."
+    },
+    {
+      "id": "spelling-ko-halge",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n내일 다시 전화___.\n\n보기: 할게 / 할께\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "할게",
+      "choices": [
+        "할게",
+        "할께"
+      ],
+      "subject": "내일 다시 전화___."
+    },
+    {
+      "id": "spelling-ko-naa",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n푹 쉬면 병이 금방 ___.\n\n보기: 나아 / 낫어\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "나아",
+      "choices": [
+        "나아",
+        "낫어"
+      ],
+      "subject": "푹 쉬면 병이 금방 ___."
+    },
+    {
+      "id": "spelling-ko-eojjaetdeun",
+      "track": "spelling",
+      "task": "choose",
+      "pool": "ko",
+      "prompt": "다음 문장의 빈칸(___)에 들어갈 말로 한글 맞춤법에 맞는 것을 고르세요.\n\n___ 도와줘서 고마워.\n\n보기: 어쨌든 / 어쨋든\n\n마지막 줄은 정확히 이 형식으로 쓰세요.\nANSWER: <고른 보기를 그대로>",
+      "answer": "어쨌든",
+      "choices": [
+        "어쨌든",
+        "어쨋든"
+      ],
+      "subject": "___ 도와줘서 고마워."
+    }
+  ]
+}
