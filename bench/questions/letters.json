@@ -1,0 +1,1627 @@
+{
+  "track": "letters",
+  "seed": 20261211,
+  "perTask": 20,
+  "questions": [
+    {
+      "id": "letters-split-common-001",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "전",
+      "answer": "ㅈ ㅓ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"전\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-002",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "몫",
+      "answer": "ㅁ ㅗ ㄳ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"몫\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-003",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "의",
+      "answer": "ㅇ ㅢ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"의\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-004",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "뭐",
+      "answer": "ㅁ ㅝ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"뭐\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-005",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "집",
+      "answer": "ㅈ ㅣ ㅂ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"집\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-006",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "나",
+      "answer": "ㄴ ㅏ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"나\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-007",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "눈",
+      "answer": "ㄴ ㅜ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"눈\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-008",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "괜",
+      "answer": "ㄱ ㅙ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"괜\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-009",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "굴",
+      "answer": "ㄱ ㅜ ㄹ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"굴\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-010",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "우",
+      "answer": "ㅇ ㅜ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"우\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-011",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "화",
+      "answer": "ㅎ ㅘ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"화\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-012",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "빨",
+      "answer": "ㅃ ㅏ ㄹ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"빨\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-013",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "꿈",
+      "answer": "ㄲ ㅜ ㅁ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"꿈\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-014",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "우",
+      "answer": "ㅇ ㅜ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"우\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-015",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "나",
+      "answer": "ㄴ ㅏ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"나\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-016",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "훨",
+      "answer": "ㅎ ㅝ ㄹ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"훨\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-017",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "가",
+      "answer": "ㄱ ㅏ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"가\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-018",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "바",
+      "answer": "ㅂ ㅏ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"바\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-019",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "한",
+      "answer": "ㅎ ㅏ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"한\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-common-020",
+      "track": "letters",
+      "task": "split",
+      "pool": "common",
+      "subject": "괜",
+      "answer": "ㄱ ㅙ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"괜\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-001",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "춎",
+      "answer": "ㅊ ㅛ ㅈ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"춎\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-002",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "롷",
+      "answer": "ㄹ ㅗ ㅎ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"롷\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-003",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "슽",
+      "answer": "ㅅ ㅡ ㅌ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"슽\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-004",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "쇟",
+      "answer": "ㅅ ㅙ ㅎ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"쇟\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-005",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "잹",
+      "answer": "ㅈ ㅐ ㄾ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"잹\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-006",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "잊",
+      "answer": "ㅇ ㅣ ㅈ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"잊\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-007",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "쮌",
+      "answer": "ㅉ ㅞ ㄽ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"쮌\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-008",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "읦",
+      "answer": "ㅇ ㅢ ㄿ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"읦\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-009",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "폯",
+      "answer": "ㅍ ㅗ ㄳ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"폯\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-010",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "왘",
+      "answer": "ㅇ ㅘ ㅋ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"왘\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-011",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "갡",
+      "answer": "ㄱ ㅐ ㄵ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"갡\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-012",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "놫",
+      "answer": "ㄴ ㅘ ㅊ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"놫\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-013",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "쮼",
+      "answer": "ㅉ ㅠ ㄴ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"쮼\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-014",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "챬",
+      "answer": "ㅊ ㅑ ㄽ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"챬\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-015",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "뽸",
+      "answer": "ㅃ ㅙ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"뽸\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-016",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "쓐",
+      "answer": "ㅆ ㅟ ㅋ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"쓐\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-017",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "밲",
+      "answer": "ㅂ ㅐ ㄲ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"밲\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-018",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "특",
+      "answer": "ㅌ ㅡ ㄱ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"특\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-019",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "뫙",
+      "answer": "ㅁ ㅘ ㅇ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"뫙\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-split-random-020",
+      "track": "letters",
+      "task": "split",
+      "pool": "random",
+      "subject": "엜",
+      "answer": "ㅇ ㅔ ㄽ",
+      "prompt": "Write the letters (jamo) that make up the Korean syllable block \"엜\", in order: first consonant, vowel, then the final consonant (받침) if it has one.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-001",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "빨리",
+      "answer": "ㅃ ㅏ ㄹ ㄹ ㅣ",
+      "prompt": "Write every letter (jamo) in the Korean word \"빨리\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-002",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "오늘",
+      "answer": "ㅇ ㅗ ㄴ ㅡ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"오늘\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-003",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "날씨",
+      "answer": "ㄴ ㅏ ㄹ ㅆ ㅣ",
+      "prompt": "Write every letter (jamo) in the Korean word \"날씨\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-004",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "의자",
+      "answer": "ㅇ ㅢ ㅈ ㅏ",
+      "prompt": "Write every letter (jamo) in the Korean word \"의자\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-005",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "하늘",
+      "answer": "ㅎ ㅏ ㄴ ㅡ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"하늘\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-006",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "신발",
+      "answer": "ㅅ ㅣ ㄴ ㅂ ㅏ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"신발\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-007",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "길",
+      "answer": "ㄱ ㅣ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"길\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-008",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "짜다",
+      "answer": "ㅉ ㅏ ㄷ ㅏ",
+      "prompt": "Write every letter (jamo) in the Korean word \"짜다\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-009",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "괜찮아요",
+      "answer": "ㄱ ㅙ ㄴ ㅊ ㅏ ㄶ ㅇ ㅏ ㅇ ㅛ",
+      "prompt": "Write every letter (jamo) in the Korean word \"괜찮아요\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-010",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "시간",
+      "answer": "ㅅ ㅣ ㄱ ㅏ ㄴ",
+      "prompt": "Write every letter (jamo) in the Korean word \"시간\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-011",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "날씨",
+      "answer": "ㄴ ㅏ ㄹ ㅆ ㅣ",
+      "prompt": "Write every letter (jamo) in the Korean word \"날씨\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-012",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "닮다",
+      "answer": "ㄷ ㅏ ㄻ ㄷ ㅏ",
+      "prompt": "Write every letter (jamo) in the Korean word \"닮다\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-013",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "김치",
+      "answer": "ㄱ ㅣ ㅁ ㅊ ㅣ",
+      "prompt": "Write every letter (jamo) in the Korean word \"김치\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-014",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "물",
+      "answer": "ㅁ ㅜ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"물\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-015",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "몫",
+      "answer": "ㅁ ㅗ ㄳ",
+      "prompt": "Write every letter (jamo) in the Korean word \"몫\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-016",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "머리",
+      "answer": "ㅁ ㅓ ㄹ ㅣ",
+      "prompt": "Write every letter (jamo) in the Korean word \"머리\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-017",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "웃다",
+      "answer": "ㅇ ㅜ ㅅ ㄷ ㅏ",
+      "prompt": "Write every letter (jamo) in the Korean word \"웃다\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-018",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "방",
+      "answer": "ㅂ ㅏ ㅇ",
+      "prompt": "Write every letter (jamo) in the Korean word \"방\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-019",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "학교",
+      "answer": "ㅎ ㅏ ㄱ ㄱ ㅛ",
+      "prompt": "Write every letter (jamo) in the Korean word \"학교\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-spell-common-020",
+      "track": "letters",
+      "task": "spell",
+      "pool": "common",
+      "subject": "발",
+      "answer": "ㅂ ㅏ ㄹ",
+      "prompt": "Write every letter (jamo) in the Korean word \"발\", block by block, in order.\nEnd with one line in exactly this form:\nANSWER: <the letters, separated by spaces>"
+    },
+    {
+      "id": "letters-build-common-001",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅂ ㅏ",
+      "answer": "바",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅂ ㅏ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-002",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅊ ㅐ ㄱ",
+      "answer": "책",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅊ ㅐ ㄱ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-003",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄹ ㅏ ㅁ",
+      "answer": "람",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄹ ㅏ ㅁ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-004",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄴ ㅕ ㅇ",
+      "answer": "녕",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄴ ㅕ ㅇ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-005",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄲ ㅡ ㅌ",
+      "answer": "끝",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄲ ㅡ ㅌ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-006",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄷ ㅏ",
+      "answer": "다",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄷ ㅏ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-007",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅂ ㅜ",
+      "answer": "부",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅂ ㅜ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-008",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄷ ㅗ ㄴ",
+      "answer": "돈",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄷ ㅗ ㄴ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-009",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㄱ ㅣ ㄹ",
+      "answer": "길",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄱ ㅣ ㄹ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-010",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅅ ㅣ",
+      "answer": "시",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅅ ㅣ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-011",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅁ ㅝ",
+      "answer": "뭐",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅝ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-012",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅆ ㅣ ㄴ",
+      "answer": "씬",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅆ ㅣ ㄴ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-013",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅎ ㅏ ㄱ",
+      "answer": "학",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅎ ㅏ ㄱ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-014",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅎ ㅡ ㄺ",
+      "answer": "흙",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅎ ㅡ ㄺ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-015",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅎ ㅘ",
+      "answer": "화",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅎ ㅘ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-016",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅇ ㅢ",
+      "answer": "의",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅇ ㅢ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-017",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅇ ㅠ",
+      "answer": "유",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅇ ㅠ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-018",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅁ ㅏ ㄶ",
+      "answer": "많",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅏ ㄶ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-019",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅇ ㅡ ㅁ",
+      "answer": "음",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅇ ㅡ ㅁ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-common-020",
+      "track": "letters",
+      "task": "build",
+      "pool": "common",
+      "subject": "ㅅ ㅔ",
+      "answer": "세",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅅ ㅔ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-001",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅁ ㅘ ㄷ",
+      "answer": "뫋",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅘ ㄷ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-002",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅂ ㅒ ㅎ",
+      "answer": "벃",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅂ ㅒ ㅎ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-003",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅌ ㅣ ㅇ",
+      "answer": "팅",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅌ ㅣ ㅇ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-004",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅌ ㅐ ㄾ",
+      "answer": "탩",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅌ ㅐ ㄾ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-005",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅆ ㅡ ㅄ",
+      "answer": "씂",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅆ ㅡ ㅄ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-006",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅍ ㅏ ㅌ",
+      "answer": "팥",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅍ ㅏ ㅌ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-007",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅅ ㅣ ㅆ",
+      "answer": "싰",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅅ ㅣ ㅆ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-008",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅊ ㅘ ㅁ",
+      "answer": "촴",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅊ ㅘ ㅁ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-009",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅈ ㅟ ㅌ",
+      "answer": "쥩",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅈ ㅟ ㅌ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-010",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅁ ㅓ ㄹ",
+      "answer": "멀",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅓ ㄹ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-011",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅆ ㅙ ㄷ",
+      "answer": "쐗",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅆ ㅙ ㄷ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-012",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㄷ ㅢ ㄽ",
+      "answer": "딄",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄷ ㅢ ㄽ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-013",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅋ ㅝ ㅁ",
+      "answer": "퀌",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅋ ㅝ ㅁ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-014",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅎ ㅛ ㅇ",
+      "answer": "횽",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅎ ㅛ ㅇ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-015",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅁ ㅏ ㄵ",
+      "answer": "맍",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅏ ㄵ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-016",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅁ ㅟ ㄺ",
+      "answer": "뮑",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅁ ㅟ ㄺ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-017",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㄸ ㅛ ㅄ",
+      "answer": "뚒",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄸ ㅛ ㅄ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-018",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅈ ㅠ ㅊ",
+      "answer": "즃",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅈ ㅠ ㅊ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-019",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㄱ ㅐ ㅊ",
+      "answer": "갳",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㄱ ㅐ ㅊ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-build-random-020",
+      "track": "letters",
+      "task": "build",
+      "pool": "random",
+      "subject": "ㅎ ㅗ ㄼ",
+      "answer": "홃",
+      "prompt": "Which Korean syllable block do these letters (jamo) make, in this order: ㅎ ㅗ ㄼ?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-final-common-001",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "돈",
+      "answer": "ㄴ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"돈\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-002",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "머",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"머\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-003",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "감",
+      "answer": "ㅁ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"감\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-004",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "전",
+      "answer": "ㄴ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"전\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-005",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "꿈",
+      "answer": "ㅁ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"꿈\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-006",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "교",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"교\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-007",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "친",
+      "answer": "ㄴ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"친\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-008",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "웃",
+      "answer": "ㅅ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"웃\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-009",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "가",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"가\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-010",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "왜",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"왜\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-011",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "의",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"의\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-012",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "생",
+      "answer": "ㅇ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"생\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-013",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "었",
+      "answer": "ㅆ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"었\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-014",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "빨",
+      "answer": "ㄹ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"빨\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-015",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "리",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"리\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-016",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "끝",
+      "answer": "ㅌ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"끝\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-017",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "니",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"니\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-018",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "다",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"다\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-019",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "눈",
+      "answer": "ㄴ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"눈\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-common-020",
+      "track": "letters",
+      "task": "final",
+      "pool": "common",
+      "subject": "하",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"하\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-001",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "덑",
+      "answer": "ㅌ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"덑\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-002",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "궈",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"궈\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-003",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "뎐",
+      "answer": "ㄴ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"뎐\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-004",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "땟",
+      "answer": "ㅅ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"땟\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-005",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "삲",
+      "answer": "ㄶ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"삲\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-006",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "릜",
+      "answer": "ㄽ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"릜\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-007",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "혎",
+      "answer": "ㄿ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"혎\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-008",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "싷",
+      "answer": "ㅎ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"싷\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-009",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "퐥",
+      "answer": "ㄱ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"퐥\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-010",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "쿄",
+      "answer": "none",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"쿄\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-011",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "릦",
+      "answer": "ㅈ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"릦\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-012",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "쏥",
+      "answer": "ㄾ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"쏥\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-013",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "텘",
+      "answer": "ㄽ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"텘\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-014",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "쉯",
+      "answer": "ㄳ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"쉯\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-015",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "얰",
+      "answer": "ㅋ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"얰\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-016",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "쑅",
+      "answer": "ㅌ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"쑅\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-017",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "혱",
+      "answer": "ㅇ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"혱\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-018",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "맄",
+      "answer": "ㅋ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"맄\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-019",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "췝",
+      "answer": "ㅂ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"췝\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-final-random-020",
+      "track": "letters",
+      "task": "final",
+      "pool": "random",
+      "subject": "퉍",
+      "answer": "ㄵ",
+      "prompt": "What is the final consonant (받침) of the Korean syllable block \"퉍\"? If it has none, answer none.\nEnd with one line in exactly this form:\nANSWER: <the letter, or none>"
+    },
+    {
+      "id": "letters-swap-common-001",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "사",
+      "answer": "세",
+      "prompt": "Take the Korean syllable block \"사\" and replace its vowel with ㅔ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-002",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "국",
+      "answer": "궥",
+      "prompt": "Take the Korean syllable block \"국\" and replace its vowel with ㅞ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-003",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "한",
+      "answer": "찬",
+      "prompt": "Take the Korean syllable block \"한\" and replace its first consonant with ㅊ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-004",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "몫",
+      "answer": "뭯",
+      "prompt": "Take the Korean syllable block \"몫\" and replace its vowel with ㅞ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-005",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "넓",
+      "answer": "넍",
+      "prompt": "Take the Korean syllable block \"넓\" and replace its final consonant (받침) with ㄵ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-006",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "옷",
+      "answer": "엇",
+      "prompt": "Take the Korean syllable block \"옷\" and replace its vowel with ㅓ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-007",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "내",
+      "answer": "느",
+      "prompt": "Take the Korean syllable block \"내\" and replace its vowel with ㅡ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-008",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "밖",
+      "answer": "낚",
+      "prompt": "Take the Korean syllable block \"밖\" and replace its first consonant with ㄴ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-009",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "옷",
+      "answer": "잇",
+      "prompt": "Take the Korean syllable block \"옷\" and replace its vowel with ㅣ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-010",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "읽",
+      "answer": "잀",
+      "prompt": "Take the Korean syllable block \"읽\" and replace its final consonant (받침) with ㄽ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-011",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "돈",
+      "answer": "듼",
+      "prompt": "Take the Korean syllable block \"돈\" and replace its vowel with ㅢ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-012",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "옷",
+      "answer": "옺",
+      "prompt": "Take the Korean syllable block \"옷\" and replace its final consonant (받침) with ㅈ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-013",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "많",
+      "answer": "믾",
+      "prompt": "Take the Korean syllable block \"많\" and replace its vowel with ㅣ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-014",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "했",
+      "answer": "햤",
+      "prompt": "Take the Korean syllable block \"했\" and replace its vowel with ㅑ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-015",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "제",
+      "answer": "케",
+      "prompt": "Take the Korean syllable block \"제\" and replace its first consonant with ㅋ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-016",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "합",
+      "answer": "헙",
+      "prompt": "Take the Korean syllable block \"합\" and replace its vowel with ㅓ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-017",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "삶",
+      "answer": "쉚",
+      "prompt": "Take the Korean syllable block \"삶\" and replace its vowel with ㅞ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-018",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "의",
+      "answer": "쯰",
+      "prompt": "Take the Korean syllable block \"의\" and replace its first consonant with ㅉ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-019",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "치",
+      "answer": "쳐",
+      "prompt": "Take the Korean syllable block \"치\" and replace its vowel with ㅕ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-common-020",
+      "track": "letters",
+      "task": "swap",
+      "pool": "common",
+      "subject": "신",
+      "answer": "싰",
+      "prompt": "Take the Korean syllable block \"신\" and replace its final consonant (받침) with ㅆ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-001",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "랼",
+      "answer": "턀",
+      "prompt": "Take the Korean syllable block \"랼\" and replace its first consonant with ㅌ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-002",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "왖",
+      "answer": "얒",
+      "prompt": "Take the Korean syllable block \"왖\" and replace its vowel with ㅑ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-003",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "핉",
+      "answer": "푩",
+      "prompt": "Take the Korean syllable block \"핉\" and replace its vowel with ㅛ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-004",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "쪭",
+      "answer": "볥",
+      "prompt": "Take the Korean syllable block \"쪭\" and replace its first consonant with ㅂ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-005",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "뉡",
+      "answer": "뉱",
+      "prompt": "Take the Korean syllable block \"뉡\" and replace its final consonant (받침) with ㅌ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-006",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "욞",
+      "answer": "욫",
+      "prompt": "Take the Korean syllable block \"욞\" and replace its final consonant (받침) with ㅊ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-007",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "턟",
+      "answer": "툛",
+      "prompt": "Take the Korean syllable block \"턟\" and replace its vowel with ㅛ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-008",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "쇙",
+      "answer": "생",
+      "prompt": "Take the Korean syllable block \"쇙\" and replace its vowel with ㅐ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-009",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "붰",
+      "answer": "풨",
+      "prompt": "Take the Korean syllable block \"붰\" and replace its first consonant with ㅍ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-010",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "쟬",
+      "answer": "썔",
+      "prompt": "Take the Korean syllable block \"쟬\" and replace its first consonant with ㅆ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-011",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "릲",
+      "answer": "롢",
+      "prompt": "Take the Korean syllable block \"릲\" and replace its vowel with ㅗ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-012",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "뾉",
+      "answer": "뿹",
+      "prompt": "Take the Korean syllable block \"뾉\" and replace its vowel with ㅝ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-013",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "홲",
+      "answer": "흮",
+      "prompt": "Take the Korean syllable block \"홲\" and replace its vowel with ㅢ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-014",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "쐯",
+      "answer": "쑋",
+      "prompt": "Take the Korean syllable block \"쐯\" and replace its vowel with ㅛ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-015",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "낏",
+      "answer": "싯",
+      "prompt": "Take the Korean syllable block \"낏\" and replace its first consonant with ㅅ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-016",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "눈",
+      "answer": "뇬",
+      "prompt": "Take the Korean syllable block \"눈\" and replace its vowel with ㅛ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-017",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "홻",
+      "answer": "쾗",
+      "prompt": "Take the Korean syllable block \"홻\" and replace its first consonant with ㅋ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-018",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "툧",
+      "answer": "툜",
+      "prompt": "Take the Korean syllable block \"툧\" and replace its final consonant (받침) with ㄽ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-019",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "댝",
+      "answer": "됙",
+      "prompt": "Take the Korean syllable block \"댝\" and replace its vowel with ㅚ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    },
+    {
+      "id": "letters-swap-random-020",
+      "track": "letters",
+      "task": "swap",
+      "pool": "random",
+      "subject": "촌",
+      "answer": "첸",
+      "prompt": "Take the Korean syllable block \"촌\" and replace its vowel with ㅔ. Which block do you get?\nEnd with one line in exactly this form:\nANSWER: <the syllable block>"
+    }
+  ]
+}

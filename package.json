@@ -10,7 +10,8 @@
     "dev": "next dev",
     "build": "next build",
     "lint": "eslint",
-    "test": "node --test tests/*.test.ts"
+    "test": "node --test tests/*.test.ts",
+    "bench:questions": "node bench/generate.ts"
   },
   "dependencies": {
     "next": "16.5.1",
