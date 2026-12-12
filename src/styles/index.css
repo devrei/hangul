@@ -14,6 +14,7 @@
 @import "./reset.css";
 @import "./tokens.css";
 @import "./base.css";
+@import "./motion.css";
 @import "./components/language-switcher.css";
 @import "./components/theme-toggle.css";
 @import "./components/share-button.css";

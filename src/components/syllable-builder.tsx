@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { startTransition, useMemo, useState, ViewTransition } from "react";
 import type { BuilderCopy } from "@/lib/i18n";
 import { PronounceButton } from "./pronounce-button";
 
@@ -69,9 +69,9 @@ export function SyllableBuilder({
   return (
     <div className="syllable-builder">
       <div className="controls">
-        <JamoGroup label={`1 · ${copy.startingSound}`} items={INITIALS} selected={initial} onSelect={setInitial} />
-        <JamoGroup label={`2 · ${copy.vowel}`} items={VOWELS} selected={vowel} onSelect={setVowel} />
-        <JamoGroup label={`3 · ${copy.finalSound} (${copy.optional})`} items={finalItems} selected={final} onSelect={setFinal} />
+        <JamoGroup label={`1 · ${copy.startingSound}`} items={INITIALS} selected={initial} onSelect={(j) => startTransition(() => setInitial(j))} />
+        <JamoGroup label={`2 · ${copy.vowel}`} items={VOWELS} selected={vowel} onSelect={(j) => startTransition(() => setVowel(j))} />
+        <JamoGroup label={`3 · ${copy.finalSound} (${copy.optional})`} items={finalItems} selected={final} onSelect={(j) => startTransition(() => setFinal(j))} />
       </div>
 
       <div className="result-panel">
@@ -82,7 +82,11 @@ export function SyllableBuilder({
           aria-live="polite"
           aria-label={composedSyllableLabel.replace("{syllable}", syllable)}
         >
-          {syllable}
+          {/* The live region stays; only the glyph inside is swapped, so each new block snaps in
+              while screen readers still hear it. */}
+          <ViewTransition key={syllable} enter="snap" exit="fade-out" default="none">
+            <span className="glyph">{syllable}</span>
+          </ViewTransition>
         </div>
         <div className="equation" aria-hidden="true">
           <span>{initial.character}</span>
@@ -107,7 +111,7 @@ export function SyllableBuilder({
           <button
             className="reset"
             type="button"
-            onClick={() => { setInitial(INITIALS[0]); setVowel(VOWELS[0]); setFinal(FINALS[0]); }}
+            onClick={() => startTransition(() => { setInitial(INITIALS[0]); setVowel(VOWELS[0]); setFinal(FINALS[0]); })}
           >
             {copy.reset}
           </button>

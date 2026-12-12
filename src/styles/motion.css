@@ -1,0 +1,29 @@
+/*
+ * View transitions. React's <ViewTransition> gives the changing element a view-transition-class
+ * (snap, fade-out…); the browser snapshots it before and after the change, and these rules
+ * animate the two snapshots. Browsers without view transitions just show the change.
+ */
+
+@layer base {
+  /* Clicks pass through to the page while a transition runs: picking letters quickly
+     must never land on an animation overlay. */
+  ::view-transition { pointer-events: none; }
+
+  @keyframes fade-in { from { opacity: 0; } }
+  @keyframes fade-out { to { opacity: 0; } }
+
+  /* The builder: the new block snaps into place, slightly overshooting; the old one fades. */
+  @keyframes snap-in { from { opacity: 0; scale: .72; } }
+  ::view-transition-new(.snap) { animation: 260ms cubic-bezier(.2, 1.5, .4, 1) both snap-in; }
+  ::view-transition-old(.fade-out) { animation: 120ms ease-in both fade-out; }
+
+  /* Reduce motion: every change shows at once. */
+  @media (prefers-reduced-motion: reduce) {
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+      animation-duration: 0s !important;
+      animation-delay: 0s !important;
+    }
+  }
+}

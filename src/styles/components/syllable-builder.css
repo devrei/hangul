@@ -94,6 +94,9 @@
       font-weight: 760;
       line-height: 1;
       letter-spacing: -.08em;
+
+      /* The glyph animates on its own (see motion.css), so it is a box of its own. */
+      .glyph { display: inline-block; }
     }
 
     .equation {
