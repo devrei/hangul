@@ -137,7 +137,8 @@
     .note { max-width: 720px; margin-top: 22px; color: var(--muted); font-size: 14px; line-height: 1.6; }
 
     /* The letters chart: one row per question type, a bar per pool, value at the tip. */
-    .chart { padding: 28px 30px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid); }
+    /* A container: below 720px the labels move above the bars, wherever the chart is placed. */
+    .chart { container: chart / inline-size; padding: 28px 30px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid); }
     .chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-size: 14px; font-weight: 750; }
     .legend {
       display: flex; gap: 18px; list-style: none; color: var(--muted); font-weight: 650;
@@ -162,11 +163,29 @@
       strong { font-size: 15px; }
       span { color: var(--muted); font-size: 13px; }
     }
-    .bars { display: grid; gap: 2px; padding: 4px 3.2em 4px 0; /* Gridlines at 0, 50 and 100%, inside the area the bars are measured against. */ background: linear-gradient(var(--line), var(--line)) 0 0 / 1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 50% 0 / 1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 100% 0 / 1px 100% no-repeat; background-origin: content-box; }
+    .bars {
+      display: grid;
+      gap: 2px;
+      padding: 4px 3.2em 4px 0;
+      /* Gridlines at 0, 50 and 100%, inside the area the bars are measured against. */
+      background:
+        linear-gradient(var(--line), var(--line)) 0 0 / 1px 100% no-repeat,
+        linear-gradient(var(--line), var(--line)) 50% 0 / 1px 100% no-repeat,
+        linear-gradient(var(--line), var(--line)) 100% 0 / 1px 100% no-repeat;
+      background-origin: content-box;
+    }
     .bar-track { position: relative; height: 22px; display: flex; align-items: center; }
     .bar { flex-shrink: 0; height: 22px; min-width: 3px; border-radius: 0 4px 4px 0; background: var(--c); }
     .bar-value { margin-left: 8px; font-size: 13px; font-weight: 750; font-variant-numeric: tabular-nums; }
     .not-asked { height: 22px; display: flex; align-items: center; color: var(--muted); font-size: 12px; font-style: italic; }
+    @container chart (width < 720px) {
+      .chart-row { grid-template-columns: 1fr; gap: 10px; }
+      .scale {
+        grid-template-columns: 1fr;
+        > i { display: none; }
+      }
+    }
+
     .table-view {
       margin-top: 16px; font-size: 13px;
       summary { cursor: pointer; color: var(--muted); font-weight: 700; }
@@ -245,11 +264,6 @@
       .quiz-start { grid-template-columns: 1fr; }
       .stats { grid-template-columns: 1fr; }
       .how { grid-template-columns: 1fr 1fr; }
-      .chart-row { grid-template-columns: 1fr; gap: 10px; }
-      .scale {
-        grid-template-columns: 1fr;
-        > i { display: none; }
-      }
     }
 
     @media (max-width: 620px) {
