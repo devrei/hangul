@@ -7,9 +7,19 @@ type PronounceButtonProps = {
   text: string;
   label?: string;
   compact?: boolean;
+  playingLabel?: string;
+  deviceVoiceTitle?: string;
+  unavailableTitle?: string;
 };
 
-export function PronounceButton({ text, label = "Hear it", compact = false }: PronounceButtonProps) {
+export function PronounceButton({
+  text,
+  label = "Hear it",
+  compact = false,
+  playingLabel = "Playing",
+  deviceVoiceTitle = "Play with your device's Korean voice",
+  unavailableTitle = "Speech is unavailable in this browser",
+}: PronounceButtonProps) {
   const [isAvailable, setIsAvailable] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
 
@@ -53,10 +63,10 @@ export function PronounceButton({ text, label = "Hear it", compact = false }: Pr
       disabled={!isAvailable}
       onClick={pronounce}
       aria-label={`${label}: ${text}, using your device voice`}
-      title={isAvailable ? "Play with your device's Korean voice" : "Speech is unavailable in this browser"}
+      title={isAvailable ? deviceVoiceTitle : unavailableTitle}
     >
       <span aria-hidden="true">{isSpeaking ? "◼" : "▶"}</span>
-      {isSpeaking ? "Playing" : label}
+      {isSpeaking ? playingLabel : label}
     </button>
   );
 }

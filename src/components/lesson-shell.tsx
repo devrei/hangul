@@ -1,0 +1,31 @@
+import Link from "next/link";
+import type { Lesson } from "@/lib/lessons";
+import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
+import { LanguageSwitcher } from "./language-switcher";
+import styles from "@/app/learn/learn.module.css";
+
+export function LessonShell({ children, dictionary, lessons, locale }: {
+  children: React.ReactNode;
+  dictionary: Dictionary;
+  lessons: Lesson[];
+  locale: Locale;
+}) {
+  return (
+    <main className={styles.shell} lang={locale === "es-mx" ? "es-MX" : locale}>
+      <header className={styles.header}>
+        <Link className={styles.brand} href={localePath(locale)} aria-label={dictionary.ui.homeAria}>
+          <span aria-hidden="true">한</span><strong>Hangul</strong>
+        </Link>
+        <nav aria-label={dictionary.ui.lessonNavigation}>
+          {lessons.map((lesson) => (
+            <Link href={localePath(locale, `/learn/${lesson.slug}`)} key={lesson.slug}>
+              <small>{lesson.number}</small>{lesson.korean}
+            </Link>
+          ))}
+        </nav>
+        <LanguageSwitcher locale={locale} label={dictionary.ui.language} />
+      </header>
+      {children}
+    </main>
+  );
+}

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { localeInfo, localePath, locales } from "@/lib/i18n";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -16,7 +17,13 @@ export const metadata: Metadata = {
   creator: "reah",
   category: "education",
   robots: { index: true, follow: true },
-  alternates: { canonical: `${SITE_URL}/` },
+  alternates: {
+    canonical: `${SITE_URL}/`,
+    languages: Object.fromEntries(locales.map((locale) => [
+      localeInfo[locale].htmlLang,
+      `${SITE_URL}${localePath(locale)}${locale === "en" ? "" : "/"}`,
+    ])),
+  },
   openGraph: {
     type: "website",
     locale: "en_US",

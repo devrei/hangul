@@ -6,9 +6,18 @@ import styles from "./share-button.module.css";
 type ShareButtonProps = {
   title: string;
   text: string;
+  label?: string;
+  copiedLabel?: string;
+  errorLabel?: string;
 };
 
-export function ShareButton({ title, text }: ShareButtonProps) {
+export function ShareButton({
+  title,
+  text,
+  label = "Share lesson",
+  copiedLabel = "Link copied",
+  errorLabel = "Copy the URL from your browser",
+}: ShareButtonProps) {
   const [status, setStatus] = useState<"idle" | "copied" | "error">("idle");
 
   async function share() {
@@ -33,10 +42,10 @@ export function ShareButton({ title, text }: ShareButtonProps) {
 
   return (
     <div className={styles.share}>
-      <button type="button" onClick={share}>Share lesson</button>
+      <button type="button" onClick={share}>{label}</button>
       <span aria-live="polite">
-        {status === "copied" && "Link copied"}
-        {status === "error" && "Copy the URL from your browser"}
+        {status === "copied" && copiedLabel}
+        {status === "error" && errorLabel}
       </span>
     </div>
   );

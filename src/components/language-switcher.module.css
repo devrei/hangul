@@ -1,0 +1,13 @@
+.switcher { position: relative; z-index: 20; }
+.switcher summary { min-height: 38px; padding: 8px 11px; display: flex; align-items: center; gap: 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); background: rgba(255,255,255,.55); cursor: pointer; list-style: none; font-size: 11px; font-weight: 760; white-space: nowrap; }
+.switcher summary::-webkit-details-marker { display: none; }
+.switcher summary:hover { color: var(--ink); border-color: var(--line-strong); }
+.switcher[open] summary { color: var(--ink); background: white; }
+.switcher > div { position: absolute; top: calc(100% + 8px); right: 0; min-width: 174px; padding: 7px; display: grid; gap: 2px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: 0 16px 45px rgba(24,35,31,.16); }
+.switcher a { padding: 9px 11px; border-radius: 7px; color: var(--muted); font-size: 12px; font-weight: 680; }
+.switcher a:hover, .switcher a[aria-current="page"] { color: var(--ink); background: rgba(24,35,31,.07); }
+
+@media (max-width: 620px) {
+  .switcher summary > span:last-child { display: none; }
+  .switcher summary { width: 38px; justify-content: center; padding: 0; }
+}

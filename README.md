@@ -16,6 +16,7 @@ Router.
 - Compose valid Hangul syllables with an interactive builder
 - Hear letter names, examples, and composed syllables
 - Share lessons with rich social previews and canonical URLs
+- Switch among English, Korean, Tagalog, Mexican Spanish, and Cebuano
 
 ## Audio
 
@@ -40,6 +41,11 @@ their speaker consent, accuracy, and license are documented.
 
 The app has no server-side runtime requirement. `next build` exports the site
 as HTML, CSS, and JavaScript in `out/`.
+
+English uses the root routes. The four translated editions are statically
+generated under `/ko`, `/tl`, `/es-mx`, and `/ceb`, including every lesson and
+the interactive builder. A footer disclosure identifies the AI-generated
+translations.
 
 Search and sharing metadata—including canonical links, Open Graph and Twitter
 cards, structured data, a sitemap, a web manifest, and branded app icons—is

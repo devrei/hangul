@@ -1,0 +1,20 @@
+import { notFound } from "next/navigation";
+import { isLocale, translatedLocales } from "@/lib/i18n";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return translatedLocales.map((locale) => ({ locale }));
+}
+
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!isLocale(locale) || locale === "en") notFound();
+  return children;
+}

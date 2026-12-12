@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import type { BuilderCopy } from "@/lib/i18n";
 import { PronounceButton } from "./pronounce-button";
 import styles from "./syllable-builder.module.css";
 
@@ -46,22 +47,32 @@ function composeSyllable(initial: Jamo, vowel: Jamo, final: Jamo) {
   return String.fromCodePoint(codePoint);
 }
 
-export function SyllableBuilder() {
+export function SyllableBuilder({
+  copy,
+  audioCopy,
+}: {
+  copy: BuilderCopy;
+  audioCopy: { playing: string; deviceVoice: string; unavailable: string };
+}) {
   const [initial, setInitial] = useState(INITIALS[0]);
   const [vowel, setVowel] = useState(VOWELS[0]);
   const [final, setFinal] = useState(FINALS[0]);
   const syllable = useMemo(() => composeSyllable(initial, vowel, final), [initial, vowel, final]);
+  const finalItems = useMemo(
+    () => FINALS.map((item) => item.index === 0 ? { ...item, name: copy.noFinal, sound: copy.open } : item),
+    [copy.noFinal, copy.open],
+  );
 
   return (
     <div className={styles.builder}>
       <div className={styles.controls}>
-        <JamoGroup label="1 · Starting sound" items={INITIALS} selected={initial} onSelect={setInitial} />
-        <JamoGroup label="2 · Vowel" items={VOWELS} selected={vowel} onSelect={setVowel} />
-        <JamoGroup label="3 · Final sound (optional)" items={FINALS} selected={final} onSelect={setFinal} />
+        <JamoGroup label={`1 · ${copy.startingSound}`} items={INITIALS} selected={initial} onSelect={setInitial} />
+        <JamoGroup label={`2 · ${copy.vowel}`} items={VOWELS} selected={vowel} onSelect={setVowel} />
+        <JamoGroup label={`3 · ${copy.finalSound} (${copy.optional})`} items={finalItems} selected={final} onSelect={setFinal} />
       </div>
 
       <div className={styles.resultPanel}>
-        <p className={styles.resultLabel}>Your syllable</p>
+        <p className={styles.resultLabel}>{copy.yourSyllable}</p>
         <div className={styles.result} aria-live="polite" aria-label={`Composed syllable ${syllable}`}>
           {syllable}
         </div>
@@ -73,22 +84,49 @@ export function SyllableBuilder() {
           <b>=</b>
           <strong>{syllable}</strong>
         </div>
-        <p className={styles.explanation}>
-          <strong>{initial.name}</strong> begins the block, <strong>{vowel.name}</strong> gives it a voice
-          {final.index > 0 ? <>, and <strong>{final.name}</strong> closes it.</> : "."}
-        </p>
+        <TemplateExplanation
+          template={final.index > 0 ? copy.explanationFinal : copy.explanationOpen}
+          values={{ initial: initial.name, vowel: vowel.name, final: final.name }}
+        />
         <div className={styles.actions}>
-          <PronounceButton label={`Hear ${syllable}`} text={syllable} />
+          <PronounceButton
+            label={copy.hear.replace("{syllable}", syllable)}
+            text={syllable}
+            playingLabel={audioCopy.playing}
+            deviceVoiceTitle={audioCopy.deviceVoice}
+            unavailableTitle={audioCopy.unavailable}
+          />
           <button
             className={styles.reset}
             type="button"
             onClick={() => { setInitial(INITIALS[0]); setVowel(VOWELS[0]); setFinal(FINALS[0]); }}
           >
-            Reset to 가
+            {copy.reset}
           </button>
         </div>
       </div>
     </div>
+  );
+}
+
+function TemplateExplanation({
+  template,
+  values,
+}: {
+  template: string;
+  values: Record<"initial" | "vowel" | "final", string>;
+}) {
+  const parts = template.split(/(\{initial\}|\{vowel\}|\{final\})/g);
+
+  return (
+    <p className={styles.explanation}>
+      {parts.map((part, index) => {
+        const key = part.slice(1, -1) as keyof typeof values;
+        return part in { "{initial}": true, "{vowel}": true, "{final}": true }
+          ? <strong key={`${part}-${index}`}>{values[key]}</strong>
+          : part;
+      })}
+    </p>
   );
 }
 
@@ -110,10 +148,10 @@ function JamoGroup({
         {items.map((item) => (
           <button
             className={styles.jamoButton}
-            data-selected={selected === item}
+            data-selected={selected.index === item.index}
             key={`${item.character}-${item.index}`}
             type="button"
-            aria-pressed={selected === item}
+            aria-pressed={selected.index === item.index}
             aria-label={`${item.name}, sound ${item.sound}`}
             onClick={() => onSelect(item)}
           >
