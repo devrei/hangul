@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LetterChart } from "@/components/ai-letter-chart";
 import { AiMistakes, type Mistake } from "@/components/ai-mistakes";
+import { AiQuiz } from "@/components/ai-quiz";
 import { AiSubnav } from "@/components/ai-subnav";
 import { SiteHeader } from "@/components/site-header";
 import { dictionaries, getLessons } from "@/lib/i18n";
-import { letterAsks, runs, score, spellingItems, tally, type RunRecord } from "@/lib/bench/results.ts";
+import { letterAsks, quizQuestions, runs, score, spellingItems, tally, type RunRecord } from "@/lib/bench/results.ts";
 import { SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
 import styles from "./ai.module.css";
 
@@ -118,9 +119,22 @@ export default function AiPage() {
             <small>{lettersRare.right} of {lettersRare.total} right, against {score(lettersCommon)}% on everyday ones</small>
           </div>
         </div>
+        <a className={styles.heroAction} href="#play">Beat the AI: try the same questions <span aria-hidden="true">↓</span></a>
         <p className={styles.modelLine}>
           Model: <code>{letters.model}</code>, run locally with Ollama, temperature 0. One model so far: a first result, not a verdict.
         </p>
+      </section>
+
+      <section className={styles.section} id="play">
+        <div className={styles.sectionHead}>
+          <p className={styles.kicker}>Beat the AI</p>
+          <h2>Take the same test</h2>
+          <p>
+            Ten questions the model was asked, picked at random. After each one you see what it
+            answered. Your answers stay in your browser: nothing is sent or saved.
+          </p>
+        </div>
+        <AiQuiz questions={quizQuestions()} model={letters.model} />
       </section>
 
       <section className={styles.band} id="letters">

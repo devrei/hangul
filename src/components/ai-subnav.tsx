@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import styles from "@/app/ai/ai.module.css";
 
 const sections = [
+  { id: "play", label: "Beat the AI" },
   { id: "letters", label: "Letters" },
   { id: "mistakes", label: "Every miss" },
   { id: "spelling", label: "Spelling" },
