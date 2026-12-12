@@ -74,10 +74,13 @@ src/
 
 ## Deploying
 
-Deploy the repository directly with Vercel, or upload the generated `out/`
-directory to any static host that serves the app at the domain root. A host
-that publishes under a repository subpath needs a matching Next.js `basePath`
-configuration first.
+Pushes to `main` deploy the static export to GitHub Pages at
+<https://devrei.github.io/hangul/>. The deployment workflow reads the
+repository subpath from GitHub Pages and passes it to Next.js as the build-time
+`basePath`; local development continues to run at `/`.
+
+The generated `out/` directory can also be uploaded to another static host.
+When hosting at a different subpath, set `PAGES_BASE_PATH` during the build.
 
 ## Content references
 
