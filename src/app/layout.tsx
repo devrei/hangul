@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { localeInfo, localePath, locales } from "@/lib/i18n";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
-import "./globals.css";
+import "@/styles/index.css";
 
 const basePath = process.env.PAGES_BASE_PATH || "";
 

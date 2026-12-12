@@ -1,0 +1,16 @@
+/*
+ * The only stylesheet the root layout imports.
+ *
+ * Layers decide which rule wins before specificity does: a later layer always beats an
+ * earlier one, however specific the earlier selector. So the reset can never override a
+ * component by accident, and a page can adjust a component without !important. Styles not
+ * yet in a layer (the CSS Modules still being moved) beat every layer, as unlayered styles
+ * always do.
+ *
+ * layers.css comes first: bundlers inline @import in place, and the first file to name a
+ * layer fixes its position.
+ */
+@import "./layers.css";
+@import "./reset.css";
+@import "./tokens.css";
+@import "./base.css";
