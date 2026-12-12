@@ -1,9 +1,11 @@
 import { SyllableBuilder } from "@/components/syllable-builder";
+import Link from "next/link";
 import styles from "./page.module.css";
 
 const learningPath = [
   {
     number: "01",
+    slug: "consonants",
     korean: "자음",
     title: "Meet the consonants",
     description: "Learn each shape through the mouth position that inspired it.",
@@ -11,6 +13,7 @@ const learningPath = [
   },
   {
     number: "02",
+    slug: "vowels",
     korean: "모음",
     title: "Place the vowels",
     description: "See how sky, earth, and person became a small visual system.",
@@ -18,6 +21,7 @@ const learningPath = [
   },
   {
     number: "03",
+    slug: "syllables",
     korean: "한글",
     title: "Build real syllables",
     description: "Combine letters into blocks, then read your first Korean words.",
@@ -95,14 +99,16 @@ export default function Home() {
         </div>
         <ol className={styles.pathList}>
           {learningPath.map((step) => (
-            <li className={styles.pathCard} data-color={step.color} key={step.number}>
-              <div className={styles.cardTopline}>
-                <span>{step.number}</span>
-                <span lang="ko">{step.korean}</span>
-              </div>
-              <h3>{step.title}</h3>
-              <p>{step.description}</p>
-              <span className={styles.cardArrow} aria-hidden="true">↗</span>
+            <li key={step.number}>
+              <Link className={styles.pathCard} data-color={step.color} href={`/learn/${step.slug}`}>
+                <div className={styles.cardTopline}>
+                  <span>{step.number}</span>
+                  <span lang="ko">{step.korean}</span>
+                </div>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+                <span className={styles.cardArrow} aria-hidden="true">→</span>
+              </Link>
             </li>
           ))}
         </ol>

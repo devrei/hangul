@@ -1,0 +1,86 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { findLesson, lessons } from "@/lib/lessons";
+import styles from "./lesson.module.css";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return lessons.map((lesson) => ({ lesson: lesson.slug }));
+}
+
+export async function generateMetadata(
+  props: PageProps<"/learn/[lesson]">,
+): Promise<Metadata> {
+  const { lesson: slug } = await props.params;
+  const lesson = findLesson(slug);
+
+  if (!lesson) return {};
+
+  return {
+    title: `${lesson.korean}: ${lesson.title} — Hangul`,
+    description: lesson.summary,
+  };
+}
+
+export default async function LessonPage(props: PageProps<"/learn/[lesson]">) {
+  const { lesson: slug } = await props.params;
+  const lesson = findLesson(slug);
+
+  if (!lesson) notFound();
+
+  const index = lessons.findIndex((item) => item.slug === lesson.slug);
+  const previous = lessons[index - 1];
+  const next = lessons[index + 1];
+
+  return (
+    <article className={styles.lesson} data-color={lesson.color}>
+      <header className={styles.hero}>
+        <div>
+          <p className={styles.eyebrow}>{lesson.number} · {lesson.eyebrow}</p>
+          <h1>{lesson.title}</h1>
+          <p className={styles.summary}>{lesson.summary}</p>
+        </div>
+        <div className={styles.korean} lang="ko" aria-hidden="true">{lesson.korean}</div>
+      </header>
+
+      <section className={styles.examples} aria-label={`${lesson.korean} examples`}>
+        {lesson.examples.map((example) => (
+          <div className={styles.example} key={example.symbol}>
+            <strong lang="ko">{example.symbol}</strong>
+            <div>
+              <h2>{example.label}</h2>
+              <p>{example.detail}</p>
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <aside className={styles.takeaway}>
+        <span>Keep this</span>
+        <p>{lesson.takeaway}</p>
+      </aside>
+
+      <nav className={styles.pagination} aria-label="Lesson pagination">
+        {previous ? (
+          <Link href={`/learn/${previous.slug}`}>
+            <small>← Previous</small>
+            <span>{previous.korean}</span>
+          </Link>
+        ) : <span />}
+        {next ? (
+          <Link href={`/learn/${next.slug}`}>
+            <small>Next →</small>
+            <span>{next.korean}</span>
+          </Link>
+        ) : (
+          <Link href="/#builder">
+            <small>Practice →</small>
+            <span>Build a block</span>
+          </Link>
+        )}
+      </nav>
+    </article>
+  );
+}

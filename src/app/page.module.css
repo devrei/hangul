@@ -85,7 +85,8 @@
 .pathIntro { position: sticky; top: 40px; align-self: start; }
 .pathIntro > p:last-child { color: var(--muted); }
 .pathList { display: grid; gap: 18px; list-style: none; }
-.pathCard { position: relative; min-height: 210px; padding: 28px 32px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.45); }
+.pathCard { position: relative; min-height: 210px; padding: 28px 32px; display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.45); transition: transform 180ms ease, border-color 180ms ease; }
+.pathCard:hover { transform: translateY(-3px); border-color: var(--card-color); }
 .pathCard::after { content: ""; position: absolute; right: -45px; bottom: -80px; width: 190px; height: 190px; border-radius: 50%; opacity: .16; background: var(--card-color); }
 .pathCard[data-color="coral"] { --card-color: var(--coral); }
 .pathCard[data-color="gold"] { --card-color: var(--gold); }
