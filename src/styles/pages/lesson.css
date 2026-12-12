@@ -50,6 +50,7 @@
     .practice {
       /* The first column holds the label and, below it, the answer: one width keeps them aligned. */
       --answer-width: 160px;
+      container: practice / inline-size;
       margin-top: 80px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--lesson-color); color: var(--practice-ink);
       summary { padding: 34px 40px; display: grid; grid-template-columns: var(--answer-width) 1fr auto; gap: 24px; align-items: center; cursor: pointer; list-style: none; }
       summary::-webkit-details-marker { display: none; }
@@ -61,6 +62,11 @@
       > div strong { font-size: 22px; white-space: nowrap; }
       > div p { max-width: 680px; color: rgba(255,255,255,.68); font-size: 14px; line-height: 1.55; }
     }
+    /* A narrow panel: the label, prompt and hint stack, and so do answer and explanation. */
+    @container practice (width < 600px) {
+      .practice summary, .practice > div { padding: 26px 24px; grid-template-columns: 1fr; gap: 12px; }
+    }
+
     .takeaway {
       margin: 80px 0; padding: 42px 46px; display: grid; grid-template-columns: 150px 1fr; gap: 32px; align-items: start; border-radius: 18px; color: var(--on-deep); background: var(--deep);
       /* The panel is dark in both themes, so the label takes each colour's dark-theme value:
@@ -110,7 +116,6 @@
         article { min-height: 360px; padding: 28px 24px; }
       }
       .practice { margin-top: 54px; }
-      .practice summary, .practice > div { padding: 26px 24px; grid-template-columns: 1fr; gap: 12px; }
       .takeaway { margin: 54px 0; padding: 30px 26px; grid-template-columns: 1fr; gap: 16px; }
       .source { margin: -28px 0 50px; text-align: left; }
       .pagination {
