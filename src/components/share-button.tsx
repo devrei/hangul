@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import styles from "./share-button.module.css";
 
 type ShareButtonProps = {
   title: string;
@@ -41,9 +40,9 @@ export function ShareButton({
   }
 
   return (
-    <div className={styles.share}>
+    <div className="share-button">
       <button type="button" onClick={share}>{label}</button>
-      <span aria-live="polite">
+      <span className="status" aria-live="polite">
         {status === "copied" && copiedLabel}
         {status === "error" && errorLabel}
       </span>

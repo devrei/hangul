@@ -1,0 +1,39 @@
+/* "Share lesson": the button, and the message beside it once the link is copied. */
+
+@layer components {
+  @scope (.share-button) {
+    :scope {
+      min-height: 38px;
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    button {
+      padding: 9px 13px;
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      color: var(--ink);
+      background: var(--surface);
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+      font-weight: 780;
+      transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+
+      &:hover {
+        transform: translateY(-1px);
+        border-color: var(--lesson-color);
+        background: var(--surface-solid);
+      }
+
+      &:focus-visible {
+        outline: 3px solid color-mix(in srgb, var(--lesson-color) 35%, transparent);
+        outline-offset: 3px;
+      }
+    }
+
+    .status { color: var(--muted); font-size: 10px; }
+  }
+}
