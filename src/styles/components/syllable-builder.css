@@ -21,7 +21,8 @@
 
     /* Left: the letters to choose from */
 
-    .controls { padding: 38px; display: grid; gap: 38px; }
+    /* A container: the letter grid below follows the width it is given, not the screen's. */
+    .controls { container: letters / inline-size; padding: 38px; display: grid; gap: 38px; }
 
     .group {
       min-width: 0;
@@ -64,6 +65,12 @@
 
       span { font-size: 24px; font-weight: 730; line-height: 1; }
       small { opacity: .62; font-size: 9px; font-weight: 750; }
+    }
+
+    /* Eight letters a row need about 60px each; below that, two rows of four. */
+    @container letters (width < 480px) {
+      .options { grid-template-columns: repeat(4, 1fr); }
+      .jamo { height: 64px; }
     }
 
     /* Right: the block they make */
@@ -142,8 +149,6 @@
     @media (max-width: 620px) {
       .controls, .result-panel { padding: 26px 20px; }
       .controls { gap: 30px; }
-      .options { grid-template-columns: repeat(4, 1fr); }
-      .jamo { height: 64px; }
       .result-panel { min-height: 390px; }
     }
   }
