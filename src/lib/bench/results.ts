@@ -7,6 +7,8 @@ import type { Difference } from "../hangul/compare.ts";
 import type { Verdict } from "./grade.ts";
 import type { LetterQuestion, LetterTask } from "./letters.ts";
 import type { SpellingItem } from "./spelling.ts";
+import { blockLetters, options } from "./distractors.ts";
+import type { QuizQuestion } from "./quiz.ts";
 
 const BENCH = join(process.cwd(), "bench");
 
@@ -73,6 +75,9 @@ export interface LetterAsk {
   task: LetterTask;
   /** For swap: "vowel → ㅔ". Empty for the other tasks, whose subject says it all. */
   change: string;
+  /** For swap: the place that changes ("first consonant", "vowel", "final consonant") and the new letter. */
+  slot: string;
+  letter: string;
 }
 
 export function letterAsks(): Map<string, LetterAsk> {
@@ -80,10 +85,68 @@ export function letterAsks(): Map<string, LetterAsk> {
   return new Map(questions.map((q) => {
     const m = /replace its (.+?) with (\S+)\./.exec(q.prompt);
     const slot = m?.[1].replace(" (받침)", "") ?? "";
-    return [q.id, { id: q.id, task: q.task, change: m ? `${slot} → ${m[2]}` : "" }];
+    return [q.id, { id: q.id, task: q.task, change: m ? `${slot} → ${m[2]}` : "", slot, letter: m?.[2] ?? "" }];
   }));
 }
 
 export function spellingItems(): SpellingItem[] {
   return (JSON.parse(readFileSync(join(BENCH, "spelling-items.json"), "utf8")) as { items: SpellingItem[] }).items;
+}
+
+const quizAsk: Record<LetterTask, (a: LetterAsk) => string> = {
+  split: () => "Which letters make up this block?",
+  spell: () => "Which letters spell this word, in order?",
+  build: () => "Which block do these letters make?",
+  final: () => "What is this block’s final letter (받침)?",
+  swap: (a) => `Change its ${a.slot} to ${a.letter}. Which block do you get?`,
+};
+
+const quizLabel: Record<LetterTask, string> = {
+  split: "Split a block", spell: "Spell a word", build: "Build a block", final: "Final letter", swap: "Swap a letter",
+};
+
+/** Every recorded question, as a quiz question with options and the model's answer. */
+export function quizQuestions(): QuizQuestion[] {
+  const all = runs();
+  const letters = all.find((r) => r.track === "letters");
+  const spelling = all.find((r) => r.track === "spelling");
+  const asks = letterAsks();
+  const out: QuizQuestion[] = [];
+
+  for (const r of letters?.records ?? []) {
+    const ask = asks.get(r.id);
+    if (!ask) continue;
+    const kind = ask.task === "build" || ask.task === "swap" ? "block" : ask.task === "final" ? "final" : "letters";
+    const modelGot = r.verdict === "wrong" ? r.got : undefined;
+    out.push({
+      id: r.id,
+      round: "letters",
+      label: quizLabel[ask.task],
+      pool: r.pool === "common" ? "everyday" : "rare",
+      ask: quizAsk[ask.task](ask),
+      subject: r.subject,
+      options: options(r.id, kind, r.answer, modelGot).map((value) =>
+        kind === "block" ? { value, sub: blockLetters(value) } : { value }),
+      answer: r.answer,
+      model: { verdict: r.verdict, got: r.got },
+    });
+  }
+
+  // Spelling: the English-instruction run, since the page is written for English readers.
+  const items = new Map(spellingItems().map((i) => [i.id, i]));
+  for (const r of spelling?.records.filter((x) => x.pool === "en") ?? []) {
+    const item = items.get(r.id.replace(/^spelling-en-/, ""));
+    if (!item) continue;
+    out.push({
+      id: r.id,
+      round: "spelling",
+      label: "Spelling",
+      ask: "Which spelling is right for the blank?",
+      subject: item.sentence,
+      options: item.choices.map((value) => ({ value })),
+      answer: item.answer,
+      model: { verdict: r.verdict, got: r.got },
+    });
+  }
+  return out;
 }
