@@ -1,24 +1,102 @@
 # Hangul
 
-A visual, interactive introduction to the Korean alphabet. The first product
-slice teaches the core idea of Hangul by letting learners compose real Unicode
-syllable blocks from an initial consonant, a vowel and an optional final.
+A visual, interactive introduction to the Korean alphabet. Hangul teaches the
+logic behind Korean syllable blocks before asking learners to memorize them.
 
-## Development
+The project is deliberately small: three focused lessons and a syllable
+builder that composes real Unicode characters. It is also a portfolio example
+of a statically generated learning experience built with the Next.js App
+Router.
+
+## What learners can do
+
+- Explore how consonant shapes relate to the mouth
+- See how vowel orientation determines a block's layout
+- Read initial, medial, and optional final letters in sound order
+- Compose valid Hangul syllables with an interactive builder
+- Hear letter names, examples, and composed syllables
+
+## Audio
+
+Pronunciation previews use the browser's
+[Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)
+with Korean selected as the requested language. The exact voice comes from the
+visitor's browser and operating system, so availability and pronunciation
+quality vary. The controls disable themselves when speech synthesis is not
+available.
+
+This is an intentional first-release fallback, not a substitute for a
+reviewed native-speaker recording set. Recorded clips can be added later once
+their speaker consent, accuracy, and license are documented.
+
+## Built with
+
+- Next.js 16 App Router
+- React 19 and TypeScript
+- CSS Modules
+- Static generation with `generateStaticParams`
+- Unicode Hangul syllable composition
+
+The app has no server-side runtime requirement. `next build` exports the site
+as HTML, CSS, and JavaScript in `out/`.
+
+## Local development
+
+Use Node.js 22 and npm.
 
 ```sh
 npm install
 npm run dev
 ```
 
-Open <http://localhost:3000>. The application uses the Next.js App Router and
-exports as static HTML, CSS and JavaScript for simple hosting.
+Open <http://localhost:3000>.
 
-## Checks
+## Quality checks
 
 ```sh
 npm run lint
 npm run build
 ```
 
-The production export is written to `out/`.
+Pull requests run both checks in GitHub Actions. A successful build also
+verifies that the home page and all three lesson paths can be statically
+generated.
+
+## Project structure
+
+```text
+src/
+├── app/                    # App Router pages, layouts, and styles
+│   └── learn/[lesson]/     # Statically generated lesson route
+├── components/             # Syllable builder and audio control
+└── lib/lessons.ts          # Typed lesson content
+```
+
+## Deploying
+
+Deploy the repository directly with Vercel, or upload the generated `out/`
+directory to any static host that serves the app at the domain root. A host
+that publishes under a repository subpath needs a matching Next.js `basePath`
+configuration first.
+
+## Content references
+
+The lesson explanations are informed by the National Institute of Korean
+Language's pages on
+[consonant principles](https://www.korean.go.kr/eng_hangeul/principle/002.html)
+and [vowel principles](https://www.korean.go.kr/eng_hangeul/principle/003.html),
+plus [The Unicode Standard's Hangul section](https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/).
+Reference links also appear beside the relevant lesson content.
+
+The original generated exploration files are treated as private design
+context and are not part of this repository.
+
+## Contributing
+
+Small, focused improvements are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md)
+before opening a pull request. For security reports, follow
+[SECURITY.md](SECURITY.md).
+
+## License
+
+[MIT](LICENSE) © 2026 reah
