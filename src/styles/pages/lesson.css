@@ -72,7 +72,8 @@
       /* The panel is dark in both themes, so the label takes each colour's dark-theme value:
          light-dark() in --lesson-color resolves by the colour-scheme of the element using it. */
       span { color-scheme: dark; color: var(--lesson-color); font-size: 11px; font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
-      p { max-width: 760px; font-family: var(--font-display); font-size: clamp(27px, 3vw, 42px); line-height: 1.15; letter-spacing: -.03em; }
+      /* A one-sentence quote in display type: balanced like a heading. */
+      p { text-wrap: balance; max-width: 760px; font-family: var(--font-display); font-size: clamp(27px, 3vw, 42px); line-height: 1.15; letter-spacing: -.03em; }
     }
     .source {
       margin: -52px 0 72px; color: var(--muted); font-size: 11px; text-align: right;
