@@ -1,0 +1,150 @@
+/*
+ * The syllable builder on the home page: three rows of letters on the left, the block they
+ * make on the right.
+ *
+ * "to (.pronounce-button)" is the scope's lower edge. The builder holds a pronounce button,
+ * and the rules below stop at it: the button keeps its own styles however the builder's
+ * selectors are written.
+ */
+
+@layer components {
+  @scope (.syllable-builder) to (.pronounce-button) {
+    :scope {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(310px, .75fr);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, .035);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, .24);
+    }
+
+    /* Left: the letters to choose from */
+
+    .controls { padding: 38px; display: grid; gap: 38px; }
+
+    .group {
+      min-width: 0;
+      border: 0;
+
+      legend {
+        margin-bottom: 13px;
+        color: rgba(255, 255, 255, .55);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .11em;
+        text-transform: uppercase;
+      }
+    }
+
+    .options { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+
+    .jamo {
+      min-width: 0;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      align-content: center;
+      gap: 2px;
+      border: 1px solid rgba(255, 255, 255, .1);
+      border-radius: 10px;
+      color: rgba(255, 255, 255, .78);
+      background: rgba(255, 255, 255, .045);
+      cursor: pointer;
+      transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+
+      &:hover { transform: translateY(-2px); border-color: rgba(255, 255, 255, .32); }
+
+      &[aria-pressed="true"] {
+        border-color: var(--gold);
+        color: var(--deep);
+        background: var(--gold);
+        box-shadow: 0 8px 20px rgba(237, 198, 90, .14);
+      }
+
+      span { font-size: 24px; font-weight: 730; line-height: 1; }
+      small { opacity: .62; font-size: 9px; font-weight: 750; }
+    }
+
+    /* Right: the block they make */
+
+    .result-panel {
+      padding: 38px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    .result-label { color: var(--muted); font-size: 10px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
+
+    .result {
+      margin: 14px 0 20px;
+      font-size: clamp(120px, 14vw, 180px);
+      font-weight: 760;
+      line-height: 1;
+      letter-spacing: -.08em;
+    }
+
+    .equation {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 18px;
+
+      span, strong {
+        min-width: 34px;
+        height: 34px;
+        display: grid;
+        place-items: center;
+        border-radius: 8px;
+        background: var(--surface-solid);
+      }
+
+      strong { color: var(--deep); background: var(--coral); }
+      b { color: var(--muted); font-size: 12px; }
+    }
+
+    .explanation {
+      max-width: 310px;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+
+      strong { color: var(--ink); }
+    }
+
+    .actions { margin-top: 20px; display: flex; align-items: center; gap: 8px; }
+
+    .reset {
+      padding: 9px 12px;
+      border: 0;
+      border-bottom: 1px solid var(--line-strong);
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+      font-weight: 750;
+
+      &:hover { color: var(--ink); }
+    }
+
+    @media (max-width: 900px) {
+      :scope { grid-template-columns: 1fr; }
+      .result-panel { min-height: 430px; }
+    }
+
+    @media (max-width: 620px) {
+      .controls, .result-panel { padding: 26px 20px; }
+      .controls { gap: 30px; }
+      .options { grid-template-columns: repeat(4, 1fr); }
+      .jamo { height: 64px; }
+      .result-panel { min-height: 390px; }
+    }
+  }
+}
