@@ -87,7 +87,8 @@ export default function AiPage() {
   return (
     <main className={styles.page} lang="en">
       <a className="skip-link" href="#main-content">{ui.skipToContent}</a>
-      <SiteHeader dictionary={dictionaries.en} lessons={getLessons("en")} locale="en" current="ai" languagePath="/" />
+      <SiteHeader dictionary={dictionaries.en} lessons={getLessons("en")} locale="en" current="ai" languagePath="/"
+        names={{ consonants: "Consonants", vowels: "Vowels", syllables: "Syllables" }} />
       <AiSubnav />
 
       <section className={styles.hero} id="main-content" tabIndex={-1}>
