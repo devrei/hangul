@@ -48,15 +48,17 @@
       li { padding: 10px 12px; border-radius: 8px; color: var(--ink); background: var(--surface-solid); font-size: 16px; font-weight: 730; }
     }
     .practice {
+      /* The first column holds the label and, below it, the answer: one width keeps them aligned. */
+      --answer-width: 160px;
       margin-top: 80px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--lesson-color); color: var(--practice-ink);
-      summary { padding: 34px 40px; display: grid; grid-template-columns: 140px 1fr auto; gap: 24px; align-items: center; cursor: pointer; list-style: none; }
+      summary { padding: 34px 40px; display: grid; grid-template-columns: var(--answer-width) 1fr auto; gap: 24px; align-items: center; cursor: pointer; list-style: none; }
       summary::-webkit-details-marker { display: none; }
       summary > span { font-size: 10px; font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
       summary > strong { font-family: var(--font-display); font-size: clamp(22px, 2.6vw, 34px); letter-spacing: -.02em; }
       summary > small { max-width: 190px; color: rgba(255,255,255,.72); font-size: 11px; line-height: 1.4; }
       &[open] summary { border-bottom: 1px solid rgba(255,255,255,.25); }
-      > div { padding: 32px 40px 38px; display: grid; grid-template-columns: 140px 1fr; gap: 24px; color: var(--on-deep); background: var(--deep); }
-      > div strong { font-size: 22px; }
+      > div { padding: 32px 40px 38px; display: grid; grid-template-columns: var(--answer-width) 1fr; gap: 24px; color: var(--on-deep); background: var(--deep); }
+      > div strong { font-size: 22px; white-space: nowrap; }
       > div p { max-width: 680px; color: rgba(255,255,255,.68); font-size: 14px; line-height: 1.55; }
     }
     .takeaway {
