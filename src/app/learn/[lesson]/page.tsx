@@ -57,10 +57,64 @@ export default async function LessonPage(props: PageProps<"/learn/[lesson]">) {
         ))}
       </section>
 
+      {lesson.reference && (
+        <section className={styles.reference}>
+          <div className={styles.sectionIntroduction}>
+            <p>Reference</p>
+            <h2>{lesson.reference.title}</h2>
+            <div>{lesson.reference.introduction}</div>
+          </div>
+          <div className={styles.referenceGroups}>
+            {lesson.reference.groups.map((group) => (
+              <div key={group.label}>
+                <p>{group.label}</p>
+                <strong lang="ko">{group.letters}</strong>
+                <span>{group.note}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {lesson.patterns && (
+        <section className={styles.patterns}>
+          {lesson.patterns.map((pattern) => (
+            <article key={pattern.label}>
+              <p>{pattern.label}</p>
+              <h2>{pattern.title}</h2>
+              <div>{pattern.explanation}</div>
+              <ul>
+                {pattern.forms.map((form) => <li lang="ko" key={form}>{form}</li>)}
+              </ul>
+            </article>
+          ))}
+        </section>
+      )}
+
+      {lesson.practice && (
+        <details className={styles.practice}>
+          <summary>
+            <span>Check yourself</span>
+            <strong>{lesson.practice.prompt}</strong>
+            <small>{lesson.practice.hint}</small>
+          </summary>
+          <div>
+            <strong lang="ko">{lesson.practice.answer}</strong>
+            <p>{lesson.practice.explanation}</p>
+          </div>
+        </details>
+      )}
+
       <aside className={styles.takeaway}>
         <span>Keep this</span>
         <p>{lesson.takeaway}</p>
       </aside>
+
+      {lesson.source && (
+        <p className={styles.source}>
+          Source: <a href={lesson.source.href} rel="noreferrer" target="_blank">{lesson.source.label} ↗</a>
+        </p>
+      )}
 
       <nav className={styles.pagination} aria-label="Lesson pagination">
         {previous ? (

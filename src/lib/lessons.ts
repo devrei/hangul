@@ -12,6 +12,31 @@ export type Lesson = {
     detail: string;
   }>;
   takeaway: string;
+  reference?: {
+    title: string;
+    introduction: string;
+    groups: Array<{
+      label: string;
+      letters: string;
+      note: string;
+    }>;
+  };
+  patterns?: Array<{
+    label: string;
+    title: string;
+    explanation: string;
+    forms: string[];
+  }>;
+  practice?: {
+    prompt: string;
+    hint: string;
+    answer: string;
+    explanation: string;
+  };
+  source?: {
+    label: string;
+    href: string;
+  };
 };
 
 export const lessons: Lesson[] = [
@@ -31,6 +56,44 @@ export const lessons: Lesson[] = [
       { symbol: "ㅅ", label: "siot · s", detail: "The pointed form recalls the meeting edge of the teeth." },
     ],
     takeaway: "A Hangul consonant is a sound you can see and feel, not an arbitrary mark.",
+    reference: {
+      title: "See the full consonant system.",
+      introduction:
+        "The five foundational shapes describe speech organs. Related sounds reuse those shapes, adding strokes for aspiration or doubling a letter for tension.",
+      groups: [
+        { label: "Foundational shapes", letters: "ㄱ ㄴ ㅁ ㅅ ㅇ", note: "tongue, lips, teeth, and throat" },
+        { label: "Plain sounds", letters: "ㄱ ㄷ ㅂ ㅅ ㅈ", note: "the unmarked obstruent series" },
+        { label: "Aspirated sounds", letters: "ㅋ ㅌ ㅍ ㅊ", note: "a stronger release of air" },
+        { label: "Tense sounds", letters: "ㄲ ㄸ ㅃ ㅆ ㅉ", note: "written by doubling the plain letter" },
+        { label: "Sonorants and h", letters: "ㄴ ㄹ ㅁ ㅇ ㅎ", note: "nasal, liquid, and glottal sounds" },
+      ],
+    },
+    patterns: [
+      {
+        label: "One family, three strengths",
+        title: "The shape keeps the relationship visible.",
+        explanation:
+          "Compare each plain consonant with its aspirated and tense partner. The sound changes, but the shared skeleton tells you they belong together.",
+        forms: ["ㄱ → ㅋ → ㄲ", "ㄷ → ㅌ → ㄸ", "ㅂ → ㅍ → ㅃ", "ㅈ → ㅊ → ㅉ"],
+      },
+      {
+        label: "Position matters",
+        title: "A roman letter is only a hint.",
+        explanation:
+          "ㄱ, ㄷ, and ㅂ are commonly romanized g, d, and b before a vowel, but k, t, and p at the end of a word. Learn the Korean sound in context rather than treating the Latin spelling as exact.",
+        forms: ["가 · ga", "각 · gak", "다 · da", "닫 · dat"],
+      },
+    ],
+    practice: {
+      prompt: "Which foundational consonant pictures closed lips?",
+      hint: "Look for the shape that encloses a space.",
+      answer: "ㅁ · mieum",
+      explanation: "The square outline represents the upper and lower lips meeting for the m sound.",
+    },
+    source: {
+      label: "Letter-forming principles · National Institute of Korean Language",
+      href: "https://www.korean.go.kr/eng_hangeul/principle/002.html",
+    },
   },
   {
     slug: "vowels",
