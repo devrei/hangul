@@ -8,7 +8,6 @@ import { SiteHeader } from "@/components/site-header";
 import { dictionaries, getLessons } from "@/lib/i18n";
 import { letterAsks, quizQuestions, runs, score, spellingItems, tally, type RunRecord } from "@/lib/bench/results.ts";
 import { SITE_NAME, SITE_URL, SOCIAL_IMAGE_URL } from "@/lib/site";
-import styles from "./ai.module.css";
 
 const TITLE = "Can AI spell Korean?";
 const DESCRIPTION = "A language model's real answers to two kinds of Korean question: the letters inside a syllable block, and everyday spelling. Graded by code, never by another model.";
@@ -36,13 +35,13 @@ function Filled({ sentence, word, className }: { sentence: string; word: string;
 }
 
 function Pick({ record }: { record?: RunRecord }) {
-  if (!record) return <span className={styles.pickNone}>not asked</span>;
-  if (record.verdict === "unparsed") return <span className={styles.pickNone}>no answer</span>;
+  if (!record) return <span className="pick-none">not asked</span>;
+  if (record.verdict === "unparsed") return <span className="pick-none">no answer</span>;
   const right = record.verdict === "correct";
   return (
-    <span className={right ? styles.pickRight : styles.pickWrong}>
+    <span className={right ? "pick-right" : "pick-wrong"}>
       <span aria-hidden="true">{right ? "✓" : "✗"}</span>
-      <span className={styles.srOnly}>{right ? "right:" : "wrong:"}</span>
+      <span className="sr-only">{right ? "right:" : "wrong:"}</span>
       <span lang="ko">{record.got}</span>
     </span>
   );
@@ -86,47 +85,47 @@ export default function AiPage() {
   const koScore = score(tally(spelling.records.filter((r) => r.pool === "ko")));
 
   return (
-    <main className={styles.page} lang="en">
+    <main className="ai-page" lang="en">
       <a className="skip-link" href="#main-content">{ui.skipToContent}</a>
       <SiteHeader dictionary={dictionaries.en} lessons={getLessons("en")} locale="en" current="ai" languagePath="/" />
       <AiSubnav />
 
-      <section className={styles.hero} id="main-content" tabIndex={-1}>
-        <p className={styles.eyebrow}>An experiment · recorded {longDate(letters.day)}</p>
+      <section className="hero" id="main-content" tabIndex={-1}>
+        <p className="eyebrow">An experiment · recorded {longDate(letters.day)}</p>
         <h1>Can AI spell Korean?<span>Words, mostly. Letters, barely.</span></h1>
-        <p className={styles.intro}>
+        <p className="intro">
           We asked a language model two kinds of question. Everyday spelling, where Koreans
           themselves slip (되 or 돼?). And the letters inside a syllable block, which any reader
           of Hangul can see. Code checked every answer against a fixed key: no model graded
           another.
         </p>
 
-        <div className={styles.stats}>
-          <div className={styles.stat}>
+        <div className="stats">
+          <div className="stat">
             <strong>{score(spellingAll)}%</strong>
             <span>Everyday spelling</span>
             <small>{spellingAll.right} of {spellingAll.total} right</small>
           </div>
-          <div className={styles.stat}>
+          <div className="stat">
             <strong>{score(lettersAll)}%</strong>
             <span>Letters inside blocks</span>
             <small>{lettersAll.right} of {lettersAll.total} right</small>
           </div>
-          <div className={`${styles.stat} ${styles.statAlert}`}>
+          <div className="stat stat-alert">
             <strong>{score(lettersRare)}%</strong>
             <span>Letters of rare blocks</span>
             <small>{lettersRare.right} of {lettersRare.total} right, against {score(lettersCommon)}% on everyday ones</small>
           </div>
         </div>
-        <a className={styles.heroAction} href="#play">Beat the AI: try the same questions <span aria-hidden="true">↓</span></a>
-        <p className={styles.modelLine}>
+        <a className="hero-action" href="#play">Beat the AI: try the same questions <span aria-hidden="true">↓</span></a>
+        <p className="model-line">
           Model: <code>{letters.model}</code>, run locally with Ollama, temperature 0. One model so far: a first result, not a verdict.
         </p>
       </section>
 
-      <section className={styles.section} id="play">
-        <div className={styles.sectionHead}>
-          <p className={styles.kicker}>Beat the AI</p>
+      <section className="section" id="play">
+        <div className="section-head">
+          <p className="kicker">Beat the AI</p>
           <h2>Take the same test</h2>
           <p>
             Ten questions the model was asked, picked at random. After each one you see what it
@@ -136,9 +135,9 @@ export default function AiPage() {
         <AiQuiz questions={quizQuestions()} model={letters.model} />
       </section>
 
-      <section className={styles.band} id="letters">
-        <div className={styles.sectionHead}>
-          <p className={styles.kicker}>Part 1 · Letters</p>
+      <section className="band" id="letters">
+        <div className="section-head">
+          <p className="kicker">Part 1 · Letters</p>
           <h2>It knows the blocks it has seen</h2>
           <p>
             Every Hangul block is built from two or three letters by a fixed rule, so the right
@@ -148,15 +147,15 @@ export default function AiPage() {
           </p>
         </div>
         <LetterChart records={letters.records} />
-        <p className={styles.note}>
+        <p className="note">
           The {unreadLetters} answers counted as “no answer” are replies that ran out of room:
           the model kept reasoning until it hit its limit of 8,192 tokens and never wrote an answer.
         </p>
       </section>
 
-      <section className={styles.section} id="mistakes">
-        <div className={styles.sectionHead}>
-          <p className={styles.kicker}>Every miss</p>
+      <section className="section" id="mistakes">
+        <div className="section-head">
+          <p className="kicker">Every miss</p>
           <h2>What it said, letter by letter</h2>
           <p>
             Red marks the letters it got wrong. The same slips come back: doubled consonants
@@ -167,9 +166,9 @@ export default function AiPage() {
         <AiMistakes mistakes={mistakes} />
       </section>
 
-      <section className={styles.band} id="spelling">
-        <div className={styles.sectionHead}>
-          <p className={styles.kicker}>Part 2 · Spelling</p>
+      <section className="band" id="spelling">
+        <div className="section-head">
+          <p className="kicker">Part 2 · Spelling</p>
           <h2>Its mistakes are the ones people make</h2>
           <p>
             {items.length} well-known confusions, each answered by the National Institute of
@@ -182,8 +181,8 @@ export default function AiPage() {
           </p>
         </div>
 
-        <div className={styles.tableWrap}>
-          <table className={styles.spelling}>
+        <div className="table-wrap">
+          <table className="spelling">
             <thead>
               <tr>
                 <th scope="col">Sentence, with the right spelling</th>
@@ -196,12 +195,12 @@ export default function AiPage() {
             <tbody>
               {rows.map(({ item, en, ko }) => (
                 <tr key={item.id}>
-                  <th scope="row"><Filled sentence={item.sentence} word={item.answer} className={styles.filled} /></th>
-                  <td lang="ko" className={styles.choices}>{item.choices.join(" / ")}</td>
+                  <th scope="row"><Filled sentence={item.sentence} word={item.answer} className="filled" /></th>
+                  <td lang="ko" className="choices">{item.choices.join(" / ")}</td>
                   <td><Pick record={en} /></td>
                   <td><Pick record={ko} /></td>
                   <td>
-                    <a className={styles.source} href={item.source.url} title={item.source.says} target="_blank" rel="noreferrer">
+                    <a className="source" href={item.source.url} title={item.source.says} target="_blank" rel="noreferrer">
                       국립국어원<span aria-hidden="true"> ↗</span>
                     </a>
                   </td>
@@ -212,12 +211,12 @@ export default function AiPage() {
         </div>
       </section>
 
-      <section className={styles.section} id="how">
-        <div className={styles.sectionHead}>
-          <p className={styles.kicker}>How it works</p>
+      <section className="section" id="how">
+        <div className="section-head">
+          <p className="kicker">How it works</p>
           <h2>Checked by code, start to finish</h2>
         </div>
-        <ol className={styles.how}>
+        <ol className="how">
           <li>
             <h3>Letter questions are computed</h3>
             <p>Unicode builds every block from its letters with one formula, so the answer key is
@@ -239,13 +238,13 @@ export default function AiPage() {
               full text. <a href={`${REPO}/runs`}>Read the raw runs</a> or <a href={`${REPO}`}>the questions</a>.</p>
           </li>
         </ol>
-        <p className={styles.note}>
+        <p className="note">
           Limits: one model, {lettersAll.total + spellingAll.total} questions, one run each. A
           bigger model, or one that reads images, may do better on letters. That is the next test.
         </p>
       </section>
 
-      <footer className={styles.footer}>
+      <footer className="footer">
         <span lang="ko">천천히, 또렷하게.</span>
         <p><Link href="/">Back to the lessons</Link></p>
       </footer>

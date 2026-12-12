@@ -1,6 +1,5 @@
 import type { LetterTask } from "@/lib/bench/letters.ts";
 import { score, tally, type RunRecord, type Tally } from "@/lib/bench/results.ts";
-import styles from "@/app/ai/ai.module.css";
 
 export const taskNames: Record<LetterTask, { name: string; example: string }> = {
   split: { name: "Split a block", example: "닭 → ㄷ ㅏ ㄺ" },
@@ -31,33 +30,33 @@ export function LetterChart({ records }: { records: RunRecord[] }) {
   }));
 
   return (
-    <figure className={styles.chart}>
-      <figcaption className={styles.chartHead}>
+    <figure className="chart">
+      <figcaption className="chart-head">
         <span>Percent right, by question type</span>
-        <ul className={styles.legend}>
+        <ul className="legend">
           {pools.map(({ pool, label }) => <li key={pool} data-pool={pool}>{label}</li>)}
         </ul>
       </figcaption>
 
-      <div className={styles.chartBody}>
-        <div className={styles.scale} aria-hidden="true">
+      <div className="chart-body">
+        <div className="scale" aria-hidden="true">
           <i />
           <div><span style={{ left: 0 }}>0</span><span style={{ left: "50%" }}>50</span><span style={{ left: "100%" }}>100%</span></div>
         </div>
         {rows.map(({ task, bars }) => (
-          <div className={styles.chartRow} key={task}>
-            <div className={styles.rowLabel}>
+          <div className="chart-row" key={task}>
+            <div className="row-label">
               <strong>{taskNames[task].name}</strong>
               <span lang="ko">{taskNames[task].example}</span>
             </div>
-            <div className={styles.bars}>
+            <div className="bars">
               {bars.map(({ pool, label, t }) => t.total === 0 ? (
-                <p className={styles.notAsked} key={pool}>{label}: not asked (whole words only)</p>
+                <p className="not-asked" key={pool}>{label}: not asked (whole words only)</p>
               ) : (
-                <div className={styles.barTrack} key={pool} title={`${label}: ${describe(t)}`}>
-                  <span className={styles.bar} data-pool={pool} style={{ width: `${score(t)}%` }} />
-                  <span className={styles.barValue}>{score(t)}%</span>
-                  <span className={styles.srOnly}>{label}: {describe(t)}</span>
+                <div className="bar-track" key={pool} title={`${label}: ${describe(t)}`}>
+                  <span className="bar" data-pool={pool} style={{ width: `${score(t)}%` }} />
+                  <span className="bar-value">{score(t)}%</span>
+                  <span className="sr-only">{label}: {describe(t)}</span>
                 </div>
               ))}
             </div>
@@ -65,7 +64,7 @@ export function LetterChart({ records }: { records: RunRecord[] }) {
         ))}
       </div>
 
-      <details className={styles.tableView}>
+      <details className="table-view">
         <summary>Show as a table</summary>
         <table>
           <thead>

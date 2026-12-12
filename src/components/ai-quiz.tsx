@@ -6,7 +6,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { QuizQuestion, Round } from "@/lib/bench/quiz.ts";
-import styles from "@/app/ai/ai.module.css";
 
 const LENGTH = 10;
 
@@ -57,19 +56,19 @@ function Subject({ q, filled }: { q: QuizQuestion; filled?: string }) {
   if (q.round === "spelling") {
     const [before, after] = q.subject.split("___");
     return (
-      <p className={styles.quizSentence} lang="ko">
-        {before}<span className={filled ? styles.quizFilled : styles.quizBlank}>{filled ?? "＿＿"}</span>{after}
+      <p className="quiz-sentence" lang="ko">
+        {before}<span className={filled ? "quiz-filled" : "quiz-blank"}>{filled ?? "＿＿"}</span>{after}
       </p>
     );
   }
-  return <p className={styles.quizSubject} lang="ko">{q.subject}</p>;
+  return <p className="quiz-subject" lang="ko">{q.subject}</p>;
 }
 
 function ModelSaid({ q }: { q: QuizQuestion }) {
   const { verdict, got } = q.model;
-  if (verdict === "correct") return <p className={styles.quizModel} data-result="right"><b>The model got this right.</b></p>;
-  if (verdict === "unparsed") return <p className={styles.quizModel} data-result="none"><b>The model gave no answer:</b> it kept reasoning until it ran out of room.</p>;
-  return <p className={styles.quizModel} data-result="wrong"><b>The model said</b> <span lang="ko">{show(got)}</span>, which is wrong.</p>;
+  if (verdict === "correct") return <p className="quiz-model" data-result="right"><b>The model got this right.</b></p>;
+  if (verdict === "unparsed") return <p className="quiz-model" data-result="none"><b>The model gave no answer:</b> it kept reasoning until it ran out of room.</p>;
+  return <p className="quiz-model" data-result="wrong"><b>The model said</b> <span lang="ko">{show(got)}</span>, which is wrong.</p>;
 }
 
 export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model: string }) {
@@ -118,13 +117,13 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
 
   if (round === null) {
     return (
-      <div className={styles.quizStart}>
+      <div className="quiz-start">
         {(Object.keys(rounds) as Round[]).map((r) => (
-          <button type="button" className={styles.roundCard} key={r} onClick={() => start(r)}>
-            <span className={styles.roundWho}>{rounds[r].who}</span>
+          <button type="button" className="round-card" key={r} onClick={() => start(r)}>
+            <span className="round-who">{rounds[r].who}</span>
             <strong>{rounds[r].title}</strong>
             <span>{rounds[r].about}</span>
-            <span className={styles.roundGo}>Start · {LENGTH} questions <span aria-hidden="true">→</span></span>
+            <span className="round-go">Start · {LENGTH} questions <span aria-hidden="true">→</span></span>
           </button>
         ))}
       </div>
@@ -137,48 +136,48 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
     const verdict = you > ai ? "You beat the AI." : you === ai ? "A tie." : "The AI wins this round.";
     const other: Round = round === "letters" ? "spelling" : "letters";
     return (
-      <div className={styles.quizCard} ref={top} tabIndex={-1}>
-        <p className={styles.kicker}>{rounds[round].title} round · done</p>
-        <h3 className={styles.quizVerdict}>{verdict}</h3>
-        <div className={styles.quizScores}>
+      <div className="quiz-card" ref={top} tabIndex={-1}>
+        <p className="kicker">{rounds[round].title} round · done</p>
+        <h3 className="quiz-verdict">{verdict}</h3>
+        <div className="quiz-scores">
           <p><strong>{you}<small>/{set.length}</small></strong><span>You</span></p>
           <p><strong>{ai}<small>/{set.length}</small></strong><span><code>{model}</code> on the same questions</span></p>
         </div>
-        <ol className={styles.quizReview}>
+        <ol className="quiz-review">
           {set.map((x, i) => {
             const right = answers[i] === x.answer;
             return (
               <li key={x.id}>
-                <span className={styles.quizReviewSubject} lang="ko">{x.round === "spelling" ? x.subject.replace("___", x.answer) : x.subject}</span>
-                <span className={right ? styles.pickRight : styles.pickWrong}>You {right ? "✓" : "✗"}</span>
-                <span className={x.model.verdict === "correct" ? styles.pickRight : x.model.verdict === "wrong" ? styles.pickWrong : styles.pickNone}>
+                <span className="quiz-review-subject" lang="ko">{x.round === "spelling" ? x.subject.replace("___", x.answer) : x.subject}</span>
+                <span className={right ? "pick-right" : "pick-wrong"}>You {right ? "✓" : "✗"}</span>
+                <span className={x.model.verdict === "correct" ? "pick-right" : x.model.verdict === "wrong" ? "pick-wrong" : "pick-none"}>
                   AI {x.model.verdict === "correct" ? "✓" : x.model.verdict === "wrong" ? "✗" : "no answer"}
                 </span>
               </li>
             );
           })}
         </ol>
-        <div className={styles.quizActions}>
-          <button type="button" className={styles.quizPrimary} onClick={() => start(round)}>Play again</button>
-          <button type="button" className={styles.quizSecondary} onClick={() => start(other)}>Try {rounds[other].title.toLowerCase()}</button>
-          <a className={styles.quizSecondary} href="#letters">See all the results</a>
+        <div className="quiz-actions">
+          <button type="button" className="quiz-primary" onClick={() => start(round)}>Play again</button>
+          <button type="button" className="quiz-secondary" onClick={() => start(other)}>Try {rounds[other].title.toLowerCase()}</button>
+          <a className="quiz-secondary" href="#letters">See all the results</a>
         </div>
       </div>
     );
   }
 
   return (
-    <div className={styles.quizCard} ref={top} tabIndex={-1}>
-      <div className={styles.quizTop}>
+    <div className="quiz-card" ref={top} tabIndex={-1}>
+      <div className="quiz-top">
         <span>{[rounds[round].title, q.label, q.pool].filter((x, i, a) => x && a.indexOf(x) === i).join(" · ")}</span>
         <span>{step + 1} / {set.length}</span>
       </div>
-      <div className={styles.quizProgress} aria-hidden="true"><span style={{ width: `${(100 * step) / set.length}%` }} /></div>
+      <div className="quiz-progress" aria-hidden="true"><span style={{ width: `${(100 * step) / set.length}%` }} /></div>
 
-      <h3 className={styles.quizAsk}>{q.ask}</h3>
+      <h3 className="quiz-ask">{q.ask}</h3>
       <Subject q={q} filled={chosen !== undefined ? q.answer : undefined} />
 
-      <div className={styles.quizOptions} role="group" aria-label="Choices">
+      <div className="quiz-options" role="group" aria-label="Choices">
         {q.options.map((o) => {
           const state = chosen === undefined ? undefined
             : o.value === q.answer ? "right" : o.value === chosen ? "wrong" : "off";
@@ -186,7 +185,7 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
             <button
               type="button"
               key={o.value}
-              className={styles.quizOption}
+              className="quiz-option"
               data-state={state}
               disabled={chosen !== undefined}
               onClick={() => setAnswers((a) => { const n = [...a]; n[step] = o.value; return n; })}
@@ -199,12 +198,12 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
       </div>
 
       {chosen !== undefined && (
-        <div className={styles.quizFeedback} ref={feedback} tabIndex={-1} aria-live="polite">
-          <p className={chosen === q.answer ? styles.pickRight : styles.pickWrong}>
+        <div className="quiz-feedback" ref={feedback} tabIndex={-1} aria-live="polite">
+          <p className={chosen === q.answer ? "pick-right" : "pick-wrong"}>
             <b>{chosen === q.answer ? "Right." : "Not quite."}</b> The answer is <span lang="ko">{show(q.answer)}</span>.
           </p>
           <ModelSaid q={q} />
-          <button type="button" className={styles.quizPrimary} onClick={next}>
+          <button type="button" className="quiz-primary" onClick={next}>
             {step + 1 < set.length ? "Next question" : "See the score"} <span aria-hidden="true">→</span>
           </button>
         </div>

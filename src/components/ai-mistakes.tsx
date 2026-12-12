@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { lettersOf, split } from "@/lib/hangul/jamo.ts";
-import styles from "@/app/ai/ai.module.css";
 
 export interface Mistake {
   id: string;
@@ -66,9 +65,9 @@ function strays(got: string[], right: string[]): boolean[] {
 function Letters({ items, against }: { items: string[]; against?: string[] }) {
   const wrong = against ? strays(items, against) : [];
   return (
-    <span className={styles.letters} lang="ko">
+    <span className="letters" lang="ko">
       {items.map((l, i) => (
-        <span className={wrong[i] ? styles.letterWrong : undefined} key={i}>{l}</span>
+        <span className={wrong[i] ? "letter-wrong" : undefined} key={i}>{l}</span>
       ))}
     </span>
   );
@@ -79,15 +78,15 @@ function Card({ m }: { m: Mistake }) {
   const right = letters(m.task, m.answer);
   const got = m.noAnswer ? [] : letters(m.task, m.got);
   return (
-    <li className={styles.mistake}>
-      <div className={styles.mistakeTop}>
+    <li className="mistake">
+      <div className="mistake-top">
         <span>{taskName[m.task]}</span>
         <span>{m.pool === "common" ? "everyday" : "rare"}</span>
       </div>
-      <p className={styles.mistakeSubject} lang="ko">
+      <p className="mistake-subject" lang="ko">
         {m.subject}{m.change && <small> {m.change}</small>}
       </p>
-      <dl className={styles.mistakeRows}>
+      <dl className="mistake-rows">
         <div>
           <dt>Right</dt>
           <dd>{blockAnswer && <b lang="ko">{m.answer}</b>}<Letters items={right} /></dd>
@@ -129,18 +128,18 @@ export function AiMistakes({ mistakes }: { mistakes: Mistake[] }) {
 
   return (
     <div>
-      <div className={styles.filters} role="group" aria-label="Show mistakes for">
+      <div className="filters" role="group" aria-label="Show mistakes for">
         {filters.map(({ key, label }) => (
           <button type="button" key={key} aria-pressed={filter === key} onClick={() => { setFilter(key); setOpen(false); }}>
             {label} <span>{count(key)}</span>
           </button>
         ))}
       </div>
-      <ul className={styles.mistakes} aria-live="polite">
+      <ul className="mistakes" aria-live="polite">
         {shown.map((m) => <Card key={m.id} m={m} />)}
       </ul>
       {picked.length > shown.length && (
-        <button type="button" className={styles.more} onClick={() => setOpen(true)}>
+        <button type="button" className="more" onClick={() => setOpen(true)}>
           Show all {picked.length}
         </button>
       )}

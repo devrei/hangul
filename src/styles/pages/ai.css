@@ -1,0 +1,263 @@
+/*
+ * The AI results page (/ai): hero with three figures, Beat the AI, the letters chart, every
+ * miss, the spelling table, how it works.
+ *
+ * The scope stops at the site header, which has its own stylesheet.
+ */
+
+@layer pages {
+  /* The section links stick under the top of the screen: leave room when jumping to a section. */
+  html:has(.ai-page .subnav) { scroll-padding-top: 64px; }
+
+  @scope (.ai-page) to (.site-header) {
+    :scope {
+      /* Chart colours, checked for colour-blind separation in each theme. Keep these values. */
+      --s-common: light-dark(#008a66, #1fae82);
+      --s-rare: light-dark(#d9532f, #f0694f);
+      --right: light-dark(#00785a, #4cc49c);
+      --wrong: light-dark(#c2412a, #ff8a73);
+      --wide: min(1180px, calc(100% - 48px));
+      min-height: 100vh;
+
+      /* Korean breaks between words, not inside them. */
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    /* Sections of this page, under the site header; sticks while reading. */
+    .subnav { position: sticky; top: 0; z-index: 20; padding: 10px max(24px, calc((100vw - 1180px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); }
+    .subnav-title { font-size: 13px; font-weight: 800; letter-spacing: -.01em; }
+    .subnav {
+      div { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+      a { padding: 7px 12px; border-radius: 999px; color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap; }
+      a:hover { color: var(--ink); background: var(--surface); }
+      a[aria-current] { color: var(--on-deep); background: var(--deep); }
+    }
+
+    /* Hero. */
+    .hero { width: var(--wide); margin: 0 auto; padding: 88px 0 72px; }
+    .eyebrow, .kicker { color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    .hero {
+      h1 { max-width: 900px; margin-top: 22px; font-family: var(--font-display); font-size: clamp(50px, 6.6vw, 92px); font-weight: 650; line-height: .95; letter-spacing: -.06em; }
+      h1 span { display: block; margin-top: 10px; color: var(--green); font-size: .56em; letter-spacing: -.04em; }
+    }
+    .intro { max-width: 640px; margin-top: 30px; color: var(--muted); font-size: 18px; line-height: 1.65; }
+    .stats { margin-top: 52px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .stat {
+      padding: 26px 28px; display: flex; flex-direction: column; gap: 6px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface);
+      strong { font-family: var(--font-display); font-size: clamp(48px, 5.4vw, 72px); font-weight: 650; line-height: 1; letter-spacing: -.05em; }
+      span { margin-top: 6px; font-size: 15px; font-weight: 750; }
+      small { color: var(--muted); font-size: 13px; line-height: 1.45; }
+    }
+    .stat-alert {
+      border-color: color-mix(in srgb, var(--s-rare) 45%, transparent);
+      strong { color: var(--s-rare); }
+    }
+    .model-line { margin-top: 20px; color: var(--muted); font-size: 13px; }
+    :scope code { padding: 2px 6px; border-radius: 6px; background: var(--surface-hover); font-size: .92em; }
+
+    /* Beat the AI. */
+    .hero-action {
+      width: fit-content; margin-top: 28px; padding: 15px 20px; display: flex; gap: 16px; align-items: center; border-radius: 12px; color: var(--on-deep); background: var(--deep); font-size: 14px; font-weight: 750; box-shadow: 0 12px 30px var(--shadow); transition: transform 180ms ease;
+      &:hover { transform: translateY(-2px); }
+    }
+    .quiz-start { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .round-card {
+      padding: 30px 32px; display: flex; flex-direction: column; gap: 10px; text-align: left; border: 1px solid var(--line); border-radius: 18px; color: var(--ink); background: var(--surface); cursor: pointer; transition: transform 180ms ease, border-color 180ms ease;
+      &:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+      strong { font-family: var(--font-display); font-size: clamp(34px, 4vw, 48px); font-weight: 650; letter-spacing: -.045em; line-height: 1; }
+      > span:nth-of-type(2) { color: var(--muted); font-size: 15px; line-height: 1.55; }
+    }
+    .round-who { color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .round-go { margin-top: 14px; font-size: 14px; font-weight: 750; }
+    .quiz-card { max-width: 760px; padding: 30px 34px 32px; border: 1px solid var(--line); border-radius: 20px; background: var(--surface-solid); box-shadow: 0 14px 34px var(--shadow); outline: none; }
+    .quiz-top { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .quiz-progress {
+      height: 4px; margin-top: 12px; border-radius: 999px; background: var(--surface-hover); overflow: hidden;
+      span { display: block; height: 100%; background: var(--green); transition: width 200ms ease; }
+    }
+    .quiz-ask { margin-top: 26px; font-size: 19px; letter-spacing: -.01em; }
+    .quiz-subject { margin-top: 10px; font-size: clamp(64px, 9vw, 96px); font-weight: 700; line-height: 1.1; }
+    .quiz-sentence { margin-top: 14px; font-size: clamp(24px, 3.4vw, 32px); font-weight: 600; line-height: 1.4; }
+    .quiz-blank { display: inline-block; min-width: 3.2em; border-bottom: 3px solid var(--ink); color: transparent; }
+    .quiz-filled { padding: 0 6px; border-radius: 6px; background: color-mix(in srgb, var(--gold) 45%, transparent); }
+    .quiz-options { margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .quiz-option {
+      min-height: 64px; padding: 12px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border: 1px solid var(--line-strong); border-radius: 14px; color: var(--ink); background: var(--surface); font-size: 24px; font-weight: 650; cursor: pointer; transition: border-color 120ms ease, background 120ms ease;
+      small { color: var(--muted); font-size: 13px; font-weight: 600; }
+      &:hover:not(:disabled) { border-color: var(--ink); background: var(--surface-hover); }
+      &:disabled { cursor: default; }
+      &[data-state="right"] { border-color: var(--right); background: color-mix(in srgb, var(--right) 14%, transparent); box-shadow: inset 0 0 0 1px var(--right); }
+      &[data-state="wrong"] { border-color: var(--wrong); background: color-mix(in srgb, var(--wrong) 12%, transparent); text-decoration: line-through; text-decoration-color: var(--wrong); }
+      &[data-state="off"] { opacity: .45; }
+    }
+    .quiz-feedback {
+      margin-top: 22px; padding-top: 20px; display: grid; gap: 8px; border-top: 1px solid var(--line); outline: none;
+      > p:first-child { font-size: 16px; }
+    }
+    .quiz-model {
+      color: var(--muted); font-size: 15px; line-height: 1.5;
+      b { color: var(--ink); }
+      &[data-result="wrong"] span { color: var(--wrong); font-weight: 700; }
+    }
+    .quiz-primary, .quiz-secondary { width: fit-content; padding: 13px 18px; display: inline-flex; gap: 12px; align-items: center; border-radius: 12px; font-size: 14px; font-weight: 750; cursor: pointer; }
+    .quiz-primary { margin-top: 8px; border: 0; color: var(--on-deep); background: var(--deep); }
+    .quiz-secondary { border: 1px solid var(--line-strong); color: var(--ink); background: var(--surface); }
+    .quiz-verdict { margin-top: 10px; font-family: var(--font-display); font-size: clamp(36px, 4.6vw, 54px); font-weight: 650; letter-spacing: -.045em; line-height: 1; }
+    .quiz-scores {
+      margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+      p { padding: 18px 20px; display: grid; gap: 4px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+      strong { font-family: var(--font-display); font-size: 52px; font-weight: 650; line-height: 1; letter-spacing: -.04em; }
+      small { color: var(--muted); font-size: 22px; }
+      span { color: var(--muted); font-size: 13px; font-weight: 700; }
+    }
+    .quiz-review {
+      margin-top: 20px; display: grid; list-style: none; font-size: 14px;
+      li { padding: 9px 2px; display: grid; grid-template-columns: 1fr auto auto; gap: 18px; align-items: center; border-top: 1px solid var(--line); }
+    }
+    .quiz-review-subject { font-size: 17px; font-weight: 650; }
+    .quiz-actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* Sections: plain, and a darker band for the two parts. */
+    .section, .band { padding: 96px max(24px, calc((100vw - 1180px) / 2)); }
+    .band { background: var(--cream); border-block: 1px solid var(--line); }
+    .section-head {
+      max-width: 720px; margin-bottom: 40px;
+      h2 { margin-top: 12px; font-family: var(--font-display); font-size: clamp(36px, 4.4vw, 58px); line-height: 1.02; letter-spacing: -.045em; }
+      > p:last-child { margin-top: 18px; color: var(--muted); font-size: 16px; line-height: 1.65; }
+      b { color: var(--ink); }
+    }
+    .note { max-width: 720px; margin-top: 22px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+
+    /* The letters chart: one row per question type, a bar per pool, value at the tip. */
+    .chart { padding: 28px 30px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid); }
+    .chart-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-size: 14px; font-weight: 750; }
+    .legend {
+      display: flex; gap: 18px; list-style: none; color: var(--muted); font-weight: 650;
+      li::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 7px; border-radius: 3px; vertical-align: -1px; background: var(--c); }
+    }
+    .legend [data-pool="common"], .bar[data-pool="common"] { --c: var(--s-common); }
+    .legend [data-pool="random"], .bar[data-pool="random"] { --c: var(--s-rare); }
+    .chart-body { margin-top: 14px; }
+    .scale {
+      display: grid; grid-template-columns: 200px 1fr; gap: 24px;
+      div { position: relative; height: 16px; margin-right: 3.2em; color: var(--muted); font-size: 11px; font-weight: 650; }
+      div span { position: absolute; top: 0; transform: translateX(-50%); }
+      div span:first-child { transform: none; }
+      div span:last-child { transform: translateX(-100%); }
+    }
+    .chart-row {
+      position: relative; display: grid; grid-template-columns: 200px 1fr; gap: 24px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line);
+      &:first-of-type { border-top: 0; }
+    }
+    .row-label {
+      display: flex; flex-direction: column; gap: 3px;
+      strong { font-size: 15px; }
+      span { color: var(--muted); font-size: 13px; }
+    }
+    .bars { display: grid; gap: 2px; padding: 4px 3.2em 4px 0; /* Gridlines at 0, 50 and 100%, inside the area the bars are measured against. */ background: linear-gradient(var(--line), var(--line)) 0 0 / 1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 50% 0 / 1px 100% no-repeat, linear-gradient(var(--line), var(--line)) 100% 0 / 1px 100% no-repeat; background-origin: content-box; }
+    .bar-track { position: relative; height: 22px; display: flex; align-items: center; }
+    .bar { flex-shrink: 0; height: 22px; min-width: 3px; border-radius: 0 4px 4px 0; background: var(--c); }
+    .bar-value { margin-left: 8px; font-size: 13px; font-weight: 750; font-variant-numeric: tabular-nums; }
+    .not-asked { height: 22px; display: flex; align-items: center; color: var(--muted); font-size: 12px; font-style: italic; }
+    .table-view {
+      margin-top: 16px; font-size: 13px;
+      summary { cursor: pointer; color: var(--muted); font-weight: 700; }
+      table { width: 100%; margin-top: 12px; border-collapse: collapse; }
+    }
+    .table-view th, .table-view td { padding: 7px 10px; border-bottom: 1px solid var(--line); text-align: left; font-variant-numeric: tabular-nums; }
+    .table-view thead th { color: var(--muted); font-weight: 700; }
+
+    /* Mistakes. */
+    .filters {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px;
+      button { padding: 9px 14px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); background: var(--surface); font-size: 13px; font-weight: 700; cursor: pointer; }
+      button span { margin-left: 4px; color: var(--muted); font-weight: 650; }
+      button[aria-pressed="true"] { color: var(--on-deep); background: var(--deep); border-color: var(--deep); }
+      button[aria-pressed="true"] span { color: inherit; opacity: .7; }
+    }
+    .more {
+      margin-top: 18px; padding: 12px 18px; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--ink); background: var(--surface-solid); font-size: 14px; font-weight: 750; cursor: pointer;
+      &:hover { background: var(--surface-hover); }
+    }
+    .mistakes { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; list-style: none; }
+    .mistake { padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+    .mistake-top { display: flex; justify-content: space-between; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .mistake-subject {
+      margin-top: 10px; font-size: 40px; font-weight: 700; line-height: 1.1;
+      small { color: var(--muted); font-size: 14px; font-weight: 700; }
+    }
+    .mistake-rows {
+      margin-top: 14px; display: grid; gap: 8px;
+      div { display: grid; grid-template-columns: 52px 1fr; align-items: baseline; gap: 8px; }
+      dt { color: var(--muted); font-size: 12px; font-weight: 750; }
+      dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+      dd b { font-size: 20px; }
+      em { color: var(--muted); font-size: 13px; }
+    }
+    .letters { display: inline-flex; flex-wrap: wrap; gap: 5px; font-size: 18px; font-weight: 650; }
+    .letter-wrong { padding: 0 4px; border-radius: 5px; color: var(--wrong); background: color-mix(in srgb, var(--wrong) 14%, transparent); text-decoration: underline wavy; text-underline-offset: 4px; }
+
+    /* Spelling table. */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid); }
+    .spelling { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 15px; }
+    .spelling th, .spelling td { padding: 13px 18px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+    .spelling {
+      tbody tr:last-child > * { border-bottom: 0; }
+      thead th { color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+      tbody th { font-weight: 600; font-size: 17px; }
+    }
+    .filled { padding: 1px 4px; border-radius: 5px; color: inherit; background: color-mix(in srgb, var(--gold) 45%, transparent); }
+    .choices { color: var(--muted); white-space: nowrap; }
+    .pick-right, .pick-wrong { display: inline-flex; gap: 6px; font-weight: 700; white-space: nowrap; }
+    .pick-right { color: var(--right); }
+    .pick-wrong { color: var(--wrong); }
+    .pick-none { color: var(--muted); font-size: 13px; font-style: italic; }
+    .source {
+      color: var(--muted); font-size: 13px; font-weight: 700; white-space: nowrap;
+      &:hover { color: var(--ink); text-decoration: underline; }
+    }
+
+    /* How it works. */
+    .how {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; list-style: none; counter-reset: how;
+      li { padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); counter-increment: how; }
+      li::before { content: "0" counter(how); color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+      h3 { margin-top: 14px; font-size: 18px; letter-spacing: -.02em; }
+      p { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+      a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+    }
+    .footer {
+      padding: 70px 24px; text-align: center; color: var(--on-footer); background: var(--footer);
+      span { font-size: clamp(34px, 5vw, 64px); font-weight: 750; letter-spacing: -.04em; }
+      p { margin-top: 12px; font-size: 14px; }
+      a { text-decoration: underline; text-underline-offset: 3px; }
+    }
+
+    @media (max-width: 900px) {
+      .quiz-start { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr; }
+      .how { grid-template-columns: 1fr 1fr; }
+      .chart-row { grid-template-columns: 1fr; gap: 10px; }
+      .scale {
+        grid-template-columns: 1fr;
+        > i { display: none; }
+      }
+    }
+
+    @media (max-width: 620px) {
+      :scope { --wide: calc(100% - 32px); }
+      .subnav-title { display: none; }
+      .subnav { padding-inline: 16px; }
+      .hero { padding: 60px 0 56px; }
+      .intro { font-size: 16px; }
+      .section, .band { padding-block: 72px; }
+      .chart { padding: 20px 18px 16px; }
+      .how { grid-template-columns: 1fr; }
+      .quiz-card { padding: 22px 18px 24px; }
+      .quiz-options { grid-template-columns: 1fr; }
+      .quiz-scores strong { font-size: 40px; }
+    }
+  }
+}
+

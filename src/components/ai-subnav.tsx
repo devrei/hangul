@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import styles from "@/app/ai/ai.module.css";
 
 const sections = [
   { id: "play", label: "Beat the AI" },
@@ -42,8 +41,8 @@ export function AiSubnav() {
   }, []);
 
   return (
-    <nav className={styles.subnav} aria-label="On this page">
-      <span className={styles.subnavTitle}>Can AI spell Korean?</span>
+    <nav className="subnav" aria-label="On this page">
+      <span className="subnav-title">Can AI spell Korean?</span>
       <div>
         {sections.map((s) => (
           <a key={s.id} href={`#${s.id}`} aria-current={current === s.id ? "location" : undefined}>{s.label}</a>
