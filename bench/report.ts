@@ -40,11 +40,11 @@ for (const [key, rs] of groups) {
   const [task, pool] = key.split("|")
   line(`${task.padEnd(7)} ${pool.padEnd(7)}`, rs)
 }
-for (const pool of ["common", "random"]) line(`all     ${pool.padEnd(7)}`, rows.filter((r) => r.pool === pool))
+for (const pool of new Set(rows.map((r) => r.pool))) line(`all     ${pool.padEnd(7)}`, rows.filter((r) => r.pool === pool))
 line("all     all    ", rows)
 
 console.log("\nMistakes")
 for (const r of rows.filter((r) => r.verdict !== "correct")) {
   const diff = r.differences?.map((d) => `${d.slot} ${d.expected || "none"}→${d.got || "none"}`).join(", ")
-  console.log(`  ${r.verdict === "wrong" ? "✗" : "?"} ${r.id.padEnd(26)} ${r.subject}  expected ${r.answer}  got ${r.got || "–"}${diff ? `  (${diff})` : ""}`)
+  console.log(`  ${r.verdict === "wrong" ? "✗" : "?"} ${r.id.padEnd(28)} ${r.subject}  expected ${r.answer}  got ${r.got || "–"}${diff ? `  (${diff})` : ""}`)
 }

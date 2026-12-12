@@ -1,21 +1,23 @@
-// Asks a local Ollama model every letter question and records each reply, graded, as one
+// Asks a local Ollama model every question of a track and records each reply, graded, as one
 // JSON line in bench/runs/. A run can be stopped and started again: questions already in its
 // file are skipped.
 //
-//     node bench/run.ts gpt-oss:20b               all questions
-//     node bench/run.ts gpt-oss:20b --limit 5     the first five, to try it out
+//     node bench/run.ts gpt-oss:20b                    the letter questions
+//     node bench/run.ts gpt-oss:20b --track spelling   the spelling questions
+//     node bench/run.ts gpt-oss:20b --limit 5          the first five, to try it out
 //
 // Options: --think low|medium|high (models that reason, like gpt-oss; recorded in the file),
 // --host http://localhost:11434.
 
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from "node:fs"
 import { parseArgs } from "node:util"
+import type { Question } from "../src/lib/bench/grade.ts"
 import { grade } from "../src/lib/bench/grade.ts"
-import type { LetterQuestion } from "../src/lib/bench/letters.ts"
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
+    track: { type: "string", default: "letters" },
     limit: { type: "string" },
     think: { type: "string" },
     host: { type: "string", default: "http://localhost:11434" },
@@ -24,17 +26,22 @@ const { values, positionals } = parseArgs({
 
 const model = positionals[0]
 if (!model) {
-  console.error("usage: node bench/run.ts <ollama model> [--limit n] [--think low|medium|high]")
+  console.error("usage: node bench/run.ts <ollama model> [--track letters|spelling] [--limit n] [--think low|medium|high]")
   process.exit(2)
 }
 
-const set = JSON.parse(readFileSync(new URL("./questions/letters.json", import.meta.url), "utf8")) as { questions: LetterQuestion[] }
+const track = values.track
+if (track !== "letters" && track !== "spelling") {
+  console.error(`unknown track "${track}": letters or spelling`)
+  process.exit(2)
+}
+const set = JSON.parse(readFileSync(new URL(`./questions/${track}.json`, import.meta.url), "utf8")) as { questions: Question[] }
 const questions = set.questions.slice(0, values.limit ? Number(values.limit) : undefined)
 
 const runsDir = new URL("./runs/", import.meta.url)
 mkdirSync(runsDir, { recursive: true })
 const day = new Date().toISOString().slice(0, 10)
-const name = `letters_${model.replace(/[^a-z0-9.-]+/gi, "-")}${values.think ? `_think-${values.think}` : ""}_${day}.jsonl`
+const name = `${track}_${model.replace(/[^a-z0-9.-]+/gi, "-")}${values.think ? `_think-${values.think}` : ""}_${day}.jsonl`
 const file = new URL(name, runsDir)
 
 const done = new Set<string>(
