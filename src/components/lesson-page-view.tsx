@@ -3,7 +3,6 @@ import type { Lesson } from "@/lib/lessons";
 import { localePath, type Dictionary, type Locale } from "@/lib/i18n";
 import { PronounceButton } from "./pronounce-button";
 import { ShareButton } from "./share-button";
-import styles from "@/app/learn/[lesson]/lesson.module.css";
 
 export function LessonPageView({ lesson, lessons, dictionary, locale }: {
   lesson: Lesson;
@@ -17,20 +16,20 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
   const next = lessons[index + 1];
 
   return (
-    <article className={styles.lesson} data-color={lesson.color} id="main-content" tabIndex={-1}>
-      <header className={styles.hero}>
+    <article className="lesson-page" data-color={lesson.color} id="main-content" tabIndex={-1}>
+      <header className="hero">
         <div>
-          <p className={styles.eyebrow}>{lesson.number} · {lesson.eyebrow}</p>
+          <p className="eyebrow">{lesson.number} · {lesson.eyebrow}</p>
           <h1>{lesson.title}</h1>
-          <p className={styles.summary}>{lesson.summary}</p>
+          <p className="summary">{lesson.summary}</p>
           <ShareButton title={`${lesson.korean}: ${lesson.title}`} text={lesson.summary} label={ui.shareLesson} copiedLabel={ui.linkCopied} errorLabel={ui.copyError} />
         </div>
-        <div className={styles.korean} lang="ko" aria-hidden="true">{lesson.korean}</div>
+        <div className="korean" lang="ko" aria-hidden="true">{lesson.korean}</div>
       </header>
 
-      <section className={styles.examples} aria-label={`${lesson.korean} ${ui.reference}`}>
+      <section className="examples" aria-label={`${lesson.korean} ${ui.reference}`}>
         {lesson.examples.map((example) => (
-          <div className={styles.example} key={example.symbol}>
+          <div className="example" key={example.symbol}>
             <strong lang="ko">{example.symbol}</strong>
             <div>
               <h2>{example.label}</h2>
@@ -41,14 +40,14 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
         ))}
       </section>
 
-      <p className={styles.audioNote}>{ui.audioNote}</p>
+      <p className="audio-note">{ui.audioNote}</p>
 
       {lesson.reference && (
-        <section className={styles.reference}>
-          <div className={styles.sectionIntroduction}>
+        <section className="reference">
+          <div className="introduction">
             <p>{ui.reference}</p><h2>{lesson.reference.title}</h2><div>{lesson.reference.introduction}</div>
           </div>
-          <div className={styles.referenceGroups}>
+          <div className="reference-groups">
             {lesson.reference.groups.map((group) => (
               <div key={group.label}><p>{group.label}</p><strong lang="ko">{group.letters}</strong><span>{group.note}</span></div>
             ))}
@@ -57,7 +56,7 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
       )}
 
       {lesson.patterns && (
-        <section className={styles.patterns}>
+        <section className="patterns">
           {lesson.patterns.map((pattern) => (
             <article key={pattern.label}>
               <p>{pattern.label}</p><h2>{pattern.title}</h2><div>{pattern.explanation}</div>
@@ -68,24 +67,24 @@ export function LessonPageView({ lesson, lessons, dictionary, locale }: {
       )}
 
       {lesson.practice && (
-        <details className={styles.practice}>
+        <details className="practice">
           <summary><span>{ui.checkYourself}</span><strong>{lesson.practice.prompt}</strong><small>{lesson.practice.hint}</small></summary>
           <div><strong lang="ko">{lesson.practice.answer}</strong><p>{lesson.practice.explanation}</p></div>
         </details>
       )}
 
-      <aside className={styles.takeaway}><span>{ui.keepThis}</span><p>{lesson.takeaway}</p></aside>
+      <aside className="takeaway"><span>{ui.keepThis}</span><p>{lesson.takeaway}</p></aside>
 
-      {lesson.source && <p className={styles.source}>{ui.source}: <a href={lesson.source.href} rel="noreferrer" target="_blank">{lesson.source.label} ↗</a></p>}
+      {lesson.source && <p className="source">{ui.source}: <a href={lesson.source.href} rel="noreferrer" target="_blank">{lesson.source.label} ↗</a></p>}
 
-      <nav className={styles.pagination} aria-label={ui.lessonNavigation}>
+      <nav className="pagination" aria-label={ui.lessonNavigation}>
         {previous ? <Link href={localePath(locale, `/learn/${previous.slug}`)}><small>← {ui.previous}</small><span>{previous.name}</span></Link> : <span />}
         {next ? <Link href={localePath(locale, `/learn/${next.slug}`)}><small>{ui.next} →</small><span>{next.name}</span></Link> : (
           <Link href={`${localePath(locale)}#builder`}><small>{ui.practice} →</small><span>{ui.buildBlock}</span></Link>
         )}
       </nav>
 
-      <p className={styles.lessonDisclaimer}>{dictionary.disclaimer}</p>
+      <p className="disclaimer">{dictionary.disclaimer}</p>
     </article>
   );
 }
