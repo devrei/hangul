@@ -41,4 +41,4 @@ yarn-error.log*
 next-env.d.ts
 
 # Local planning notes; public documentation belongs in README.md
-/docs/PLAN.md
+/docs/PLAN*.md
