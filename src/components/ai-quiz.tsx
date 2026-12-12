@@ -4,7 +4,7 @@
 // visitor sees what the model said to the same question; at the end, both scores. Nothing is
 // sent or stored: the quiz runs in the browser from questions built into the page.
 
-import { useEffect, useRef, useState } from "react";
+import { startTransition, useEffect, useRef, useState, ViewTransition } from "react";
 import type { QuizQuestion, Round } from "@/lib/bench/quiz.ts";
 
 const LENGTH = 10;
@@ -111,7 +111,8 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
   }, []);
 
   function next() {
-    setStep((s) => s + 1);
+    // A transition, so the question can slide out and the next one in.
+    startTransition(() => setStep((s) => s + 1));
     requestAnimationFrame(() => top.current?.focus());
   }
 
@@ -174,40 +175,44 @@ export function AiQuiz({ questions, model }: { questions: QuizQuestion[]; model:
       </div>
       <div className="quiz-progress" aria-hidden="true"><span style={{ width: `${(100 * step) / set.length}%` }} /></div>
 
-      <h3 className="quiz-ask">{q.ask}</h3>
-      <Subject q={q} filled={chosen !== undefined ? q.answer : undefined} />
+      <ViewTransition key={q.id} enter="forward" exit="forward" default="none">
+        <div className="question">
+          <h3 className="quiz-ask">{q.ask}</h3>
+          <Subject q={q} filled={chosen !== undefined ? q.answer : undefined} />
 
-      <div className="quiz-options" role="group" aria-label="Choices">
-        {q.options.map((o) => {
-          const state = chosen === undefined ? undefined
-            : o.value === q.answer ? "right" : o.value === chosen ? "wrong" : "off";
-          return (
-            <button
-              type="button"
-              key={o.value}
-              className="quiz-option"
-              data-state={state}
-              disabled={chosen !== undefined}
-              onClick={() => setAnswers((a) => { const n = [...a]; n[step] = o.value; return n; })}
-            >
-              <span lang="ko">{show(o.value)}</span>
-              {o.sub && <small lang="ko">{o.sub}</small>}
-            </button>
-          );
-        })}
-      </div>
+          <div className="quiz-options" role="group" aria-label="Choices">
+            {q.options.map((o) => {
+              const state = chosen === undefined ? undefined
+                : o.value === q.answer ? "right" : o.value === chosen ? "wrong" : "off";
+              return (
+                <button
+                  type="button"
+                  key={o.value}
+                  className="quiz-option"
+                  data-state={state}
+                  disabled={chosen !== undefined}
+                  onClick={() => setAnswers((a) => { const n = [...a]; n[step] = o.value; return n; })}
+                >
+                  <span lang="ko">{show(o.value)}</span>
+                  {o.sub && <small lang="ko">{o.sub}</small>}
+                </button>
+              );
+            })}
+          </div>
 
-      {chosen !== undefined && (
-        <div className="quiz-feedback" ref={feedback} tabIndex={-1} aria-live="polite">
-          <p className={chosen === q.answer ? "pick-right" : "pick-wrong"}>
-            <b>{chosen === q.answer ? "Right." : "Not quite."}</b> The answer is <span lang="ko">{show(q.answer)}</span>.
-          </p>
-          <ModelSaid q={q} />
-          <button type="button" className="quiz-primary" onClick={next}>
-            {step + 1 < set.length ? "Next question" : "See the score"} <span aria-hidden="true">→</span>
-          </button>
+          {chosen !== undefined && (
+            <div className="quiz-feedback" ref={feedback} tabIndex={-1} aria-live="polite">
+              <p className={chosen === q.answer ? "pick-right" : "pick-wrong"}>
+                <b>{chosen === q.answer ? "Right." : "Not quite."}</b> The answer is <span lang="ko">{show(q.answer)}</span>.
+              </p>
+              <ModelSaid q={q} />
+              <button type="button" className="quiz-primary" onClick={next}>
+                {step + 1 < set.length ? "Next question" : "See the score"} <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          )}
         </div>
-      )}
+      </ViewTransition>
     </div>
   );
 }

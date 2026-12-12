@@ -17,6 +17,20 @@
   ::view-transition-new(.snap) { animation: 260ms cubic-bezier(.2, 1.5, .4, 1) both snap-in; }
   ::view-transition-old(.fade-out) { animation: 120ms ease-in both fade-out; }
 
+  /* Forward (next question, next lesson): the old view leaves to the left, the new one comes
+     in from the right. Back is the mirror. The old one leaves fast; the new one fades in just
+     after, so the two never compete. */
+  @keyframes slide-out { to { translate: var(--slide); } }
+  @keyframes slide-in { from { translate: var(--slide); } }
+  ::view-transition-old(.forward), ::view-transition-old(.back) {
+    animation: 140ms ease-in both fade-out, 220ms ease-in both slide-out;
+  }
+  ::view-transition-new(.forward), ::view-transition-new(.back) {
+    animation: 200ms ease-out 100ms both fade-in, 320ms cubic-bezier(.2, .8, .2, 1) both slide-in;
+  }
+  ::view-transition-old(.forward), ::view-transition-new(.back) { --slide: -40px; }
+  ::view-transition-new(.forward), ::view-transition-old(.back) { --slide: 40px; }
+
   /* Reduce motion: every change shows at once. */
   @media (prefers-reduced-motion: reduce) {
     ::view-transition-group(*),
