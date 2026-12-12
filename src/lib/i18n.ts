@@ -44,7 +44,6 @@ export type UiCopy = {
   switchToLightTheme: string;
   switchToDarkTheme: string;
   homeAria: string;
-  mainNavigation: string;
   lessonNavigation: string;
   language: string;
   hearExample: string;
@@ -66,9 +65,7 @@ export type UiCopy = {
 };
 
 type HomeCopy = {
-  tryIt: string;
   learningPath: string;
-  progress: string;
   eyebrow: string;
   heroLead: string;
   heroAccent: string;
@@ -115,9 +112,7 @@ export type Dictionary = {
 
 const english: Dictionary = {
   home: {
-    tryIt: "Try it",
     learningPath: "Learning path",
-    progress: "0 syllables learned",
     eyebrow: "The Korean alphabet, made visible",
     heroLead: "Don't memorize Hangul.",
     heroAccent: "See how it fits together.",
@@ -150,7 +145,7 @@ const english: Dictionary = {
   ui: {
     skipToContent: "Skip to content", composedSyllable: "Composed syllable: {syllable}",
     switchToLightTheme: "Switch to light theme", switchToDarkTheme: "Switch to dark theme",
-    homeAria: "Hangul home", mainNavigation: "Main navigation", lessonNavigation: "Hangul lessons", language: "Language",
+    homeAria: "Hangul home", lessonNavigation: "Hangul lessons", language: "Language",
     hearExample: "Hear example", playing: "Playing", deviceVoice: "Play with your device's Korean voice",
     audioUnavailable: "Speech is unavailable in this browser",
     audioNote: "Audio previews use your device's Korean voice, so voice quality varies by browser and operating system.",
@@ -163,7 +158,7 @@ const english: Dictionary = {
 
 const korean: Dictionary = {
   home: {
-    tryIt: "직접 해보기", learningPath: "학습 순서", progress: "배운 음절 0개", eyebrow: "눈으로 이해하는 한국어 문자",
+    learningPath: "학습 순서", eyebrow: "눈으로 이해하는 한국어 문자",
     heroLead: "한글을 외우지 마세요.", heroAccent: "짜임새를 눈으로 익혀 보세요.",
     intro: "한글은 기호가 빽빽한 벽이 아닙니다. 작은 규칙을 가진 문자들이 음절 블록으로 모이는 논리적인 글자입니다. 하나를 직접 만들어 보면 원리가 보입니다.",
     primaryAction: "첫 음절 만들기", orbit: ["자음", "모음", "받침"], orbitCaption: ["세 글자", "한 음절"],
@@ -187,7 +182,7 @@ const korean: Dictionary = {
   ui: {
     skipToContent: "본문으로 건너뛰기", composedSyllable: "만든 음절: {syllable}",
     switchToLightTheme: "밝은 테마로 전환", switchToDarkTheme: "어두운 테마로 전환",
-    homeAria: "한글 홈", mainNavigation: "주요 메뉴", lessonNavigation: "한글 수업", language: "언어",
+    homeAria: "한글 홈", lessonNavigation: "한글 수업", language: "언어",
     hearExample: "예시 듣기", playing: "재생 중", deviceVoice: "기기의 한국어 음성으로 듣기",
     audioUnavailable: "이 브라우저에서는 음성을 사용할 수 없습니다",
     audioNote: "음성 예시는 기기의 한국어 음성을 사용하므로 브라우저와 운영체제에 따라 품질이 다를 수 있습니다.",
@@ -251,7 +246,7 @@ const korean: Dictionary = {
 
 const tagalog: Dictionary = {
   home: {
-    tryIt: "Subukan", learningPath: "Landas ng pag-aaral", progress: "0 pantig ang natutuhan", eyebrow: "Ang alpabetong Koreano, nakikita ang sistema",
+    learningPath: "Landas ng pag-aaral", eyebrow: "Ang alpabetong Koreano, nakikita ang sistema",
     heroLead: "Huwag lang kabisaduhin ang Hangul.", heroAccent: "Tingnan kung paano ito nabubuo.",
     intro: "Ang Hangul ay hindi pader ng mga simbolo. Isa itong maliit at lohikal na alpabeto na inaayos bilang mga bloke ng pantig. Bumuo ng isa at lilinaw ang padron.",
     primaryAction: "Buuin ang una mong pantig", orbit: ["katinig", "patinig", "pangwakas"], orbitCaption: ["tatlong titik", "isang pantig"],
@@ -275,7 +270,7 @@ const tagalog: Dictionary = {
   ui: {
     skipToContent: "Lumaktaw sa nilalaman", composedSyllable: "Nabuong pantig: {syllable}",
     switchToLightTheme: "Lumipat sa maliwanag na tema", switchToDarkTheme: "Lumipat sa madilim na tema",
-    homeAria: "Pangunahing pahina ng Hangul", mainNavigation: "Pangunahing nabigasyon", lessonNavigation: "Mga aralin sa Hangul", language: "Wika",
+    homeAria: "Pangunahing pahina ng Hangul", lessonNavigation: "Mga aralin sa Hangul", language: "Wika",
     hearExample: "Pakinggan", playing: "Tumutugtog", deviceVoice: "Pakinggan gamit ang Korean voice ng device",
     audioUnavailable: "Walang speech synthesis sa browser na ito", audioNote: "Ginagamit ng mga audio preview ang Korean voice ng iyong device, kaya nag-iiba ang kalidad ayon sa browser at operating system.",
     reference: "Sanggunian", checkYourself: "Subukan ang sarili", keepThis: "Tandaan", source: "Pinagmulan",
@@ -335,7 +330,7 @@ const tagalog: Dictionary = {
 
 const spanish: Dictionary = {
   home: {
-    tryIt: "Pruébalo", learningPath: "Ruta de aprendizaje", progress: "0 sílabas aprendidas", eyebrow: "El alfabeto coreano, explicado a simple vista",
+    learningPath: "Ruta de aprendizaje", eyebrow: "El alfabeto coreano, explicado a simple vista",
     heroLead: "No memorices el hangul.", heroAccent: "Mira cómo encaja.",
     intro: "El hangul no es una pared de símbolos. Es un alfabeto pequeño y lógico que se organiza en bloques silábicos. Arma uno y el patrón se vuelve claro.",
     primaryAction: "Arma tu primera sílaba", orbit: ["consonante", "vocal", "final"], orbitCaption: ["tres letras", "una sílaba"],
@@ -359,7 +354,7 @@ const spanish: Dictionary = {
   ui: {
     skipToContent: "Saltar al contenido", composedSyllable: "Sílaba formada: {syllable}",
     switchToLightTheme: "Cambiar al tema claro", switchToDarkTheme: "Cambiar al tema oscuro",
-    homeAria: "Inicio de Hangul", mainNavigation: "Navegación principal", lessonNavigation: "Lecciones de Hangul", language: "Idioma",
+    homeAria: "Inicio de Hangul", lessonNavigation: "Lecciones de Hangul", language: "Idioma",
     hearExample: "Escuchar ejemplo", playing: "Reproduciendo", deviceVoice: "Reproducir con la voz coreana del dispositivo",
     audioUnavailable: "La síntesis de voz no está disponible en este navegador", audioNote: "Los ejemplos de audio usan la voz coreana de tu dispositivo; la calidad puede variar según el navegador y el sistema operativo.",
     reference: "Referencia", checkYourself: "Comprueba lo aprendido", keepThis: "Quédate con esto", source: "Fuente",
@@ -419,7 +414,7 @@ const spanish: Dictionary = {
 
 const cebuano: Dictionary = {
   home: {
-    tryIt: "Sulayi", learningPath: "Agianan sa pagkat-on", progress: "0 ka silaba ang nakat-onan", eyebrow: "Ang alpabetong Koreano, makita ang sistema",
+    learningPath: "Agianan sa pagkat-on", eyebrow: "Ang alpabetong Koreano, makita ang sistema",
     heroLead: "Ayaw lang memorisaha ang Hangul.", heroAccent: "Tan-awa kon giunsa kini pagkabuo.",
     intro: "Ang Hangul dili bungbong sa mga simbolo. Gamay ug lohikal kini nga alpabeto nga gihan-ay ngadto sa mga bloke sa silaba. Paghimo og usa ug makita dayon ang sumbanan.",
     primaryAction: "Himoa ang imong unang silaba", orbit: ["katingog", "bokales", "kataposan"], orbitCaption: ["tulo ka letra", "usa ka silaba"],
@@ -443,7 +438,7 @@ const cebuano: Dictionary = {
   ui: {
     skipToContent: "Laktawi ngadto sa sulod", composedSyllable: "Napormang silaba: {syllable}",
     switchToLightTheme: "Ilis sa hayag nga tema", switchToDarkTheme: "Ilis sa ngitngit nga tema",
-    homeAria: "Panid sa Hangul", mainNavigation: "Pangunang nabigasyon", lessonNavigation: "Mga leksiyon sa Hangul", language: "Pinulongan",
+    homeAria: "Panid sa Hangul", lessonNavigation: "Mga leksiyon sa Hangul", language: "Pinulongan",
     hearExample: "Paminawa ang pananglitan", playing: "Nagpatugtog", deviceVoice: "Paminawa gamit ang Koreanong tingog sa device",
     audioUnavailable: "Dili magamit ang speech synthesis niini nga browser", audioNote: "Ang mga audio preview naggamit sa Koreanong tingog sa imong device, busa magkalahi ang kalidad depende sa browser ug operating system.",
     reference: "Reperensiya", checkYourself: "Sulayi ang imong nahibaloan", keepThis: "Hinumdumi", source: "Tinubdan",

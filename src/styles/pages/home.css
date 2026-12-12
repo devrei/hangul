@@ -1,23 +1,12 @@
 /*
- * The home page: header, hero, the syllable builder's section, the learning path, the AI card.
+ * The home page: hero, the syllable builder's section, the learning path, the AI card.
  *
- * The scope stops at the components inside the page (the builder, the theme and language
- * buttons), which have their own stylesheets.
+ * The scope stops at the components inside the page (the site header and the builder), which
+ * have their own stylesheets.
  */
 
 @layer pages {
-  @scope (.home-page) to (.theme-toggle, .language-switcher, .syllable-builder) {
-    /* Shares the site header's transition name: moving between home and a lesson swaps the two
-       headers in place instead of fading one over the other. */
-    .header { view-transition-name: site-header; width: min(1180px, calc(100% - 48px)); height: 88px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
-    .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 16px; font-weight: 760; letter-spacing: -0.02em; }
-    .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; color: var(--on-deep); background: var(--deep); font-size: 18px; }
-    .nav {
-      display: flex; align-items: center; gap: 28px; color: var(--muted); font-size: 13px; font-weight: 650;
-      a:hover { color: var(--ink); }
-    }
-    .progress-pill { padding: 9px 13px; border: 1px solid var(--line-strong); border-radius: 999px; color: var(--ink); background: var(--surface); }
-    .header-actions { display: flex; align-items: center; gap: 8px; }
+  @scope (.home-page) to (.site-header, .syllable-builder) {
     .hero { width: min(1180px, calc(100% - 48px)); min-height: 650px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr); gap: 80px; align-items: center; padding: 80px 0 96px; }
     .eyebrow, .kicker { color: var(--coral); font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
     .hero {
@@ -104,7 +93,6 @@
     .disclaimer { max-width: 620px; margin-top: 28px; color: rgba(255,255,255,.78); font-size: 12px; line-height: 1.55; }
 
     @media (max-width: 900px) {
-      .nav a { display: none; }
       .hero { grid-template-columns: 1fr; gap: 72px; }
       .hero-glyph { width: min(520px, 90vw); justify-self: center; }
       .path-section { grid-template-columns: 1fr; gap: 54px; }
@@ -115,9 +103,7 @@
     }
 
     @media (max-width: 620px) {
-      .header, .hero, .path-section { width: min(100% - 32px, 1180px); }
-      .header { height: 72px; }
-      .progress-pill { display: none; }
+      .hero, .path-section { width: min(100% - 32px, 1180px); }
       .hero {
         min-height: auto; padding: 64px 0 72px;
         h1 { font-size: clamp(48px, 15vw, 68px); }

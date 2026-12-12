@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
-import { localeInfo, localePath, type Dictionary, type Locale } from "@/lib/i18n";
-import { LanguageSwitcher } from "./language-switcher";
+import { getLessons, localeInfo, localePath, type Dictionary, type Locale } from "@/lib/i18n";
 import { SyllableBuilder } from "./syllable-builder";
-import { ThemeToggle } from "./theme-toggle";
+import { SiteHeader } from "./site-header";
 
 const lessonCards = [
   { number: "01", slug: "consonants", korean: "자음", color: "coral" },
@@ -18,22 +17,7 @@ export function HomePageView({ locale, dictionary }: { locale: Locale; dictionar
     <ViewTransition enter="page" exit="page" default="none">
       <main className="home-page" id="top" lang={localeInfo[locale].htmlLang}>
         <a className="skip-link" href="#main-content">{ui.skipToContent}</a>
-        <header className="header">
-          <a className="brand" href="#top" aria-label={ui.homeAria}>
-            <span className="brand-mark" aria-hidden="true">한</span>
-            <span>Hangul</span>
-          </a>
-          <nav className="nav" aria-label={ui.mainNavigation}>
-            <a href="#builder">{home.tryIt}</a>
-            <a href="#path">{home.learningPath}</a>
-            <Link href="/ai">{home.ai.link}</Link>
-            <span className="progress-pill">{home.progress}</span>
-          </nav>
-          <div className="header-actions">
-            <ThemeToggle lightLabel={ui.switchToLightTheme} darkLabel={ui.switchToDarkTheme} />
-            <LanguageSwitcher locale={locale} path="/" label={ui.language} />
-          </div>
-        </header>
+        <SiteHeader dictionary={dictionary} lessons={getLessons(locale)} locale={locale} languagePath="/" />
 
         <section className="hero" id="main-content" tabIndex={-1}>
           <div>
