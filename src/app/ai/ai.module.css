@@ -2,21 +2,16 @@
    table, how it works. Chart colours are checked for colour-blind separation in both themes. */
 
 .page {
-  --s-common: #008a66;
-  --s-rare: #d9532f;
-  --right: #00785a;
-  --wrong: #c2412a;
+  /* Chart colours, checked for colour-blind separation in each theme. */
+  --s-common: light-dark(#008a66, #1fae82);
+  --s-rare: light-dark(#d9532f, #f0694f);
+  --right: light-dark(#00785a, #4cc49c);
+  --wrong: light-dark(#c2412a, #ff8a73);
   --wide: min(1180px, calc(100% - 48px));
   min-height: 100vh;
   /* Korean breaks between words, not inside them. */
   word-break: keep-all;
   overflow-wrap: anywhere;
-}
-:global(:root[data-theme="dark"]) .page {
-  --s-common: #1fae82;
-  --s-rare: #f0694f;
-  --right: #4cc49c;
-  --wrong: #ff8a73;
 }
 
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

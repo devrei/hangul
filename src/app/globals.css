@@ -1,52 +1,36 @@
 :root {
-  --paper: #f5f0e6;
-  --cream: #eee6d7;
-  --ink: #18231f;
-  --muted: #68716c;
-  --line: rgba(24, 35, 31, 0.13);
-  --line-strong: rgba(24, 35, 31, 0.25);
-  --coral: #df5b45;
+  /* Every colour once: light-dark(light value, dark value). The browser picks by the page's
+     color-scheme, which follows the system until the theme button sets one. */
+  color-scheme: light dark;
+
+  --paper: light-dark(#f5f0e6, #121916);
+  --cream: light-dark(#eee6d7, #202a25);
+  --ink: light-dark(#18231f, #f3eee4);
+  --muted: light-dark(#68716c, #aeb8b2);
+  --line: light-dark(rgba(24, 35, 31, 0.13), rgba(243, 238, 228, 0.14));
+  --line-strong: light-dark(rgba(24, 35, 31, 0.25), rgba(243, 238, 228, 0.28));
+  --coral: light-dark(#df5b45, #ff816a);
   --gold: #e9c45c;
-  --green: #0d695f;
-  --deep: #18231f;
-  --on-deep: #ffffff;
-  --footer: #0d695f;
+  --green: light-dark(#0d695f, #58b9aa);
+  --deep: light-dark(#18231f, #090f0c);
+  --on-deep: light-dark(#ffffff, #f5f0e6);
+  --footer: light-dark(#0d695f, #0a5048);
   --on-footer: #ffffff;
-  --grid: rgba(24, 35, 31, 0.022);
-  --surface: rgba(255, 255, 255, 0.45);
-  --surface-soft: rgba(255, 255, 255, 0.28);
-  --surface-solid: #ffffff;
-  --surface-hover: rgba(24, 35, 31, 0.07);
-  --shadow: rgba(24, 35, 31, 0.16);
-  --hero-center: rgba(255, 255, 255, 0.7);
-  --orbit-line: rgba(24, 35, 31, 0.18);
+  --grid: light-dark(rgba(24, 35, 31, 0.022), rgba(243, 238, 228, 0.028));
+  --surface: light-dark(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.07));
+  --surface-soft: light-dark(rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.045));
+  --surface-solid: light-dark(#ffffff, #26312c);
+  --surface-hover: light-dark(rgba(24, 35, 31, 0.07), rgba(255, 255, 255, 0.1));
+  --shadow: light-dark(rgba(24, 35, 31, 0.16), rgba(0, 0, 0, 0.34));
+  --hero-center: light-dark(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.06));
+  --orbit-line: light-dark(rgba(24, 35, 31, 0.18), rgba(243, 238, 228, 0.2));
   --font-display: Georgia, "Times New Roman", "Apple SD Gothic Neo", serif;
   --font-body: Inter, Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
 }
 
-:root[data-theme="dark"] {
-  --paper: #121916;
-  --cream: #202a25;
-  --ink: #f3eee4;
-  --muted: #aeb8b2;
-  --line: rgba(243, 238, 228, 0.14);
-  --line-strong: rgba(243, 238, 228, 0.28);
-  --coral: #ff816a;
-  --gold: #e9c45c;
-  --green: #58b9aa;
-  --deep: #090f0c;
-  --on-deep: #f5f0e6;
-  --footer: #0a5048;
-  --on-footer: #ffffff;
-  --grid: rgba(243, 238, 228, 0.028);
-  --surface: rgba(255, 255, 255, 0.07);
-  --surface-soft: rgba(255, 255, 255, 0.045);
-  --surface-solid: #26312c;
-  --surface-hover: rgba(255, 255, 255, 0.1);
-  --shadow: rgba(0, 0, 0, 0.34);
-  --hero-center: rgba(255, 255, 255, 0.06);
-  --orbit-line: rgba(243, 238, 228, 0.2);
-}
+/* The theme button's choice, also set inline by the script in the layout before first paint. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 * { box-sizing: border-box; padding: 0; margin: 0; }
 html { scroll-behavior: smooth; }

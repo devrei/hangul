@@ -1,8 +1,7 @@
-.lesson { --lesson-color: var(--green); --practice-ink: white; width: min(1180px, calc(100% - 48px)); margin: 0 auto; padding: 76px 0 110px; }
+.lesson { --lesson-color: var(--green); --practice-ink: light-dark(white, var(--deep)); width: min(1180px, calc(100% - 48px)); margin: 0 auto; padding: 76px 0 110px; }
 .lesson[data-color="coral"] { --lesson-color: var(--coral); --practice-ink: var(--deep); }
 .lesson[data-color="gold"] { --lesson-color: #c99c21; --practice-ink: var(--deep); }
 .lesson[data-color="green"] { --lesson-color: var(--green); }
-:global(html[data-theme="dark"]) .lesson { --practice-ink: var(--deep); }
 
 .hero { min-height: 440px; display: grid; grid-template-columns: 1.15fr .85fr; gap: 80px; align-items: center; }
 .eyebrow { color: var(--lesson-color); font-size: 12px; font-weight: 820; letter-spacing: .13em; text-transform: uppercase; }
