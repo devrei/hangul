@@ -16,6 +16,12 @@
     text-rendering: optimizeLegibility;
   }
 
+  /* Headings share their words evenly across lines instead of leaving one word alone on the
+     last. Paragraphs avoid a lone short word on their last line; browsers without "pretty"
+     (Firefox, for now) wrap as before. */
+  h1, h2, h3 { text-wrap: balance; }
+  p, li, dd, figcaption { text-wrap: pretty; }
+
   :focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
   ::selection { color: var(--on-deep); background: var(--green); }
 
