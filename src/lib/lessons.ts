@@ -165,6 +165,43 @@ export const lessons: Lesson[] = [
       { symbol: "글", label: "ㄱ + ㅡ + ㄹ · geul", detail: "The same three-step order works in a different layout." },
     ],
     takeaway: "The block is square, but the sounds still move in a simple sequence.",
+    reference: {
+      title: "Every block has the same grammar.",
+      introduction:
+        "A modern syllable always has an initial and a medial. It may also have a final consonant, called 받침. Unicode uses those same three positions to encode every modern Hangul block.",
+      groups: [
+        { label: "Initial · 초성", letters: "19 choices", note: "a consonant begins the syllable" },
+        { label: "Medial · 중성", letters: "21 choices", note: "the vowel controls the block layout" },
+        { label: "Final · 종성", letters: "28 states", note: "no final, or one of 27 final forms" },
+        { label: "Modern combinations", letters: "11,172", note: "19 × 21 × 28 precomposed syllables" },
+      ],
+    },
+    patterns: [
+      {
+        label: "Layout changes, order does not",
+        title: "Follow the sounds, not the drawing direction.",
+        explanation:
+          "Vertical vowels build left to right. Horizontal vowels build top to bottom. Compound vowels can use both directions, but you still read initial, vowel, final.",
+        forms: ["ㄱ + ㅏ = 가", "ㄱ + ㅗ = 고", "ㅎ + ㅘ = 화", "ㅎ + ㅏ + ㄴ = 한"],
+      },
+      {
+        label: "The block's floor",
+        title: "A 받침 closes the syllable.",
+        explanation:
+          "The optional final consonant sits beneath the initial-vowel pair. Its sound is usually shorter and less released than the same consonant at the beginning of a block.",
+        forms: ["가 → 각", "하 → 한", "바 → 밤", "고 → 공"],
+      },
+    ],
+    practice: {
+      prompt: "Put ㅎ, ㅏ, and ㄴ into reading order.",
+      hint: "Begin with the initial, give it a vowel, then close the floor.",
+      answer: "ㅎ + ㅏ + ㄴ = 한",
+      explanation: "ㅎ begins, ㅏ sits to its right, and final ㄴ rests underneath. Together they form han.",
+    },
+    source: {
+      label: "Hangul syllables · The Unicode Standard",
+      href: "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-18/",
+    },
   },
 ];
 
