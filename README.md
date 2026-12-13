@@ -3,6 +3,9 @@
 A visual, interactive introduction to the Korean alphabet. Hangul teaches the
 logic behind Korean syllable blocks before asking learners to memorize them.
 
+**See it:** [explore Hangul](https://devrei.github.io/hangul/) or
+[compare the AI results](https://devrei.github.io/hangul/ai/).
+
 The project is deliberately small: three focused lessons and a syllable
 builder that composes real Unicode characters. It is also a portfolio example
 of a statically generated learning experience built with the Next.js App
